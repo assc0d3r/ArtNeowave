@@ -1,0 +1,93 @@
+{
+  "engine": "MFE-MTF-1.5-CLOSE-LEG-SCOPE-RECONCILIATION",
+  "timeframes": [
+    "15M",
+    "1H",
+    "3H",
+    "1D"
+  ],
+  "authority": "CANDIDATE_EVIDENCE_ONLY",
+  "structural_mutation_allowed": false,
+  "calibration_status": "UN_CALIBRATED_HEURISTIC_V1",
+  "per_timeframe": {
+    "required": [
+      "status",
+      "timeframe",
+      "scenarios",
+      "scenario_resolution"
+    ],
+    "geometry": {
+      "micro_wave_points": [
+        "label",
+        "type",
+        "price",
+        "timestamp",
+        "role"
+      ],
+      "price_time_source": "COMPLETED_OHLC_PIVOT_EVIDENCE"
+    },
+    "forecast_roles": [
+      "PRIMARY",
+      "ALTERNATE",
+      "INVALIDATION_THIRD_BRANCH"
+    ],
+    "probability_sum": 100,
+    "target_zone": [
+      "low",
+      "high",
+      "basis"
+    ],
+    "target_time_window": [
+      "start",
+      "end",
+      "minutes",
+      "bars"
+    ],
+    "invalidation_zone": [
+      "low",
+      "high",
+      "basis"
+    ],
+    "invalidation_semantics": "Zone breach removes support for the corresponding non-certifying scenario; it does not certify an alternate count."
+  },
+  "scenario_resolution": {
+    "method_pattern": "STRUCTURAL_RANK_PLUS_<TIMEFRAME>_COMPATIBILITY",
+    "third_branch": "AGGREGATED_REMAINING_PROVISIONAL_CANDIDATES",
+    "claim_boundary": "Scenario probabilities rank the emitted candidate set; they are not probabilities of parent-count correctness or profit."
+  },
+  "pine_rendering": {
+    "version": 6,
+    "source_of_truth": "NEOWAVE_MFE_MTF_PAYLOAD",
+    "renders": [
+      "micro_wave_points",
+      "prices",
+      "timestamps",
+      "target_zones",
+      "invalidation_zones"
+    ],
+    "calculation_authority": "PINE_IS_RENDERER_NOT_CERTIFIER"
+  },
+  "parent_certification_states_supported": [
+    "PROVISIONAL",
+    "BLOCKED",
+    "CERTIFIED"
+  ],
+  "efficacy_tracking": {
+    "prediction_id": "required",
+    "outcome_status": "OPEN|HIT|MISSED|INVALIDATED|EXPIRED",
+    "calibration_ready": false
+  },
+  "claim_boundary": "MTF micro-analysis is supporting candidate evidence only and can never promote or mutate the canonical structural state.",
+  "forecast_gates": {
+    "immutable_cutoff_required": true,
+    "freshness_required": true,
+    "target_invalidation_consistency_required": true,
+    "branches_withheld_on_inconsistency": true,
+    "missing_direction_evidence": "DISCLOSED_AND_DOWNWEIGHTED_NOT_ALIGNED",
+    "current_leg_direction_source": "VALIDATED_LATEST_PIVOT_TO_IMMUTABLE_CUTOFF_CLOSE; NEVER_LAST_CANDLE_BODY_COLOUR",
+    "same_leg_direction_conflict": "HARD_BLOCK_ONLY_WHEN_SDE_AND_MFE_BOTH_DESCRIBE_THE_SAME_CLOSE_SIDE_LEG",
+    "intrabar_extreme_scope_divergence": "WARNING_WITH_EVIDENCE_WHEN_SDE_ENDPOINT_IS_VALID_OHLC_HIGH_OR_LOW_BUT_NOT_MFE_CLOSE_SIDE_ORIGIN",
+    "unassigned_historical_parent": "BLOCK_PARENT_LINKED_C_WAVE_SUBWAVE_PROJECTION_ONLY; INDEPENDENT_CURRENT_MICRO_MFE_MAY_REMAIN_CONDITIONAL_IF_ITS_OWN_GATES_PASS",
+    "true_geometry_conflicts": "BLOCK_ON_ENDPOINT_ORIGIN_TIMESTAMP_PRICE_OR_OHLC_MISMATCH"
+  }
+}

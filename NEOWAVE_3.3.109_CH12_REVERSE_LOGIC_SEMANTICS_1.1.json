@@ -1,0 +1,137 @@
+{
+  "schema": "CH12_EMULATION_REVERSE_LOGIC_SEMANTICS_1_1",
+  "source": {
+    "pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+    "emulation_printed_pages": "12-67..12-73",
+    "emulation_physical_pdf_pages": [
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495
+    ],
+    "reverse_logic_printed_pages": "12-74..12-75",
+    "reverse_logic_physical_pdf_pages": [
+      496,
+      497
+    ]
+  },
+  "emulation_cases": {
+    "count": 6,
+    "ids": [
+      "DOUBLE_FAILURE_VS_TRIANGLE",
+      "DOUBLE_FLAT_EMULATES_IMPULSE",
+      "DOUBLE_TRIPLE_ZIGZAG_EMULATES_IMPULSE",
+      "TRIPLE_COMBINATION_EMULATES_IMPULSE",
+      "EXT1_MISSING_W4_EMULATES_ZIGZAG",
+      "EXT5_MISSING_W2_EMULATES_ZIGZAG"
+    ],
+    "double_failure": {
+      "decisive_test": "D beyond Wave A extreme in 0\u2192A direction",
+      "wave_b": "context only; not decisive",
+      "c_a": "internal C/A and external C-endpoint-vs-A-end are distinct measurements",
+      "qualitative_external_level": "no single fixed ratio or nearness tolerance"
+    },
+    "double_flat": {
+      "clues": [
+        "completed W2 terminates beyond 61.8% W1; intrawave excursion alone is not enough",
+        "no W2/W4 alternation in price, time or structure",
+        "W3/W1 <=161.8% means assumed W3 is not the extension; presumed W5 should have been much larger"
+      ],
+      "x_midpoint": "exactly observed CH4/CH7 X pivot at midpoint of measured longest impulse leg; midpoint projection alone is not X evidence",
+      "tolerance": "exact equality only; no unsourced near-equality tolerance"
+    },
+    "double_triple_zigzag": {
+      "clues": [
+        "first Zigzag B/A <=61.8%",
+        "later full double-zigzag retracement of 0\u2013C >61.8%",
+        "paired impulse W3/W1 <=161.8% only if Wave 5 extension exception absent",
+        "W2/W4 alternation weakness",
+        "post-W5 2\u20134 break too late"
+      ],
+      "triple_exception": "5-3-5 W3/W5 substructures are not rejected when a sealed Terminal exception is present",
+      "qualitative": [
+        "too-well-contained channel",
+        "similar declining wave lengths and times"
+      ]
+    },
+    "triple_combination": {
+      "test": "at least two sealed X connectors without visible CH7 child subdivision",
+      "possible_threshold": 2,
+      "caller_visibility_flags_ignored": true
+    },
+    "extension_1st": {
+      "hidden_wave": "WAVE_4",
+      "visible_zigzag_condition": "C/A <=1.0",
+      "needs": [
+        "sealed CH4 0/A/B/C pivot IDs",
+        "authenticated Missing Waves evidence contract"
+      ],
+      "completion_proof": false
+    },
+    "extension_5th": {
+      "hidden_wave": "WAVE_2",
+      "visible_zigzag_condition": "C/A >=1.0",
+      "needs": [
+        "sealed CH4 0/A/B/C pivot IDs",
+        "authenticated Missing Waves evidence contract"
+      ],
+      "completion_proof": false
+    }
+  },
+  "reverse_logic": {
+    "pool_key": [
+      "instrument",
+      "exchange",
+      "timeframe",
+      "immutable_cutoff",
+      "normalized_bars_sha256"
+    ],
+    "result_bindings": [
+      "pivot_ledger_sha256",
+      "ch9_source_contract_sha256",
+      "candidate_identity_sha256",
+      "evidence_sha256",
+      "ch7_proof_tree_sha256"
+    ],
+    "admissibility_required_sections": [
+      "completion",
+      "channeling",
+      "advanced_fibonacci",
+      "complex_correction",
+      "missing_waves",
+      "emulation"
+    ],
+    "acceptable_states": [
+      "PASS"
+    ],
+    "trigger": "more than one distinct source-admissible interpretation in exact same-series pool",
+    "center_positions": [
+      "WAVE_B_OF_WAVE_B",
+      "WAVE_3_OF_WAVE_3",
+      "WAVE_X_OF_NONSTANDARD_COMPLEX_CORRECTION"
+    ],
+    "excluded_center_examples": [
+      "WAVE_B_OF_WAVE_A"
+    ],
+    "no_center": "preserve all admissible interpretations; do not eliminate empty intersection",
+    "one_candidate": "not unique, no filter, no market turn claim, no entry clearance",
+    "multiple_candidates": "retain source center candidates; remove only submitted admissible non-centers when at least one center exists",
+    "duplicate_policy": "preserve row; reject duplicate candidate identity or candidate ID from distinct interpretation count",
+    "entry_guidance": "wait while multiple source-admissible submitted interpretations remain; submitted pool is not proven exhaustive",
+    "existing_position_guidance": "do not exit solely because acceptable interpretation count increased; position state/PnL are not inputs",
+    "temporal_collapse": "requires authenticated multi-cutoff history; not inferred from one cutoff",
+    "turn_confirmation_permitted": false,
+    "single_interpretation_claim_permitted": false,
+    "candidate_universe_completeness": "NOT_AUTHENTICATED_BY_CH9_CONTRACT"
+  },
+  "authority": {
+    "measurement": "AUTHENTICATED_CH9_CH6_CH4_CH7_EVIDENCE_ONLY",
+    "certification_authority": "NONE",
+    "final_lock_permitted": false,
+    "structural_mutation_allowed": false,
+    "market_turn_authority": false
+  }
+}

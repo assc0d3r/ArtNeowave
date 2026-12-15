@@ -1,0 +1,12 @@
+{
+  "release_id": "NEOWAVE-3.3.134-MINIMAL-RUNTIME",
+  "release_version": "3.3.134",
+  "package_edition": "MINIMAL_ANALYSIS",
+  "package_role": "RUNTIME",
+  "source_release": "3.3.134",
+  "analysis_authority": "CANDIDATE_EVIDENCE_ONLY",
+  "certification_authority": "NONE",
+  "canonical_selection": "NONE",
+  "final_lock_permitted": false,
+  "structural_mutation_allowed": false
+}
