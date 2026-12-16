@@ -1,0 +1,448 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:NEOWAVE_INSTRUMENT_PROVENANCE_1_0",
+  "title": "NEOWAVE Instrument Provenance Contract 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_version",
+    "instrument",
+    "venue",
+    "session",
+    "price_adjustment",
+    "futures",
+    "source",
+    "declared_at",
+    "provider_authenticated",
+    "canonical_selection",
+    "certification_authority",
+    "final_lock_permitted",
+    "structural_mutation_allowed"
+  ],
+  "properties": {
+    "schema": {
+      "const": "NEOWAVE_INSTRUMENT_PROVENANCE_1_0"
+    },
+    "contract_version": {
+      "const": "1.0"
+    },
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "symbol",
+        "instrument_id",
+        "display_name",
+        "instrument_kind",
+        "cash_futures_status",
+        "currency"
+      ],
+      "properties": {
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instrument_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instrument_kind": {
+          "enum": [
+            "EQUITY",
+            "INDEX",
+            "ETF",
+            "COMMODITY",
+            "CURRENCY",
+            "OTHER",
+            "FUTURES"
+          ]
+        },
+        "cash_futures_status": {
+          "enum": [
+            "CASH",
+            "FUTURES"
+          ]
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        }
+      }
+    },
+    "venue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "venue_code",
+        "venue_name",
+        "country_code"
+      ],
+      "properties": {
+        "venue_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "venue_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mic": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z0-9]{4}$"
+        },
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "session_id",
+        "calendar_id",
+        "timezone",
+        "trading_days",
+        "regular_open",
+        "regular_close"
+      ],
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calendar_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trading_days": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          }
+        },
+        "regular_open": {
+          "type": "string",
+          "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?$"
+        },
+        "regular_close": {
+          "type": "string",
+          "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?$"
+        },
+        "breaks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start",
+              "end"
+            ],
+            "properties": {
+              "start": {
+                "type": "string"
+              },
+              "end": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "overnight_session": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "price_adjustment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "method"
+      ],
+      "properties": {
+        "basis": {
+          "enum": [
+            "ADJUSTED",
+            "UNADJUSTED"
+          ]
+        },
+        "method": {
+          "enum": [
+            "NONE",
+            "SPLIT_ONLY",
+            "SPLIT_AND_DISTRIBUTION",
+            "TOTAL_RETURN",
+            "BACK_ADJUSTED_DIFFERENCE",
+            "BACK_ADJUSTED_RATIO",
+            "CUSTOM"
+          ]
+        },
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "factor_series_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "futures": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "series_mode",
+        "roll_policy",
+        "contracts",
+        "roll_events"
+      ],
+      "properties": {
+        "series_mode": {
+          "enum": [
+            "SINGLE_CONTRACT",
+            "CONTINUOUS_CHAIN"
+          ]
+        },
+        "roll_policy": {
+          "enum": [
+            "NONE",
+            "CALENDAR_DAYS_BEFORE_EXPIRY",
+            "VOLUME_CROSSOVER",
+            "OPEN_INTEREST_CROSSOVER",
+            "EXPLICIT_DATES"
+          ]
+        },
+        "continuous_series_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contracts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "contract_id",
+              "expiry_date"
+            ],
+            "properties": {
+              "contract_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "expiry_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "first_notice_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "last_trade_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              }
+            }
+          }
+        },
+        "roll_events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from_contract_id",
+              "to_contract_id",
+              "effective_at",
+              "trigger",
+              "adjustment_method"
+            ],
+            "properties": {
+              "from_contract_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "to_contract_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "effective_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "trigger": {
+                "type": "object",
+                "required": [
+                  "type",
+                  "evidence_ref"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence_ref": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "value": {}
+                }
+              },
+              "adjustment_method": {
+                "enum": [
+                  "NONE",
+                  "DIFFERENCE",
+                  "RATIO"
+                ]
+              },
+              "adjustment_value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "adjustment_factor": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "source_type",
+        "source_dataset_id",
+        "source_artifact_sha256"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_dataset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_artifact_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "declared_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "provider_authenticated": {
+      "const": false
+    },
+    "canonical_selection": {
+      "type": "null"
+    },
+    "certification_authority": {
+      "const": "NONE"
+    },
+    "final_lock_permitted": {
+      "const": false
+    },
+    "structural_mutation_allowed": {
+      "const": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "instrument": {
+            "properties": {
+              "cash_futures_status": {
+                "const": "CASH"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "futures"
+        ],
+        "properties": {
+          "futures": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "instrument": {
+            "properties": {
+              "cash_futures_status": {
+                "const": "FUTURES"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "futures"
+        ],
+        "properties": {
+          "futures": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  ]
+}

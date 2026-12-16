@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH2_MULTI_TIMEFRAME_BUILD_RECEIPT_1_0",
+  "type": "object",
+  "required": [
+    "schema",
+    "engine",
+    "status",
+    "analysis_cutoff_utc",
+    "source_manifest",
+    "source_manifest_sha256",
+    "build_input_sha256",
+    "raw_dataset_sha256_by_timeframe",
+    "series_sha256_by_timeframe",
+    "policy_sha256_by_timeframe",
+    "point_count_by_timeframe",
+    "receipt_sha256",
+    "provider_authenticated",
+    "authority",
+    "canonical_selection",
+    "certification_authority",
+    "final_lock_permitted",
+    "structural_mutation_allowed",
+    "instrument_provenance",
+    "instrument_provenance_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH2_MULTI_TIMEFRAME_BUILD_RECEIPT_1_0"
+    },
+    "engine": {
+      "type": "string"
+    },
+    "status": {
+      "const": "PASS_CONTENT_BINDING_ONLY"
+    },
+    "analysis_cutoff_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_manifest": {
+      "$ref": "urn:neowave:schemas:CH2_SOURCE_MANIFEST_1_0"
+    },
+    "source_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "build_input_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "raw_dataset_sha256_by_timeframe": {
+      "$ref": "#/$defs/hash_map"
+    },
+    "series_sha256_by_timeframe": {
+      "$ref": "#/$defs/hash_map"
+    },
+    "policy_sha256_by_timeframe": {
+      "$ref": "#/$defs/hash_map"
+    },
+    "point_count_by_timeframe": {
+      "$ref": "#/$defs/count_map"
+    },
+    "receipt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provider_authenticated": {
+      "const": false
+    },
+    "authority": {
+      "const": "CONTENT_BOUND_ONLY_NOT_PROVIDER_AUTHENTICATED"
+    },
+    "canonical_selection": {
+      "const": null
+    },
+    "certification_authority": {
+      "const": "NONE"
+    },
+    "final_lock_permitted": {
+      "const": false
+    },
+    "structural_mutation_allowed": {
+      "const": false
+    },
+    "instrument_provenance": {
+      "$ref": "urn:neowave:schemas:NEOWAVE_INSTRUMENT_PROVENANCE_1_0"
+    },
+    "instrument_provenance_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "instrument_bound_receipt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "$defs": {
+    "hash_map": {
+      "type": "object",
+      "required": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ],
+      "properties": {
+        "15M": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "1H": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "3H": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "1D": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "1W": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "1M": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "count_map": {
+      "type": "object",
+      "required": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ],
+      "properties": {
+        "15M": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "1H": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "3H": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "1D": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "1W": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "1M": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

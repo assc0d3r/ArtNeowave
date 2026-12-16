@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH2_SOURCE_MANIFEST_1_0",
+  "type": "object",
+  "required": [
+    "schema",
+    "source_id",
+    "instrument_symbol",
+    "instrument_type",
+    "exchange",
+    "venue",
+    "country",
+    "timezone",
+    "currency",
+    "session_model",
+    "timestamp_encoding",
+    "naive_timestamp_policy",
+    "ingestion_mode",
+    "source_reference",
+    "price_basis",
+    "source_artifact_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH2_SOURCE_MANIFEST_1_0"
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instrument_symbol": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instrument_type": {
+      "enum": [
+        "CASH_EQUITY",
+        "CASH_INDEX",
+        "FUTURES_SINGLE_CONTRACT",
+        "FUTURES_CONTINUOUS_CHAIN",
+        "CONTINUOUS_24H_MARKET"
+      ]
+    },
+    "exchange": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country": {
+      "type": "string",
+      "minLength": 2
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "currency": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_model": {
+      "enum": [
+        "EXCHANGE_SESSION",
+        "CONTINUOUS_24H_SINGLE_COUNTRY"
+      ]
+    },
+    "timestamp_encoding": {
+      "enum": [
+        "RFC3339_WITH_OFFSET",
+        "SOURCE_LOCAL_WITH_DECLARED_ZONE"
+      ]
+    },
+    "naive_timestamp_policy": {
+      "enum": [
+        "REJECT",
+        "LOCALIZE_SOURCE_TIMEZONE"
+      ]
+    },
+    "ingestion_mode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "price_basis": {
+      "enum": [
+        "ADJUSTED",
+        "UNADJUSTED"
+      ]
+    },
+    "session_calendar_id": {
+      "type": "string"
+    },
+    "session_calendar_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "country_partition_policy_id": {
+      "type": "string"
+    },
+    "country_partition_policy_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "contract_id": {
+      "type": "string"
+    },
+    "contract_expiry": {
+      "type": "string"
+    },
+    "cash_availability_check": {
+      "type": "string"
+    },
+    "continuous_contract": {
+      "type": "boolean"
+    },
+    "back_adjusted": {
+      "type": "boolean"
+    },
+    "source_artifact_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "venue_mic": {
+      "type": "string",
+      "minLength": 3
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "session_model": {
+            "const": "EXCHANGE_SESSION"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "session_calendar_id",
+          "session_calendar_sha256"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "session_model": {
+            "const": "CONTINUOUS_24H_SINGLE_COUNTRY"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "country_partition_policy_id",
+          "country_partition_policy_sha256"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "instrument_type": {
+            "const": "FUTURES_SINGLE_CONTRACT"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "contract_id",
+          "contract_expiry",
+          "cash_availability_check"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "instrument_type": {
+            "const": "FUTURES_CONTINUOUS_CHAIN"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "continuous_contract",
+          "cash_availability_check"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": false
+}

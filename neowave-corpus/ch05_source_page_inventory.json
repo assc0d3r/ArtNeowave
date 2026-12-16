@@ -1,0 +1,913 @@
+{
+  "schema": "NEOWAVE_CH5_SOURCE_PAGE_INVENTORY_V1",
+  "source_title": "Mastering Elliott Wave",
+  "authors": [
+    "Glenn Neely",
+    "Eric Hall"
+  ],
+  "edition": "Version 2.0 / revised April 1990",
+  "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_pdf_page_count": 513,
+  "chapter": 5,
+  "chapter_title": "Central Considerations",
+  "chapter_index_page_range": "5-1..5-67",
+  "physical_pdf_pages": [
+    184,
+    250
+  ],
+  "pdf_footer_pages": [
+    172,
+    238
+  ],
+  "page_mapping_policy": "The chapter index range is inherited from MASTER_BIBLE_SOURCE_V2; physical PDF page and PDF footer page are separate coordinates. Individual printed chapter-page locators are not inferred from OCR line numbers.",
+  "section_physical_page_ranges": [
+    {
+      "physical_pdf_pages": [
+        184,
+        185
+      ],
+      "section": "CHAPTER_TOC"
+    },
+    {
+      "physical_pdf_pages": [
+        186,
+        187
+      ],
+      "section": "POLYWAVE_INTRO_AND_IMPULSIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        188,
+        190
+      ],
+      "section": "IMPULSE_ESSENTIAL_CONSTRUCTION"
+    },
+    {
+      "physical_pdf_pages": [
+        191,
+        192
+      ],
+      "section": "IMPULSE_EXTENSION_RULE_AND_EXCEPTIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        193,
+        197
+      ],
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION"
+    },
+    {
+      "physical_pdf_pages": [
+        198,
+        198
+      ],
+      "section": "IMPULSE_EQUALITY"
+    },
+    {
+      "physical_pdf_pages": [
+        199,
+        200
+      ],
+      "section": "IMPULSE_OVERLAP_AND_REVIEW"
+    },
+    {
+      "physical_pdf_pages": [
+        201,
+        204
+      ],
+      "section": "IMPULSE_BREAKING_POINT_AND_CHANNELING"
+    },
+    {
+      "physical_pdf_pages": [
+        205,
+        205
+      ],
+      "section": "IMPULSE_FIBONACCI"
+    },
+    {
+      "physical_pdf_pages": [
+        206,
+        206
+      ],
+      "section": "IMPULSE_DEGREE"
+    },
+    {
+      "physical_pdf_pages": [
+        207,
+        209
+      ],
+      "section": "IMPULSE_REALISTIC_REPRESENTATIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        210,
+        211
+      ],
+      "section": "CORRECTION_INTRO_AND_ESSENTIAL_RULES"
+    },
+    {
+      "physical_pdf_pages": [
+        212,
+        214
+      ],
+      "section": "FLAT_CONSTRUCTION_AND_VARIATIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        214,
+        219
+      ],
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        220,
+        236
+      ],
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        237,
+        237
+      ],
+      "section": "CORRECTION_ALTERNATION"
+    },
+    {
+      "physical_pdf_pages": [
+        238,
+        238
+      ],
+      "section": "CORRECTION_BREAKING_POINT_AND_CHANNELING"
+    },
+    {
+      "physical_pdf_pages": [
+        239,
+        242
+      ],
+      "section": "CORRECTION_FIBONACCI_AND_DEGREE"
+    },
+    {
+      "physical_pdf_pages": [
+        243,
+        248
+      ],
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS"
+    },
+    {
+      "physical_pdf_pages": [
+        249,
+        250
+      ],
+      "section": "CHAPTER_TRANSITION"
+    }
+  ],
+  "page_count": 67,
+  "human_verified_all_pages": false,
+  "visual_figure_review_complete": false,
+  "pages": [
+    {
+      "physical_pdf_page": 184,
+      "chapter_index_page": "5-1",
+      "pdf_footer_page": 172,
+      "section": "CHAPTER_TOC",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 185,
+      "chapter_index_page": "5-2",
+      "pdf_footer_page": 173,
+      "section": "CHAPTER_TOC",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 186,
+      "chapter_index_page": "5-3",
+      "pdf_footer_page": 174,
+      "section": "POLYWAVE_INTRO_AND_IMPULSIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 187,
+      "chapter_index_page": "5-4",
+      "pdf_footer_page": 175,
+      "section": "POLYWAVE_INTRO_AND_IMPULSIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 188,
+      "chapter_index_page": "5-5",
+      "pdf_footer_page": 176,
+      "section": "IMPULSE_ESSENTIAL_CONSTRUCTION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 189,
+      "chapter_index_page": "5-6",
+      "pdf_footer_page": 177,
+      "section": "IMPULSE_ESSENTIAL_CONSTRUCTION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 190,
+      "chapter_index_page": "5-7",
+      "pdf_footer_page": 178,
+      "section": "IMPULSE_ESSENTIAL_CONSTRUCTION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 191,
+      "chapter_index_page": "5-8",
+      "pdf_footer_page": 179,
+      "section": "IMPULSE_EXTENSION_RULE_AND_EXCEPTIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 192,
+      "chapter_index_page": "5-9",
+      "pdf_footer_page": 180,
+      "section": "IMPULSE_EXTENSION_RULE_AND_EXCEPTIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 193,
+      "chapter_index_page": "5-10",
+      "pdf_footer_page": 181,
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 194,
+      "chapter_index_page": "5-11",
+      "pdf_footer_page": 182,
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 195,
+      "chapter_index_page": "5-12",
+      "pdf_footer_page": 183,
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 196,
+      "chapter_index_page": "5-13",
+      "pdf_footer_page": 184,
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 197,
+      "chapter_index_page": "5-14",
+      "pdf_footer_page": 185,
+      "section": "IMPULSE_CONDITIONAL_RULES_AND_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 198,
+      "chapter_index_page": "5-15",
+      "pdf_footer_page": 186,
+      "section": "IMPULSE_EQUALITY",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 199,
+      "chapter_index_page": "5-16",
+      "pdf_footer_page": 187,
+      "section": "IMPULSE_OVERLAP_AND_REVIEW",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 200,
+      "chapter_index_page": "5-17",
+      "pdf_footer_page": 188,
+      "section": "IMPULSE_OVERLAP_AND_REVIEW",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 201,
+      "chapter_index_page": "5-18",
+      "pdf_footer_page": 189,
+      "section": "IMPULSE_BREAKING_POINT_AND_CHANNELING",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 202,
+      "chapter_index_page": "5-19",
+      "pdf_footer_page": 190,
+      "section": "IMPULSE_BREAKING_POINT_AND_CHANNELING",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 203,
+      "chapter_index_page": "5-20",
+      "pdf_footer_page": 191,
+      "section": "IMPULSE_BREAKING_POINT_AND_CHANNELING",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 204,
+      "chapter_index_page": "5-21",
+      "pdf_footer_page": 192,
+      "section": "IMPULSE_BREAKING_POINT_AND_CHANNELING",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 205,
+      "chapter_index_page": "5-22",
+      "pdf_footer_page": 193,
+      "section": "IMPULSE_FIBONACCI",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 206,
+      "chapter_index_page": "5-23",
+      "pdf_footer_page": 194,
+      "section": "IMPULSE_DEGREE",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 207,
+      "chapter_index_page": "5-24",
+      "pdf_footer_page": 195,
+      "section": "IMPULSE_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 208,
+      "chapter_index_page": "5-25",
+      "pdf_footer_page": 196,
+      "section": "IMPULSE_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 209,
+      "chapter_index_page": "5-26",
+      "pdf_footer_page": 197,
+      "section": "IMPULSE_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 210,
+      "chapter_index_page": "5-27",
+      "pdf_footer_page": 198,
+      "section": "CORRECTION_INTRO_AND_ESSENTIAL_RULES",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 211,
+      "chapter_index_page": "5-28",
+      "pdf_footer_page": 199,
+      "section": "CORRECTION_INTRO_AND_ESSENTIAL_RULES",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 212,
+      "chapter_index_page": "5-29",
+      "pdf_footer_page": 200,
+      "section": "FLAT_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 213,
+      "chapter_index_page": "5-30",
+      "pdf_footer_page": 201,
+      "section": "FLAT_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 214,
+      "chapter_index_page": "5-31",
+      "pdf_footer_page": 202,
+      "section": "FLAT_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 215,
+      "chapter_index_page": "5-32",
+      "pdf_footer_page": 203,
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 216,
+      "chapter_index_page": "5-33",
+      "pdf_footer_page": 204,
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 217,
+      "chapter_index_page": "5-34",
+      "pdf_footer_page": 205,
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 218,
+      "chapter_index_page": "5-35",
+      "pdf_footer_page": 206,
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 219,
+      "chapter_index_page": "5-36",
+      "pdf_footer_page": 207,
+      "section": "ZIGZAG_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 220,
+      "chapter_index_page": "5-37",
+      "pdf_footer_page": 208,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 221,
+      "chapter_index_page": "5-38",
+      "pdf_footer_page": 209,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 222,
+      "chapter_index_page": "5-39",
+      "pdf_footer_page": 210,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 223,
+      "chapter_index_page": "5-40",
+      "pdf_footer_page": 211,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 224,
+      "chapter_index_page": "5-41",
+      "pdf_footer_page": 212,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 225,
+      "chapter_index_page": "5-42",
+      "pdf_footer_page": 213,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 226,
+      "chapter_index_page": "5-43",
+      "pdf_footer_page": 214,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 227,
+      "chapter_index_page": "5-44",
+      "pdf_footer_page": 215,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 228,
+      "chapter_index_page": "5-45",
+      "pdf_footer_page": 216,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 229,
+      "chapter_index_page": "5-46",
+      "pdf_footer_page": 217,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 230,
+      "chapter_index_page": "5-47",
+      "pdf_footer_page": 218,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 231,
+      "chapter_index_page": "5-48",
+      "pdf_footer_page": 219,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 232,
+      "chapter_index_page": "5-49",
+      "pdf_footer_page": 220,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 233,
+      "chapter_index_page": "5-50",
+      "pdf_footer_page": 221,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 234,
+      "chapter_index_page": "5-51",
+      "pdf_footer_page": 222,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 235,
+      "chapter_index_page": "5-52",
+      "pdf_footer_page": 223,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 236,
+      "chapter_index_page": "5-53",
+      "pdf_footer_page": 224,
+      "section": "TRIANGLE_CONSTRUCTION_AND_VARIATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 237,
+      "chapter_index_page": "5-54",
+      "pdf_footer_page": 225,
+      "section": "CORRECTION_ALTERNATION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 238,
+      "chapter_index_page": "5-55",
+      "pdf_footer_page": 226,
+      "section": "CORRECTION_BREAKING_POINT_AND_CHANNELING",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 239,
+      "chapter_index_page": "5-56",
+      "pdf_footer_page": 227,
+      "section": "CORRECTION_FIBONACCI_AND_DEGREE",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 240,
+      "chapter_index_page": "5-57",
+      "pdf_footer_page": 228,
+      "section": "CORRECTION_FIBONACCI_AND_DEGREE",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 241,
+      "chapter_index_page": "5-58",
+      "pdf_footer_page": 229,
+      "section": "CORRECTION_FIBONACCI_AND_DEGREE",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 242,
+      "chapter_index_page": "5-59",
+      "pdf_footer_page": 230,
+      "section": "CORRECTION_FIBONACCI_AND_DEGREE",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 243,
+      "chapter_index_page": "5-60",
+      "pdf_footer_page": 231,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 244,
+      "chapter_index_page": "5-61",
+      "pdf_footer_page": 232,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 245,
+      "chapter_index_page": "5-62",
+      "pdf_footer_page": 233,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 246,
+      "chapter_index_page": "5-63",
+      "pdf_footer_page": 234,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 247,
+      "chapter_index_page": "5-64",
+      "pdf_footer_page": 235,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 248,
+      "chapter_index_page": "5-65",
+      "pdf_footer_page": 236,
+      "section": "CORRECTION_REALISTIC_REPRESENTATIONS",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": true,
+      "figure_visual_review": "PENDING",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 249,
+      "chapter_index_page": "5-66",
+      "pdf_footer_page": 237,
+      "section": "CHAPTER_TRANSITION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    },
+    {
+      "physical_pdf_page": 250,
+      "chapter_index_page": "5-67",
+      "pdf_footer_page": 238,
+      "section": "CHAPTER_TRANSITION",
+      "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "text_extraction": "OCR_DERIVED_OR_TEXT_LAYER; SOURCE_PDF_IS_AUTHORITY",
+      "figure_present_or_possible": false,
+      "figure_visual_review": "NOT_REQUIRED_BY_PAGE_INVENTORY",
+      "human_page_attestation": false
+    }
+  ],
+  "known_scope_limits": [
+    "Figures are inventoried but not all visually attested in this release.",
+    "Qualitative language is not converted to numeric thresholds unless the source specifies them.",
+    "No deterministic Chapter 5 price-target equation is claimed.",
+    "Source-derived evidence remains non-certifying; CH6+ confirmation remains downstream."
+  ]
+}

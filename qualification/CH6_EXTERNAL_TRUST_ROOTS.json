@@ -1,0 +1,12 @@
+{
+  "schema": "CH6_EXTERNAL_TRUST_ROOTS_V1",
+  "authority_activation_status": "BLOCKED_EXTERNAL_GOVERNANCE_APPROVAL_REQUIRED",
+  "policy": {
+    "provider_role": "MARKET_DATA_PROVIDER",
+    "adjudicator_role": "INDEPENDENT_CH6_ADJUDICATOR",
+    "minimum_distinct_authorities": 2,
+    "fixture_embedded_keys_trusted": false,
+    "self_signed_fixture_permitted": false
+  },
+  "trust_roots": []
+}

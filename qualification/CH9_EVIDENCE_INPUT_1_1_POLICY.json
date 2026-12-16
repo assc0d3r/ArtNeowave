@@ -1,0 +1,54 @@
+{
+  "schema": "CH9_EVIDENCE_INPUT_1_1_POLICY",
+  "status": "IMPLEMENTED_AUTHENTICATION_BLOCKED_PENDING_EXTERNAL_GOVERNANCE",
+  "schema_id": "CH9_EVIDENCE_INPUT_1_0",
+  "evidence_binding": {
+    "ch3_ch4_ch5": "EXACT_COMPOSITE_IDENTITY_ENVELOPE_AND_RECOMPUTED_SHA256; CANDIDATE_ID_AND_TIMEFRAME_MATCH_REQUIRED",
+    "ch6": "EXACT_CANDIDATE_SPECIFIC_RECEIPT_VALIDATED_BY_CH7_RECEIPT_VALIDATOR; RECEIPT_SHA256_AND_COMPOSITE_IDENTITY_MATCH_REQUIRED",
+    "ch7": "EXACT_ROOTED_COMPLEXITY_PROOF_TREE; RECOMPUTED_TREE_HASH; ROOT_CANDIDATE_AND_IDENTITY_MATCH; SAME_DEGREE_AND_COMPACTED_DEGREE_EVIDENCE_RETAINED",
+    "ch8": "EXACT_CH8_INPUT_RECORD_HASH_AND_CANDIDATE_AUDIT_HASH; CH8_INPUT_MUST_DECLARE_THE_SAME_CH3_CH5_IDENTITY",
+    "ohlc": "SOURCE_FILE_SHA256_AND_NORMALIZED_BAR_SHA256_BOTH_BOUND_BY_PROVIDER_SIGNATURE; CONTIGUOUS_BAR_INDEX; STRICT_TIMESTAMP_ORDER; NO_BAR_AFTER_IMMUTABLE_CUTOFF",
+    "pivots": "CH5_IMMUTABLE_PIVOT_LEDGER_SHA256_RECOMPUTED; ENDPOINTS_MATCH_PIVOT_IDS_TIMESTAMPS_PRICES_AND_EXACTLY_ONE_OHLC_BAR; PRICE_WITHIN_BAR_RANGE",
+    "timeframe_cutoff": "TIMEFRAME_FROM_EXACT_UPSTREAM_CANDIDATE; ANALYSIS_CUTOFF_FROM_IMMUTABLE_MANIFEST_ONLY; CH3_AND_CH5_AS_OF_MUST_MATCH"
+  },
+  "external_authentication": {
+    "receipt_schema": "CH6_INDEPENDENT_REPLAY_FIXTURE_V1",
+    "provider_role": "MARKET_DATA_PROVIDER",
+    "adjudicator_role": "INDEPENDENT_CH6_ADJUDICATOR",
+    "signature_algorithm": "ED25519",
+    "required_distinct_authorities": 2,
+    "trust_roots_path": "qualification/CH6_EXTERNAL_TRUST_ROOTS.json",
+    "trust_root_activation_status": "BLOCKED_EXTERNAL_GOVERNANCE_APPROVAL_REQUIRED",
+    "production_trust_root_count": 0,
+    "test_only_keys_permitted_in_production": false,
+    "self_signed_fixture_permitted": false,
+    "adjudicator_must_bind": [
+      "candidate_sha256",
+      "ch6_receipt_sha256",
+      "ohlc_file_sha256",
+      "source_pdf_sha256",
+      "expected_rules"
+    ]
+  },
+  "authority": {
+    "eligible_for_ch9_rule_evaluation_only_after_evidence_verified": true,
+    "final_lock_permitted": false,
+    "certification_authority": "NONE",
+    "structural_mutation_allowed": false,
+    "chapter9_remains_active_required_gate": true
+  },
+  "status_semantics": {
+    "EVIDENCE_VERIFIED": "Every content binding passes and both approved external authority signatures verify.",
+    "FAILED_VALIDATION": "A digest, identity, schema, timeframe, cutoff, pivot/bar or signature binding demonstrably mismatches.",
+    "UNTESTABLE": "Required evidence is missing or production trust roots are not active; never convert to PASS."
+  },
+  "contract_schema": "CH9_EVIDENCE_INPUT_1_1",
+  "contract_version": "1.1",
+  "measured_evidence_policy": {
+    "touchpoints": "Only exact CH3 pivot lineage joined to immutable CH5 pivot ledger and normalized OHLC; construct A-C and B-D from first four pivots; test all six turning points with floating-point roundoff only.",
+    "time": "Derive exact integer-microsecond elapsed durations from sealed CH7 wave endpoints, each matched to immutable CH5 pivots and unique normalized OHLC timestamps; no equality tolerance is invented.",
+    "exception_aspect_1": "Terminal and contracting/expanding Triangle contexts are derived from the identity-bound CH4 series, CH5 construction audit and measured geometry. Multiwave termination remains UNTESTABLE absent an explicit termination receipt. CH3/CH4 pre-Breaking-Point failure coverage remains partial, so eligibility cannot PASS.",
+    "exception_aspect_2": "Derive 2-4 line crossing and triangle apex-time continuation directly from normalized authenticated OHLC; caller flags are never accepted.",
+    "authentication": "Measured outputs are actionable only when the two-authority MDA signature is verified against active pinned trust roots. CH7 remains non-gating; no CH9 final-lock permission."
+  }
+}

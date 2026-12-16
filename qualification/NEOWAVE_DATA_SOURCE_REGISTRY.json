@@ -1,0 +1,9 @@
+{
+  "schema": "NEOWAVE_DATA_SOURCE_REGISTRY_V1",
+  "status": "PENDING_APPROVAL",
+  "approved_authorities": {},
+  "approval_reference": null,
+  "approved_by": null,
+  "approved_at": null,
+  "note": "No external or user-provided data source authority has been approved for certification. Raw data hashes remain recorded as provenance evidence, not independent source authentication."
+}

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#242726" />
+  <meta name="neowave-build" content="4.17-M3-CH3-CH12-SDE-CSEA-POSTBOOK-RECON-1.4" />
+  <meta name="description" content="NEOWAVE Intelligence Terminal — structural research, locked chronology and decision intelligence." />
+  <title>NEOWAVE Intelligence Terminal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@300;400;500;600&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=3.3.30-forward-target-gate" />
+</head>
+<body data-theme="haruna-reference" class="haruna-start">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div>
+    <div class="wave wave-1"></div><div class="wave wave-2"></div>
+  </div>
+
+  <section id="landing" class="landing hidden">
+    <div class="landing-shell">
+      <section class="hero-panel liquid-glass-strong">
+        <nav class="hero-nav">
+          <button class="brand brand-button" data-action="enter-terminal" aria-label="Open NEOWAVE terminal">
+            <span class="brand-mark">N</span><span class="brand-word">NEOWAVE</span>
+          </button>
+          <div class="nav-actions"><button class="pill liquid-glass" data-action="open-theme">THEME</button><button class="pill liquid-glass" data-action="enter-terminal">TERMINAL</button></div>
+        </nav>
+        <div class="hero-center">
+          <div class="hero-sigil">N</div>
+          <div class="eyebrow">STRUCTURAL RESEARCH OS</div>
+          <h1>Decode the <em>structure</em><br>behind the market.</h1>
+          <p class="hero-copy">Canonical NEOWAVE analysis, evidence reconciliation, permanent locked chronology and decision intelligence — presented through one auditable research surface.</p>
+          <div class="hero-actions">
+            <button class="cta liquid-glass-strong" data-action="enter-analyze"><span>Analyze a Stock</span><span class="cta-icon">→</span></button>
+            <button class="cta secondary liquid-glass" data-action="open-library"><span>Open Library</span><span class="cta-icon">↗</span></button>
+          </div>
+          <div class="hero-pills"><span class="chip liquid-glass">Structural Firewall</span><span class="chip liquid-glass">Evidence Ledger</span><span class="chip liquid-glass">Locked Chronology</span></div>
+        </div>
+        <div class="hero-quote"><span class="quote-label">SINGLE SOURCE OF TRUTH</span><p>Analysis first. <em>Presentation second.</em></p><div class="quote-author"><span></span><b>NEOWAVE INTELLIGENCE TERMINAL</b><span></span></div></div>
+      </section>
+
+      <aside class="landing-side">
+        <div class="top-utility"><div class="social-pill liquid-glass"><span>LOCK</span><span>●</span><span>VALIDATE</span><span>→</span></div><button class="round-btn liquid-glass" data-action="open-theme" aria-label="Theme">✦</button></div>
+        <div class="ecosystem-card liquid-glass"><span class="micro-label">RESEARCH ECOSYSTEM</span><h3>Every completed analytical state preserved.</h3><p>The terminal archives canonical locks, deltas, evidence, scenarios, levels and forecast outcomes without recalculating structural conclusions in the UI.</p></div>
+        <div class="feature-stack liquid-glass">
+          <div class="feature-row">
+            <article class="feature-card liquid-glass"><span class="feature-icon">⌁</span><div><span class="micro-label">STRUCTURE</span><h4>Canonical Engine</h4></div></article>
+            <article class="feature-card liquid-glass"><span class="feature-icon">◎</span><div><span class="micro-label">EVIDENCE</span><h4>Metric Intelligence</h4></div></article>
+          </div>
+          <article class="archive-card liquid-glass"><div class="archive-visual"><span class="pulse-ring"></span><span class="pulse-ring r2"></span><span class="pulse-dot"></span></div><div class="archive-text"><span class="micro-label">ANALYSIS VAULT</span><h4>Permanent stock workspaces</h4><p>Saved in a server-side database and retrieved by symbol, exchange, state or analysis lock.</p></div><button class="plus-button" data-action="open-library">+</button></article>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main id="app" class="app" aria-hidden="false">
+    <aside class="sidebar liquid-glass-strong">
+      <button class="brand app-brand" data-action="go-home"><span class="brand-mark">N</span><span class="brand-word">NEOWAVE</span></button>
+      <nav class="side-nav" id="sideNav">
+        <span class="nav-section-label">NEOWAVE</span>
+        <button class="nav-item active" data-page="command"><span>◉</span><b>Atlas</b><i>01</i></button>
+        <button class="nav-item" data-page="analyze"><span>⌁</span><b>Analyze</b><i>02</i></button>
+        <button class="nav-item" data-page="connectors"><span>◫</span><b>Connectors</b><i>03</i></button>
+        <button class="nav-item" data-page="ier-upload"><span>⇧</span><b>IER Canon</b><i>04</i></button>
+        <button class="nav-item" data-page="library"><span>▤</span><b>Library</b><i id="libraryCount">0</i></button>
+        <span class="nav-section-label">RESEARCH</span>
+        <button class="nav-item" data-page="radar"><span>◎</span><b>Radar</b><i>05</i></button>
+        <button class="nav-item" data-page="compare"><span>⇆</span><b>Compare</b><i>06</i></button>
+        <button class="nav-item" data-page="performance"><span>⌇</span><b>Performance</b><i>07</i></button>
+        <span class="nav-section-label">SYSTEM</span>
+        <button class="nav-item" data-page="audit"><span>✓</span><b>Integrity</b><i>08</i></button>
+        <button class="nav-item" data-page="settings"><span>⚙</span><b>Settings</b><i>09</i></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot" id="sidebarStatusDot"></span><div><strong id="sidebarVersion">NEOWAVE</strong><small id="sidebarStatus">Connecting…</small></div></div>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar liquid-glass">
+        <div class="market-id"><span class="market-kicker">NEOWAVE INTELLIGENCE TERMINAL</span><strong id="topbarTitle">Command Center</strong></div>
+        <div class="topbar-actions"><div class="dna-lock-badge" id="dnaLockBadge"><span class="dna-lock-glyph">⬢</span><b>DNA / GOSPEL GUARDED</b><small>SDE-1.0</small></div><div class="data-badge" id="systemBadge"><span class="status-dot"></span> SYSTEM CHECK</div><button class="icon-btn liquid-glass" data-action="open-theme" aria-label="Theme">◐</button><button class="icon-btn liquid-glass" id="motionToggle" aria-label="Toggle motion">≈</button><button class="avatar">N</button></div>
+      </header>
+
+      <div class="page-stack">
+        <section class="page active reference-command" data-page="command">
+  <div class="ref-command-canvas" aria-hidden="true">
+    <div class="ref-scanline"></div>
+    <div class="ref-grid-floor"></div>
+    <div class="ref-central-halo"></div>
+    <img class="ref-central-visual" src="/assets/haruna-central-visual-focus.jpg" alt="">
+    <div class="ref-central-ring ring-a"></div>
+    <div class="ref-central-ring ring-b"></div>
+    <div class="ref-central-ring ring-c"></div>
+  </div>
+  <div class="reference-command-overlay">
+    <header class="ref-top-controls">
+      <button class="ref-market-open" id="refMarketOpen"><i></i> MARKET OPEN</button>
+      <button class="ref-exchange" id="refExchange">NSE <span>⌄</span></button>
+      <button class="ref-icon-btn" id="refBell" aria-label="Notifications">♧</button>
+      <button class="ref-avatar">N</button>
+    </header>
+
+    <aside class="ref-sidebar" aria-label="NEOWAVE navigation">
+      <button class="ref-brand" data-page-link="command"><span class="ref-brand-mark">N</span><span><b>NEOWAVE</b><small>V4.17.0</small></span></button>
+      <div class="ref-chapter">Chapter 3<br><strong>Source-Hardened<br>Fullstack Release</strong></div>
+      <nav>
+        <button class="ref-nav active" data-page-link="command"><span>⌂</span><b>Command Center</b></button>
+        <button class="ref-nav" data-page-link="analyze"><span>⌁</span><b>Analyze</b></button>
+        <button class="ref-nav" data-page-link="connectors"><span>◫</span><b>Data Sources</b></button>
+        <button class="ref-nav" data-page-link="library"><span>◫</span><b>Library</b></button>
+        <button class="ref-nav" data-page-link="radar"><span>◎</span><b>Radar</b></button>
+        <button class="ref-nav" data-page-link="compare"><span>⇄</span><b>Compare</b></button>
+        <button class="ref-nav" data-page-link="performance"><span>▥</span><b>Performance</b></button>
+        <button class="ref-nav" data-page-link="audit"><span>◈</span><b>Audit</b></button>
+        <button class="ref-nav" data-page-link="settings"><span>⚙</span><b>Settings</b></button>
+      </nav>
+      <div class="ref-sidebar-footer"><i></i><b>NEOWAVE V4.17 M3</b><small>Intelligence Connectors<br>DNA Locked Fullstack</small><span>SHA-256<br><code id="refEngineHash">—</code></span></div>
+    </aside>
+
+    <section class="ref-panel ref-market-overview" data-ref-panel="overview">
+      <div class="ref-panel-head"><b>MARKET OVERVIEW</b><button data-ref-action="overview">›</button></div>
+      <div class="ref-subhead">INDICES</div>
+      <div id="refIndices" class="ref-rows"></div>
+      <div class="ref-subhead">SECTOR PERFORMANCE</div>
+      <div id="refSectors" class="ref-sector-rows"></div>
+    </section>
+
+    <section class="ref-panel ref-volume-panel" data-ref-panel="volume">
+      <div class="ref-panel-head"><b>VOLUME &amp; VOLATILITY</b><button data-ref-action="volume">›</button></div>
+      <canvas id="refVolumeCanvas" height="92"></canvas>
+      <div class="ref-stat-pair"><div><span>VOL</span><b id="refVol">—</b><em id="refVolChg">—</em></div><div><span>VIX</span><b id="refVix">—</b><em id="refVixChg">—</em></div></div>
+    </section>
+
+    <section class="ref-panel ref-global-panel" data-ref-panel="global">
+      <div class="ref-panel-head"><b>GLOBAL MARKETS</b><button data-ref-action="global">›</button></div>
+      <div id="refGlobal" class="ref-rows"></div>
+    </section>
+
+    <section class="ref-panel ref-movers-panel" data-ref-panel="movers">
+      <div class="ref-panel-head"><b>TOP MOVERS (NSE)</b><button data-ref-action="movers">›</button></div>
+      <div class="ref-table-head"><span>SYMBOL</span><span>PRICE</span><span>CHANGE%</span></div>
+      <div id="refMovers" class="ref-movers"></div>
+    </section>
+
+    <section class="ref-panel ref-trend-panel" data-ref-panel="trend">
+      <div class="ref-panel-head"><b>SECTOR TREND</b><button data-ref-action="trend">›</button></div>
+      <canvas id="refTrendCanvas" height="105"></canvas>
+      <div id="refTrendLegend" class="ref-trend-legend"></div>
+    </section>
+
+    <section class="ref-panel ref-sentiment-panel" data-ref-panel="sentiment">
+      <div class="ref-panel-head"><b>SENTIMENT</b><button data-ref-action="sentiment">›</button></div>
+      <div class="ref-sentiment-body"><div class="ref-donut" id="refDonut"><strong id="refSentimentPct">—</strong><span id="refSentimentLabel">LIVE</span></div><div class="ref-sentiment-stats"><div><span>ADV/DEC</span><b id="refAdvDec">—</b></div><div><span>FII FLOW</span><b id="refFii">—</b></div><div><span>DII FLOW</span><b id="refDii">—</b></div></div></div>
+    </section>
+
+    <section class="ref-panel ref-news-panel" data-ref-panel="news">
+      <div class="ref-panel-head"><b>NEWS &amp; UPDATES</b><button data-ref-action="news">›</button></div>
+      <div id="refNews" class="ref-news"></div>
+    </section>
+
+    <div class="ref-bottom-cards">
+      <button data-stocktab-jump="neowave"><small>Q1</small><b>STRUCTURE</b><span>WAVE STATE · LEVELS · SCENARIOS</span><i>›</i></button>
+      <button data-stocktab-jump="metrics"><small>Q2</small><b>TECHNICAL</b><span>MOMENTUM · VOLATILITY · FLOW</span><i>›</i></button>
+      <button data-stocktab-jump="research"><small>Q3</small><b>RESEARCH</b><span>BUSINESS · GOVERNANCE · MACRO</span><i>›</i></button>
+      <button data-stocktab-jump="dcf"><small>Q4</small><b>VALUATION</b><span>DCF · REVERSE DCF · STRESS</span><i>›</i></button>
+      <div class="ref-terminal-mark"><b>SDE-1.0</b><span>DISCOVERY ONLY<br>CH3 → CH12 → SCG → MQG</span><em>◆</em></div>
+    </div>
+  </div>
+  <div class="ref-live-toast" id="refLiveToast">Loading live market intelligence…</div>
+</section>
+<section class="page" data-page="analyze">
+          <div class="page-heading"><div><span class="eyebrow">ANALYZE</span><h2>Start a canonical <em>structural run.</em></h2></div></div>
+          <div class="analyze-layout">
+            <div class="analyze-card liquid-glass-strong">
+              <span class="micro-label">LOCAL NEOWAVE ENGINE BRIDGE</span>
+              <label class="searchbox"><select id="exchangeInput" aria-label="Exchange"><option value="NSE">NSE</option><option value="BSE">BSE</option></select><input id="stockInput" autocomplete="off" placeholder="Symbol" /><button id="runBtn">RUN NEOWAVE →</button></label>
+              <div class="bridge-status" id="bridgeStatus">Checking engine bridge…</div>
+              <div class="mode-grid"><div class="mode active"><b>SDE → CH3–CH12 guarded discovery</b><small>SDE-1.0 now discovers deterministic structural candidates from completed OHLC before canonical adjudication. Candidates remain DISCOVERED_NOT_PROMOTED until downstream CH3 → CH12 → SCG → MQG gates are satisfied.</small></div><div class="mode"><b>Fail-closed structural firewall</b><small>No SDE candidate is promoted to canonical PRIMARY, no endpoint is invented, and no supporting layer may mutate canonical structure.</small></div></div>
+              <div class="import-zone ohlc-upload-zone">
+                <div class="bundle-zone-head"><div><span class="micro-label">UNIFIED MARKET EVIDENCE INTAKE</span><h3>One click → OHLC + chart workspace</h3></div><span class="badge" id="workspaceSetBadge">0 files</span></div>
+                <p>Choose all market files in one browser action. CSV files become canonical OHLC inputs for <b>1H · 3H · 1D · 1W · 1M</b>, with optional <b>15M</b> for the 15M-first MFE-MTF layer; chart images become read-only visual evidence for <b>15M · 1M · 6M · 1W · 1D · 3H · 1H</b>. Timeframes are inferred from filenames and, for OHLC CSVs, timestamp cadence when the filename is ambiguous; every file is SHA-256 recorded.</p>
+                <div class="workspace-upload-card">
+                  <input type="file" id="workspaceFiles" accept=".csv,text/csv,.png,.jpg,.jpeg,.webp,.zip,application/zip" multiple />
+                  <button class="small-cta" id="uploadWorkspaceBtn">UPLOAD ALL FILES — ONE CLICK</button>
+                  <button class="ghost-btn" id="clearWorkspaceBtn">Clear Selection</button>
+                  <small>Recommended filenames: SYMBOL_1H.csv · SYMBOL_3H.csv · SYMBOL_1D.csv · SYMBOL_1W.csv · SYMBOL_1M.csv · optional SYMBOL_15M.csv plus matching 15M/1H/3H/1D/1W/1M/6M chart images. If a CSV filename has no timeframe, NEOWAVE infers it from timestamp cadence. A ZIP containing the same files is also accepted.</small>
+                </div>
+                <div id="workspaceFileList" class="workspace-file-list"></div>
+                <pre id="ohlcUploadResult" class="import-result">Select the complete OHLC + chart set, then upload once.</pre>
+                <div class="workspace-legacy-toggle"><label><input type="checkbox" id="useUploadedOhlc" checked> <span>Use uploaded canonical OHLC for next analysis</span></label><span id="ohlcSetBadge" class="badge">0 / 5 core · 15M optional</span></div>
+                <div class="ohlc-grid compact-slots">
+                  <label class="ohlc-slot"><span>1H</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="1H"><small>canonical fallback</small></label>
+                  <label class="ohlc-slot"><span>3H</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="3H"><small>canonical fallback</small></label>
+                  <label class="ohlc-slot"><span>1D</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="1D"><small>canonical fallback</small></label>
+                  <label class="ohlc-slot"><span>1W</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="1W"><small>canonical fallback</small></label>
+                  <label class="ohlc-slot"><span>1M</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="1M"><small>canonical fallback</small></label>
+                  <label class="ohlc-slot optional"><span>15M</span><input type="file" accept=".csv,text/csv" data-ohlc-tf="15M"><small>15M optional MFE-MTF forecast input</small></label>
+                </div>
+                <div class="ohlc-actions"><button class="ghost-btn" id="uploadOhlcBtn">Validate Fallback OHLC Slots</button><button class="ghost-btn" id="clearOhlcBtn">Clear Slot Selections</button></div>
+              </div>
+              <div class="import-zone fullstack-import-zone">
+                <div class="bundle-zone-head"><div><span class="micro-label">FULLSTACK EVIDENCE BUNDLE — RECOMMENDED</span><h3>One ZIP → complete research workspace</h3></div><span class="badge constructive">STRUCTURE STATE</span></div>
+                <p>Upload one evidence ZIP containing one or more canonical LOCKED_ANALYSIS V2.2 records plus optional FULLSTACK runtime, metric states, DCF workbook, render payload, page plan, OHLC/evidence files. Locks are imported chronologically; every supporting artifact remains read-only and subordinate to the newest canonical lock.</p>
+                <div class="import-actions"><input type="file" id="bundleFile" accept="application/zip,.zip,application/json,.json" /><button class="small-cta" id="bundleImportBtn">Validate & Import FULLSTACK</button></div>
+                <div class="bundle-invariants"><span>✓ ZIP path traversal protection</span><span>✓ SHA-256 reconciliation</span><span>✓ Runtime/metric/render consistency</span><span>✓ DCF read-only parsing</span></div>
+                <pre id="bundleImportResult" class="import-result">Awaiting FULLSTACK ZIP…</pre>
+              </div>
+              <div class="import-zone legacy-import-zone">
+                <span class="micro-label">CANONICAL LOCK ONLY</span>
+                <p>Use the legacy path when you have only a LOCKED_ANALYSIS V2.2 JSON. This remains fully supported.</p>
+                <div class="import-actions"><input type="file" id="lockFile" accept="application/json,.json" /><button class="ghost-btn" id="importBtn">Validate & Import Lock</button></div>
+                <pre id="importResult" class="import-result">Awaiting lock…</pre>
+              </div>
+              <div class="import-zone legacy-import-zone">
+                <span class="micro-label">IER-OS 2.0 · SEPARATE CANONICAL RESEARCH FACILITY</span>
+                <p>Upload a stock-bound 33-section IER canonical JSON/ZIP without mixing it with the OHLC or FULLSTACK import paths.</p>
+                <div class="import-actions"><button class="small-cta" data-page-link="ier-upload">OPEN IER CANON UPLOAD</button></div>
+              </div>
+            </div>
+            <div class="run-preview liquid-glass"><span class="micro-label">EXECUTION CHRONOLOGY</span><div id="runJourney" class="run-journey idle"><div class="run-ring"><span>N</span></div><h3>Ready for analysis</h3><p>Successful canonical locks are stored in SQLite, versioned against the prior stock state, and made retrievable immediately.</p></div></div>
+          </div>
+        </section>
+
+        
+<section class="page" data-page="connectors">
+  <div class="page-heading">
+    <div><span class="eyebrow">V4.17 · MILESTONE 3</span><h2>Intelligence <em>Connectors.</em></h2><p class="muted">IER-OS 2.0 institutional research: 33-section locked research record + 13 optional modules, backed by source-gated M3 connectors. Supporting layers never mutate the canonical NEOWAVE structural lock.</p></div>
+    <div class="connector-symbol-bar"><select id="connectorExchange"><option>NSE</option><option>BSE</option></select><input id="connectorSymbol" placeholder="TCS" autocomplete="off"/><button class="small-cta" id="connectorRefresh">Refresh</button></div>
+  </div>
+  <div id="connectorSummary" class="connector-summary-grid"></div>
+  <div id="connectorModules" class="connector-module-grid"></div>
+  <div class="full-panel liquid-glass connector-provenance-panel">
+    <div class="panel-head"><div><span class="micro-label">SOURCE → VALIDATION → COVERAGE → PROVENANCE</span><h3>Connector audit surface</h3></div><button class="ghost-btn" id="connectorReset">Reset symbol inputs</button></div>
+    <div id="connectorCoverage" class="connector-coverage-grid"></div>
+  </div>
+</section>
+
+<section class="page" data-page="ier-upload">
+  <div class="page-heading">
+    <div><span class="eyebrow">IER-RESEARCH-INGRESS-1.0 · WINDOWS LOCAL</span><h2>Upload IER <em>Canonical Research.</em></h2><p class="muted">Stock-bound JSON or ZIP ingress for the 33-section IER-OS 2.0 research canon. Validation is fail-closed. The uploaded record is read-only supporting intelligence and cannot mutate NEOWAVE structure, SCG, MQG, LEVEL_LOCK or Decision Map.</p></div>
+    <div class="inline-actions"><button class="ghost-btn" id="ierStatusRefresh">Refresh Status</button></div>
+  </div>
+  <div class="ier-upload-grid">
+    <article class="full-panel liquid-glass-strong">
+      <div class="panel-head"><div><span class="micro-label">STOCK-BOUND TARGET</span><h3>1 Canon → 1 Stock</h3></div><span class="badge constructive">READ ONLY</span></div>
+      <div class="connector-symbol-bar"><select id="ierExchange"><option>NSE</option><option>BSE</option></select><input id="ierSymbol" placeholder="AWHCL" autocomplete="off"/><button class="small-cta" id="ierLoadStatus">Check</button></div>
+      <div class="ier-upload-zone">
+        <span class="micro-label">CANONICAL JSON OR ZIP</span>
+        <h3>Drop the IER canon here</h3>
+        <p class="muted">Accepted: <code>NEOWAVE_IER_CANONICAL_RESEARCH_INPUT</code> JSON v1.0.0, or a ZIP containing exactly one canonical JSON. The embedded ticker/exchange must match the selected target.</p>
+        <input type="file" id="ierCanonFile" accept="application/json,.json,application/zip,.zip"/>
+        <div class="import-actions"><button class="small-cta" id="ierUploadBtn">UPLOAD + VALIDATE IER CANON</button><button class="ghost-btn" id="ierClearBtn">Clear</button></div>
+      </div>
+      <pre id="ierUploadResult" class="import-result">Select a stock and canonical IER JSON/ZIP.</pre>
+    </article>
+    <article class="full-panel liquid-glass">
+      <div class="panel-head"><div><span class="micro-label">CURRENT / PRIOR LOCK</span><h3>Ingress Status</h3></div><span class="badge" id="ierStatusBadge">NOT LOADED</span></div>
+      <div id="ierStatusGrid" class="ier-status-grid"></div>
+      <div class="ier-firewall"><span>FIREWALL</span><b>structural_mutation_allowed = false</b><small>Research canon feeds the controller's institutional_research field only.</small></div>
+    </article>
+  </div>
+</section>
+
+<section class="page" data-page="library">
+          <div class="page-heading"><div><span class="eyebrow">STOCK LIBRARY</span><h2>Every analysis, <em>ready to retrieve.</em></h2></div><div class="inline-actions"><button class="ghost-btn" id="exportLibrary">Export Index JSON</button><button class="small-cta" data-page-link="analyze">+ Analyze Stock</button></div></div>
+          <div class="library-toolbar liquid-glass"><input id="librarySearch" placeholder="Search symbol, company, ISIN, state..." /><input id="libraryFilter" placeholder="Filter state (optional)" /><select id="librarySort"><option value="recent">Most recent</option><option value="confidence">Confidence</option><option value="symbol">Symbol</option></select></div>
+          <div id="libraryGrid" class="library-grid"></div>
+        </section>
+
+        <section class="page" data-page="stock">
+          <div class="stock-header liquid-glass"><div><span class="micro-label" id="stockExchange">—</span><h2 id="stockName">Select a saved stock</h2><div class="stock-meta"><b id="stockSymbol">—</b><span id="stockSector">—</span><span id="stockTimestamp">—</span></div></div><div class="stock-price"><strong id="stockPrice">₹—</strong><span id="stockMove">—</span></div><div class="stock-actions"><button class="ghost-btn" id="favoriteBtn">☆ Favourite</button><button class="small-cta" id="rerunBtn">Run Update →</button></div></div>
+          <div class="stock-tabs" id="stockTabs"><button class="active" data-stocktab="overview">Overview</button><button data-stocktab="neowave">NEOWAVE</button><button data-stocktab="metrics">Metrics</button><button data-stocktab="render">Research Pages</button><button data-stocktab="infographics">Infographics</button><button data-stocktab="research">Institutional Research</button><button data-stocktab="dcf">DCF</button><button data-stocktab="scenarios">Scenarios</button><button data-stocktab="detailed-report">Detailed Report</button><button data-stocktab="chronology">Chronology</button><button data-stocktab="audit">Audit</button><button data-stocktab="raw">Raw Lock</button></div>
+
+          <div class="stock-tab active" data-stocktab="overview"><div class="stock-grid">
+            <article class="panel stock-chart liquid-glass-strong" id="stockChartPanel"><div class="panel-head"><div><span class="micro-label">INTERACTIVE CANONICAL PRICE MAP</span><h3 id="stockChartTitle">—</h3><small class="chart-help">Click chart for fullscreen · wheel = zoom · drag = pan · move = inspect wave/target values</small></div><div class="chart-head-actions"><button class="ghost-btn" id="chartFullscreenBtn" type="button">⛶ Full Screen</button><button class="ghost-btn" id="chartResetBtn" type="button">Reset View</button><span class="badge" id="chartDataBadge">LOCK DATA</span></div></div><div class="chart-overlay-toolbar"><div id="scenarioWaveToolbar" class="scenario-wave-toolbar"></div><label class="chart-target-toggle"><input id="chartTargetToggle" type="checkbox" checked /> Show proposed targets</label></div><div class="chart-canvas-wrap"><canvas id="stockChart" height="420" aria-label="Interactive NEOWAVE price chart"></canvas><div id="chartHoverReadout" class="chart-hover-readout hidden"></div></div><div class="chart-interaction-note">Scenario wave labels are provisional scenario-local provenance. Target bands are source-authorized governed targets only; they do not certify or lock a level.</div><div id="stockChartEmpty" class="empty-overlay hidden"><div class="chart-empty-card"><strong>Canonical series not attached</strong><p id="stockChartEmptyText">The terminal will not synthesize price history.</p><label class="small-cta chart-upload-btn">Attach Canonical OHLC CSV<input id="ohlcFile" type="file" accept=".csv,text/csv" hidden /></label><small id="ohlcAttachResult">The CSV filename and SHA-256 must match this lock's canonical source manifest.</small></div></div></article>
+            <article class="panel state-panel liquid-glass-strong"><span class="micro-label">CANONICAL STATE</span><h3 id="structuralState">UNRESOLVED</h3><div class="radial-gauge small" id="stockGauge" style="--value:0"><div><strong id="confidenceValue">—</strong><span>STRUCTURAL</span></div></div><div class="state-scores"><div><span>Evidence</span><b id="evidenceScore">—</b></div><div><span>Data Quality</span><b id="qualityScore">—</b></div><div><span>Execution</span><b id="executionScore">—</b></div></div></article>
+            <article class="panel governed-identity-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">CURRENT FORMATION</span><h3 id="formationIdentity">AMBIGUOUS</h3></div><span class="badge" id="formationStatusBadge">UNRESOLVED</span></div><div class="governed-identity-grid"><div><span>Evidence state</span><b id="formationEvidenceState">—</b></div><div><span>Current wave</span><b id="currentWaveState">—</b></div><div><span>Degree</span><b id="currentWaveDegree">—</b></div><div><span>Certification</span><b id="certificationState">—</b></div><div><span>Level Lock</span><b id="levelLockState">—</b></div></div><div class="identity-source" id="formationSource">Canonical structural source pending.</div></article>
+            <article class="panel levels-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">FINALIZED LEVELS</span><h3>Decision Geometry</h3></div><span class="badge" id="levelsLockBadge">BLOCKED</span></div><div class="levels" id="levelsGrid"></div></article>
+            <article class="panel mtf-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">MULTI-TIMEFRAME</span><h3>Completed-Bar Manifest</h3></div><strong id="mtfScore">—</strong></div><div class="mtf-table" id="mtfTable"></div></article>
+            <article class="panel decision-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">DECISION MAP</span><h3>Level Lock → Conditions</h3></div><span class="badge constructive" id="decisionStateBadge">BLOCKED</span></div><div class="decision-ladder" id="decisionLadder"></div></article>
+            <article class="panel evidence-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">NEXT REQUIRED EVIDENCE</span><h3>What changes the state</h3></div></div><div class="evidence-list" id="evidenceList"></div></article>
+            <article class="panel governed-target-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">DEVELOPMENTAL TARGETS</span><h3>Governed projections</h3></div><span class="badge" id="targetStateBadge">NOT APPLICABLE</span></div><div id="governedTargetList" class="governed-target-list"></div></article>
+            <article class="panel disclosure-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">STRUCTURAL DISCLOSURE</span><h3>Why this formation / what remains</h3></div></div><div id="structuralDisclosure" class="disclosure-block"></div></article>
+          </div></div>
+
+          <div class="stock-tab" data-stocktab="neowave"><div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">STRUCTURAL RULE LEDGER</span><h3>Canonical NEOWAVE Rules</h3></div><span class="badge" id="ruleBadge">—</span></div><div id="ruleLedger" class="rule-ledger"></div></div></div>
+          <div class="stock-tab" data-stocktab="research">
+            <div id="fullstackCoverageCards" class="kpi-grid fullstack-kpis"></div>
+            <div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">IER-OS 2.0 · 33-SECTION RESEARCH RECORD</span><h3>Institutional Equity Research Operating System</h3></div><span class="badge" id="ierVersionBadge">IER-OS 2.0</span></div><div id="ierRecordMeta" class="ier-record-meta"></div><div id="ierMemoGrid" class="ier-memo-grid"></div></div>
+            <div class="full-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">IER-OS 2.0 · 13 OPTIONAL MODULES</span><h3>Optional Research Modules</h3></div><span class="badge" id="ierOptionalBadge">13 MODULES</span></div><div id="ierOptionalGrid" class="ier-optional-grid"></div></div>
+            <div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">M3 SOURCE-GATED CONNECTOR FAMILIES</span><h3>Website Research Inputs</h3></div><span class="badge" id="researchStatusBadge">READ ONLY</span></div><div id="researchFamilyGrid" class="metric-family-grid research-family-grid"></div></div>
+            <div class="research-bottom-grid"><article class="full-panel liquid-glass"><span class="micro-label">SOURCE-GATED LIMITATIONS</span><div id="limitationsGrid" class="audit-list"></div></article><article class="full-panel liquid-glass"><span class="micro-label">BUNDLE ARTIFACT VAULT</span><div id="artifactList" class="artifact-list"></div></article></div>
+          </div>
+          <div class="stock-tab" data-stocktab="dcf">
+            <div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">VALUATION EVIDENCE — NON-STRUCTURAL</span><h3>Five-Year FCFF DCF & Reverse DCF</h3></div><span class="badge" id="dcfStatusBadge">EVIDENCE NOT SUPPLIED</span></div><div id="dcfSummaryGrid" class="dcf-summary-grid"></div><div class="model-firewall">DCF is valuation evidence only. It cannot activate NEOWAVE targets, change wave count, or mutate structural levels. When no FCFF / Reverse DCF model is attached, the terminal remains fail-closed and does not infer fair value.</div></div>
+            <div class="full-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">WORKBOOK VIEWER</span><h3>Formula-solved values</h3></div><div id="dcfSheetTabs" class="mini-tabbar"></div></div><div id="dcfTable" class="sheet-table-wrap"></div></div>
+          </div>
+          <div class="stock-tab" data-stocktab="metrics">
+            <div class="full-panel liquid-glass-strong metric-explorer">
+              <div class="panel-head"><div><span class="micro-label">COMPLETE FIELD EXPLORER</span><h3>All locked analytical fields</h3></div><span class="badge" id="metricCount">0</span></div>
+              <div class="metric-toolbar"><input id="metricSearch" placeholder="Search metric/path/value…" /><button class="ghost-btn" id="metricMore">Load more</button></div>
+              <div id="metricTable" class="metric-table"></div>
+            </div>
+            <div class="metric-family-grid" id="metricFamilyGrid"></div>
+          </div>
+          <div class="stock-tab" data-stocktab="render">
+            <div class="render-summary-grid" id="renderPlanSummary"></div>
+            <div class="full-panel liquid-glass-strong air-router-panel">
+              <div class="panel-head"><div><span class="micro-label">INFOGRAPHIC_PAGE_PLAN.JSON</span><h3>AIR Research Page Router</h3></div><span class="badge" id="renderPlanBadge">NO PLAN</span></div>
+              <p class="muted">The page plan controls order and composition only. Values are resolved from INFOGRAPHIC_RENDER_PAYLOAD; computation state and eligibility are resolved from METRIC_RUNTIME_STATES.</p>
+              <div id="renderPagePlan" class="render-page-plan"></div>
+            </div>
+            <div class="air-workspace">
+              <article class="full-panel liquid-glass-strong air-canvas-shell">
+                <div class="air-canvas-toolbar"><div><span class="micro-label">DYNAMIC RESEARCH PAGE</span><b id="airPagePosition">PAGE —</b></div><div class="air-search-wrap"><input id="airMetricSearch" placeholder="Filter this page's metrics…" /></div><div class="air-page-actions"><button class="ghost-btn" id="airPrevPage">← Previous</button><button class="ghost-btn" id="airNextPage">Next →</button></div></div>
+                <div id="airPageCanvas" class="air-page-canvas"></div>
+              </article>
+              <aside id="airMetricDrawer" class="full-panel liquid-glass air-metric-drawer hidden">
+                <div class="panel-head"><div><span class="micro-label">METRIC INSPECTOR</span><h3>Evidence details</h3></div><button class="close-btn" id="airDrawerClose">×</button></div>
+                <code id="airDrawerPath">—</code><strong id="airDrawerValue" class="air-drawer-value">—</strong><div id="airDrawerMeta" class="air-drawer-meta"></div>
+              </aside>
+            </div>
+            <div class="research-bottom-grid">
+              <div class="full-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">SUPPRESSED BY AIR</span><h3>Unavailable / source-gated panels</h3></div></div><div id="airSuppressedPanels" class="audit-list"></div></div>
+              <div class="full-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">BUNDLE RECONCILIATION</span><h3>Validation checks</h3></div></div><div id="bundleValidation" class="audit-list"></div></div>
+            </div>
+          </div>
+                    <div class="stock-tab" data-stocktab="infographics">
+            <div class="full-panel liquid-glass-strong">
+              <div class="panel-head"><div><span class="micro-label">AUTO-GENERATED INFOGRAPHICS</span><h3>Board-style research posters</h3></div><div class="inline-actions"><button class="ghost-btn" id="infoPrev">← Previous</button><button class="ghost-btn" id="infoNext">Next →</button><button class="small-cta" id="infoStandalone">Open Standalone</button></div></div>
+              <p class="muted">Inspired by the attached institutional infographic reference. The studio now composes a master poster, AIR research posters and a complete Metric Atlas so every calculated and render-eligible metric is available in infographic form. Missing, suppressed or source-gated data is disclosed rather than invented.</p>
+              <div id="infoRuntimeStatus" class="info-runtime-status">Infographic runtime v1.9.0 · initializing…</div>
+              <div id="infoCoverage" class="info-coverage-grid"></div>
+              <div class="info-deck-actions"><button class="ghost-btn" id="infoDeckHtml">Download Full Deck HTML</button><button class="ghost-btn" id="infoDeckPrint">Print / Save Full Deck PDF</button><button class="ghost-btn" id="infoAllPng">Export All PNGs</button></div>
+              <div id="infoPageRail" class="info-page-rail"></div>
+            </div>
+            <div class="infographic-stage-wrap">
+              <article class="full-panel liquid-glass infographic-shell">
+                <div class="infographic-toolbar"><div><span class="micro-label">POSTER VIEW</span><b id="infoPagePosition">POSTER —</b></div><div class="inline-actions"><button class="ghost-btn" id="infoPng">Download PNG</button><button class="ghost-btn" id="infoPrint">Print / Save PDF</button><button class="ghost-btn" id="infoDownloadHtml">Download HTML</button></div></div>
+                <div id="infographicStage" class="infographic-stage"></div>
+              </article>
+            </div>
+          </div>
+<div class="stock-tab" data-stocktab="scenarios"><div class="full-panel liquid-glass-strong" style="margin-bottom:12px"><div class="panel-head"><div><span class="micro-label">STRUCTURAL SCENARIO MAP</span><h3>Wave labels for every emitted hypothesis</h3></div></div><p class="muted">The maps below are scenario-local provisional views. Every emitted scenario exposes the canonical wave price and occurrence time for each leg without promoting it to a certified wave count. The chart overlay uses the same source coordinates.</p><div id="scenarioWaveToolbarExpanded" class="scenario-wave-toolbar"></div></div><div id="mfe15mPanel"></div><div class="scenario-grid" id="scenarioGrid"></div><div class="full-panel liquid-glass-strong scenario-handoff-panel"><div class="panel-head"><div><span class="micro-label">CHATGPT HANDOFF</span><h3>Compact top-3 scenario JSON</h3><p>Paste this directly into ChatGPT. Only the top 3 ranked scenarios are included, with compact wave labels and endpoint prices; the full Scenarios page above retains price + occurrence time for every emitted scenario.</p></div><div class="chart-head-actions"><button class="ghost-btn" id="copyChatgptScenarioBtn" type="button">Copy JSON</button><button class="ghost-btn" id="downloadChatgptScenarioBtn" type="button">Download JSON</button></div></div><textarea id="chatgptScenarioMin" class="runtime-json-box" readonly spellcheck="false"></textarea><div class="runtime-output-meta" id="chatgptScenarioMeta">—</div><div class="runtime-output-actions"><button class="ghost-btn" id="downloadPineScenarioBtn" type="button">Download main Pine</button><button class="ghost-btn" id="downloadDetailedReportBtn" type="button">Detailed Markdown Report</button></div></div><div class="full-panel liquid-glass-strong pine-source-panel"><div class="panel-head"><div><span class="micro-label">TRADINGVIEW SOURCE</span><h3>Load, inspect, and copy Pine without downloading</h3><p>Select any generated overlay, load the exact source text here, then copy it directly into TradingView's Pine Editor.</p></div></div><div class="pine-source-toolbar"><label for="pineScriptChoice">Pine script</label><select id="pineScriptChoice" class="runtime-pine-select"><option value="TRADINGVIEW_NEOWAVE_SCENARIOS_V6.pine">Ranked minor-candidate shortlist</option><option value="TRADINGVIEW_NEOWAVE_FORECAST_TARGETS_V6.pine">MFE forecast targets + time</option><option value="TRADINGVIEW_NEOWAVE_STRUCTURAL_MFE_MTF_V6.pine">Structural scenarios + MFE MTF</option><option value="TRADINGVIEW_NEOWAVE_MINOR_CORRECTIVE_CANDIDATES_PART2_V6.pine">Minor-candidate audit — part 2</option><option value="TRADINGVIEW_NEOWAVE_MINOR_CORRECTIVE_CANDIDATES_PART3_V6.pine">Minor-candidate audit — part 3</option></select><button class="ghost-btn" id="loadPineSourceBtn" type="button">Load source</button><button class="ghost-btn" id="copyPineSourceBtn" type="button">Copy source</button><button class="ghost-btn" id="downloadSelectedPineBtn" type="button">Download selected</button></div><textarea id="pineScriptSourceBox" class="runtime-json-box pine-source-editor" readonly spellcheck="false" placeholder="Choose a Pine script and click Load source."></textarea><div class="runtime-output-meta" id="pineScriptSourceMeta">Pine source not loaded. The selected script is retrieved from this analysis's generated artifacts.</div></div></div>
+          <div class="stock-tab" data-stocktab="chronology"><div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">ANALYSIS HISTORY</span><h3>Locked Chronology & Delta</h3></div></div><div id="chronologyTimeline" class="chronology"></div></div></div>
+          <div class="stock-tab" data-stocktab="audit"><div class="audit-grid"><article class="full-panel liquid-glass"><span class="micro-label">LOCK METADATA</span><div id="lockMetadata" class="audit-list"></div></article><article class="full-panel liquid-glass"><span class="micro-label">RUN JOURNEY</span><div id="auditJourney" class="audit-list"></div></article></div></div>
+          <div class="stock-tab" data-stocktab="raw"><div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">IMMUTABLE SOURCE RECORD</span><h3>Locked Analysis JSON</h3></div><button class="ghost-btn" id="copyRawBtn">Copy JSON</button></div><pre id="rawLock" class="raw-json"></pre></div></div>
+        </section>
+
+        <section class="page" data-page="radar"><div class="page-heading"><div><span class="eyebrow">MARKET RADAR</span><h2>Saved structural opportunities <em>by state.</em></h2></div></div><div class="radar-board"><article class="radar-column liquid-glass"><span class="micro-label">WAVE 1 / EARLY IMPULSE</span><div id="radarWave1"></div></article><article class="radar-column liquid-glass"><span class="micro-label">WAVE 2 / CORRECTION END</span><div id="radarWave2"></div></article><article class="radar-column liquid-glass"><span class="micro-label">WAVE 3 / IMPULSE</span><div id="radarWave3"></div></article><article class="radar-column liquid-glass"><span class="micro-label">OTHER / UNRESOLVED</span><div id="radarCorrection"></div></article></div></section>
+
+        <section class="page" data-page="compare"><div class="page-heading"><div><span class="eyebrow">COMPARE</span><h2>Cross-sectional <em>decision intelligence.</em></h2></div></div><div class="full-panel liquid-glass-strong"><p class="muted">Comparison uses only latest saved locks; missing scores remain unavailable rather than filled with placeholders.</p><div id="compareTable" class="compare-table"></div></div></section>
+
+        <section class="page" data-page="performance"><div class="page-heading"><div><span class="eyebrow">PERFORMANCE</span><h2>Forecast accountability <em>& calibration.</em></h2></div></div><div class="performance-grid"><article class="kpi liquid-glass"><span>FORECASTS</span><strong id="perfForecasts">0</strong><small>Frozen forecast records</small></article><article class="kpi liquid-glass"><span>RESOLVED</span><strong id="perfResolved">0</strong><small>Outcome adjudicated</small></article><article class="kpi liquid-glass"><span>TARGET ACHIEVED</span><strong id="perfHitRate">—</strong><small>Resolved forecasts only</small></article><article class="kpi liquid-glass"><span>OPEN</span><strong id="perfOpen">0</strong><small>Awaiting outcome</small></article></div><article class="full-panel liquid-glass-strong"><span class="micro-label">CALIBRATION</span><canvas id="calibrationChart" height="300"></canvas><div id="calibrationEmpty" class="empty-overlay">Calibration appears after sufficient resolved outcomes are recorded.</div></article></section>
+
+        <section class="page" data-page="audit"><div class="page-heading"><div><span class="eyebrow">AUDIT</span><h2>System integrity <em>before presentation.</em></h2></div></div><div class="system-grid" id="systemGrid"></div><div class="full-panel liquid-glass"><div class="panel-head"><div><span class="micro-label">LATEST AUDIT EVENTS</span><h3>Immutable activity trail</h3></div></div><div id="globalAudit" class="audit-list"></div></div></section>
+
+        <section class="page" data-page="settings"><div class="page-heading"><div><span class="eyebrow">SETTINGS</span><h2>Personalize the <em>research surface.</em></h2></div></div><div class="settings-grid"><article class="full-panel liquid-glass"><span class="micro-label">THEME</span><div id="settingsThemes" class="theme-grid embedded"></div></article><article class="full-panel liquid-glass"><span class="micro-label">MOTION</span><div class="setting-row"><div><h4>Ambient motion</h4><p>Background movement and ornamental transitions.</p></div><button id="settingsMotion" class="toggle on"><span></span></button></div></article><article class="full-panel liquid-glass"><span class="micro-label">READABILITY</span><div class="setting-row readability-setting"><div><h4>Interface text size</h4><p>Large is the new default for 100% desktop zoom. It prioritizes legibility over maximum above-the-fold density.</p></div><div class="density-switch" id="densitySwitch"><button data-density="compact">Compact</button><button data-density="comfortable">Comfortable</button><button data-density="large" class="active">Large</button></div></div></article><article class="full-panel liquid-glass"><span class="micro-label">WRITE AUTHENTICATION</span><div class="setting-row"><div><h4>Admin token</h4><p>Optional bearer token for import, analysis and preference writes. Stored only in this browser session.</p></div><input id="adminToken" class="token-input" type="password" placeholder="NEOWAVE_ADMIN_TOKEN" /></div></article><article class="full-panel liquid-glass"><span class="micro-label">PERSISTENCE</span><div class="setting-row"><div><h4>Server-side analysis vault</h4><p>Saved locks are persisted in SQLite and immutable JSON lock files. Theme preferences are presentation-only.</p></div><span class="badge constructive">ON</span></div></article></div></section>
+      </div>
+    </section>
+  </main>
+
+  <div id="themeModal" class="modal hidden" aria-hidden="true"><div class="modal-backdrop" data-action="close-theme"></div><section class="theme-modal liquid-glass-strong"><div class="modal-head"><div><span class="eyebrow">THEME LAB</span><h2>Choose your <em>research atmosphere.</em></h2></div><button class="close-btn" data-action="close-theme">×</button></div><div id="themeGrid" class="theme-grid"></div><div class="modal-note"><span>Surface + palette are presentation only.</span><b>Structural meaning remains fixed across every theme.</b></div></section></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="/app.js?v=3.3.30-forward-target-gate"></script>
+
+<div class="stock-tab" data-stocktab="detailed-report"><div class="full-panel liquid-glass-strong"><div class="panel-head"><div><span class="micro-label">LOCAL RUNTIME REPORT</span><h3>Detailed NEOWAVE analysis report</h3><p>Generated from the immutable runtime payload. No diagnostic text here can mutate canonical structure.</p></div><div class="chart-head-actions"><button class="ghost-btn" id="loadDetailedReportBtn" type="button">Load Report</button><button class="ghost-btn" id="copyDetailedReportBtn" type="button">Copy Report</button></div></div><pre id="detailedRuntimeReport" class="runtime-report-box">Open “Load Report” to retrieve the full local runtime report.</pre></div></div><div id="chartFullscreenModal" class="chart-fullscreen-modal hidden" aria-hidden="true">
+  <div class="chart-fullscreen-backdrop" id="chartFullscreenBackdrop"></div>
+  <section class="chart-fullscreen-shell" role="dialog" aria-modal="true" aria-labelledby="chartFullscreenTitle">
+    <header class="chart-fullscreen-head">
+      <div><span class="micro-label">NEOWAVE INTERACTIVE STRUCTURAL CHART</span><h2 id="chartFullscreenTitle">—</h2><p id="chartFullscreenMeta">Canonical OHLC · scenario waves · governed targets</p></div>
+      <div class="chart-fullscreen-actions"><button class="ghost-btn" id="chartFsReset" type="button">Reset</button><label class="chart-target-toggle"><input id="chartFsTargetToggle" type="checkbox" checked /> Targets</label><button class="close-btn" id="chartFullscreenClose" type="button">×</button></div>
+    </header>
+    <div class="chart-fullscreen-toolbar"><div id="scenarioWaveToolbarFullscreen" class="scenario-wave-toolbar"></div></div>
+    <div class="chart-fullscreen-canvas-wrap"><canvas id="stockChartFullscreen" height="760"></canvas><div id="chartFsHoverReadout" class="chart-hover-readout hidden"></div></div>
+    <footer class="chart-fullscreen-foot"><span>Scroll to zoom · drag to pan · move cursor to inspect exact OHLC/wave/target values</span><span id="chartFullscreenState">—</span></footer>
+  </section>
+</div>
+
+<div id="refDetailModal" class="ref-detail-modal hidden" aria-hidden="true">
+  <div class="ref-detail-backdrop" data-ref-close="1"></div>
+  <section class="ref-detail-card"><button class="ref-detail-close" data-ref-close="1">×</button><div class="ref-detail-kicker" id="refDetailKicker">LIVE MARKET INTELLIGENCE</div><h2 id="refDetailTitle">—</h2><div id="refDetailBody"></div></section>
+</div>
+
+<div id="minorCandidateFullscreenModal" class="minor-candidate-modal hidden" aria-hidden="true">
+  <div id="minorCandidateFullscreenBackdrop" class="minor-candidate-modal-backdrop"></div>
+  <section class="minor-candidate-modal-panel" role="dialog" aria-modal="true" aria-labelledby="minorCandidateFullscreenTitle">
+    <header class="minor-candidate-modal-head"><div><span class="micro-label">NEOWAVE · CANDIDATE DETAIL</span><h2 id="minorCandidateFullscreenTitle">Minor corrective scenario detail</h2><p>Candidate-only evidence · no certification or Level Lock authority</p></div><button id="minorCandidateFullscreenClose" class="close-btn" type="button" aria-label="Close candidate detail">×</button></header>
+    <div id="minorCandidateFullscreenBody"></div>
+  </section>
+</div>
+</body>
+</html>

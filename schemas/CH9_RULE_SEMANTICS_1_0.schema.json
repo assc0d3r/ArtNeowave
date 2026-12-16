@@ -1,0 +1,378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neowave.local/schemas/CH9_RULE_SEMANTICS_1_0.schema.json",
+  "title": "NEOWAVE Chapter 9 Rule Semantics 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "version",
+    "source_authority",
+    "source_sha256",
+    "rule_classifications",
+    "statuses",
+    "aggregation",
+    "applicability",
+    "prohibited_substitutions",
+    "authority",
+    "rule_count",
+    "class_counts"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH9_RULE_SEMANTICS_1_0"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "source_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "rule_classifications": {
+      "type": "object",
+      "required": [
+        "HARD_RULE",
+        "CONDITIONAL_RULE",
+        "GUIDANCE",
+        "OBSERVATION"
+      ],
+      "properties": {
+        "HARD_RULE": {
+          "type": "object",
+          "required": [
+            "description",
+            "gate_effect",
+            "can_affect_normative_aggregate"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "gate_effect": {
+              "enum": [
+                "GATING_WHEN_APPLICABLE",
+                "NON_GATING_CONTEXT_ONLY"
+              ]
+            },
+            "can_affect_normative_aggregate": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "CONDITIONAL_RULE": {
+          "type": "object",
+          "required": [
+            "description",
+            "gate_effect",
+            "can_affect_normative_aggregate"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "gate_effect": {
+              "enum": [
+                "GATING_WHEN_APPLICABLE",
+                "NON_GATING_CONTEXT_ONLY"
+              ]
+            },
+            "can_affect_normative_aggregate": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "GUIDANCE": {
+          "type": "object",
+          "required": [
+            "description",
+            "gate_effect",
+            "can_affect_normative_aggregate"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "gate_effect": {
+              "enum": [
+                "GATING_WHEN_APPLICABLE",
+                "NON_GATING_CONTEXT_ONLY"
+              ]
+            },
+            "can_affect_normative_aggregate": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "OBSERVATION": {
+          "type": "object",
+          "required": [
+            "description",
+            "gate_effect",
+            "can_affect_normative_aggregate"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "gate_effect": {
+              "enum": [
+                "GATING_WHEN_APPLICABLE",
+                "NON_GATING_CONTEXT_ONLY"
+              ]
+            },
+            "can_affect_normative_aggregate": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "statuses": {
+      "type": "object",
+      "required": [
+        "PASS",
+        "PENDING",
+        "UNTESTABLE",
+        "NOT_APPLICABLE",
+        "FAIL",
+        "BLOCKED"
+      ],
+      "properties": {
+        "PASS": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        },
+        "PENDING": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        },
+        "UNTESTABLE": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        },
+        "NOT_APPLICABLE": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        },
+        "FAIL": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        },
+        "BLOCKED": {
+          "type": "object",
+          "required": [
+            "definition",
+            "meaning",
+            "required_basis",
+            "aggregate_rank"
+          ],
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "meaning": {
+              "type": "string"
+            },
+            "required_basis": {
+              "type": "string"
+            },
+            "aggregate_rank": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "aggregation": {
+      "type": "object"
+    },
+    "applicability": {
+      "type": "object"
+    },
+    "prohibited_substitutions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "chapter9_role",
+        "final_lock_permitted",
+        "certification_authority",
+        "structural_mutation_allowed"
+      ],
+      "properties": {
+        "chapter9_role": {
+          "type": "string"
+        },
+        "final_lock_permitted": {
+          "const": false
+        },
+        "certification_authority": {
+          "const": "NONE"
+        },
+        "structural_mutation_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "rule_count": {
+      "const": 61
+    },
+    "class_counts": {
+      "type": "object",
+      "required": [
+        "HARD_RULE",
+        "CONDITIONAL_RULE",
+        "GUIDANCE",
+        "OBSERVATION"
+      ],
+      "properties": {
+        "HARD_RULE": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "CONDITIONAL_RULE": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "GUIDANCE": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "OBSERVATION": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

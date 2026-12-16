@@ -1,0 +1,144 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 10,
+  "title": "Advanced Logic Rules",
+  "page_range": "10-1..10-19",
+  "elements": {
+    "pattern_implications": {
+      "principle": "All Elliott patterns imply and transfer specific amounts of 'Power' to future market action",
+      "power_rating_range": "−3 to +3"
+    },
+    "power_ratings_table": {
+      "Triple Zigzag": {
+        "up": "+3",
+        "down": "-3"
+      },
+      "Triple Combination": {
+        "up": "+3",
+        "down": "-3"
+      },
+      "Triple Flat": {
+        "up": "+3",
+        "down": "-3"
+      },
+      "Double Zigzag": {
+        "up": "+2",
+        "down": "-2"
+      },
+      "Double Combination": {
+        "up": "+2",
+        "down": "-2"
+      },
+      "Double Flat": {
+        "up": "+2",
+        "down": "-2"
+      },
+      "Elongated Zigzag": {
+        "up": "+1 (in Triangle = 0)",
+        "down": "-1"
+      },
+      "Elongated Flat": {
+        "up": "+1 (in Triangle = 0)",
+        "down": "-1"
+      },
+      "Zigzag": {
+        "up": "0",
+        "down": "0"
+      },
+      "B-Failure": {
+        "up": "0",
+        "down": "0"
+      },
+      "Common": {
+        "up": "0",
+        "down": "0"
+      },
+      "C-Failure": {
+        "up": "-1 (in Triangle = 0)",
+        "down": "+1"
+      },
+      "Irregular": {
+        "up": "-1 (in Triangle = 0)",
+        "down": "+1"
+      },
+      "Irregular Failure": {
+        "up": "-2 (in Triangle = 0)",
+        "down": "+2"
+      },
+      "Double Three": {
+        "up": "-2",
+        "down": "+2"
+      },
+      "Triple Three": {
+        "up": "-2",
+        "down": "+2"
+      },
+      "Running Correction": {
+        "up": "-3",
+        "down": "+3"
+      },
+      "Double Three Running Corr": {
+        "up": "-3",
+        "down": "+3"
+      },
+      "Triple Three Running Corr": {
+        "up": "-3",
+        "down": "+3"
+      }
+    },
+    "retracement_by_power": {
+      "0": "virtually any retraction",
+      "+1/-1": "no more than ~90% retracement by next same-Degree pattern",
+      "+2/-2": "no more than ~80% retracement",
+      "+3/-3": "60–70% retracement"
+    },
+    "special_situations": {
+      "triple_zigzag": "Most powerful corrective pattern; usually longest segment of Terminal or Triangle",
+      "triple_combination": "Almost always terminates with a Triangle; e-wave typically Triangles",
+      "triple_flat": "Very rare; not completely retraced unless last leg of 5th Extension Terminal",
+      "double_zigzag": "Not completely retraced unless last segment of 5th Extension Terminal",
+      "double_combination": "Ends with Triangle or a c-wave failure; retraceable if completes larger formation",
+      "double_flat": "Not commonly retraced unless in C-wave failure or ending larger formation",
+      "elongated_zigzag": "Occurs almost exclusively in Triangles and Terminal patterns",
+      "zigzag_wave_c_longest": "Weakest down implications if moving down",
+      "zigzag_wave_c_equal": "Neutral pattern — anything could follow",
+      "zigzag_wave_c_shorter": "Almost sure to be completely retraced unless followed by x-wave",
+      "b_failure": "Neutral pattern",
+      "common": "Neutral; more powerful than Zigzag",
+      "irregular": "Abnormal and infrequent; self-contradictory",
+      "c_failure": "Must be completely retraced; if completes Corrective phase, Impulse to follow larger",
+      "irregular_failure": "Must be completely retraced; usually wave-2 followed by Extended 3rd",
+      "double_three": "Longer the Correction, more powerful the move",
+      "triple_three": "Virtually non-existent; following Impulse at least 261.8% of previous",
+      "running_correction": "Movement to follow must be Extended wave of Impulse pattern"
+    },
+    "triangles_details": {
+      "contracting": {
+        "limiting": "Self-descriptive; post-triangular action returns to breakout point",
+        "non_limiting": "Not bound to specific post-triangular restrictions"
+      },
+      "expanding": {
+        "limiting": "Less retracement expected",
+        "non_limiting": "Usually appears as x-wave or Complex phase; not completely retraced if in that position"
+      }
+    },
+    "impulsions": {
+      "trending": "Should never be completely retraced unless wave-5 or wave-c of larger pattern",
+      "terminal": "Must retrace entire pattern in ≤ 50% of its time; usually completes at larger formation"
+    }
+  },
+  "verification_items": [
+    "ch10-power-rating-table",
+    "ch10-retracement-bounds-power",
+    "ch10-pattern-special-situations"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    353,
+    371
+  ],
+  "verification_source": "PRIMARY_PDF_PENDING_RULE_ATTESTATION"
+}

@@ -1,0 +1,163 @@
+{
+  "schema": "CH12_MISSING_WAVE_EVIDENCE_CONTRACT_TRACEABILITY_1_1",
+  "baseline": "3.3.109",
+  "source": {
+    "name": "Mastering Elliott Wave",
+    "chapter": 12,
+    "section": "Missing Waves",
+    "printed_pages": "12-61..12-66",
+    "physical_pdf_pages": [
+      483,
+      484,
+      485,
+      486,
+      487,
+      488
+    ],
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585"
+  },
+  "contract": {
+    "schema": "CH12_MISSING_WAVE_EVIDENCE_INPUT_1_1",
+    "module": "engine/milestone3/neowave_ch12_missing_wave_evidence_input_contract_v1.py",
+    "upstream_schema": "CH9_EVIDENCE_INPUT_1_1",
+    "upstream_validator": "engine/milestone3/NEOWAVE_CH9_EVIDENCE_INPUT_CONTRACT_V1.py::validate_contract",
+    "policy": "engine/milestone3/neowave_ch12_missing_wave_policy.py::evaluate_missing_wave_count",
+    "trust_root_binding": "SEALED_PATH_AND_SHA256; PINNED_IN_CONTRACT_MODULE_AND_DNA; CALLER_OVERRIDES_IGNORED",
+    "trust_root_rotation": "REQUIRES_REVIEWED_MODULE_PIN_AND_DNA_LOCK_UPDATE"
+  },
+  "obligations": [
+    {
+      "id": "MW-AUTH-001",
+      "requirement": "Revalidate the complete upstream CH9 evidence contract against CH6/MDA trust roots and both distinct signer roles.",
+      "implementation": "build_missing_wave_evidence_input; validate_missing_wave_evidence_input",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_build_measures_count_from_signed_ohlc_span_and_ignores_claimed_candidate_fields",
+        "test_empty_production_trust_roots_never_authenticate_a_test_signed_fixture",
+        "test_upstream_ohlc_tampering_fails_signature_validation_even_after_outer_rehash",
+        "test_builder_unavailable_roots_propagate_as_untestable_not_failed"
+      ],
+      "status": "IMPLEMENTED_TEST_FIXTURES; PRODUCTION_TRUST_ROOTS_BLOCKED"
+    },
+    {
+      "id": "MW-ID-002",
+      "requirement": "Bind candidate ID, exact CH3-CH4-CH5 composite identity digest, pattern, timeframe and immutable cutoff.",
+      "implementation": "validate_missing_wave_evidence_input; NEOWAVE_CH12_SOURCE_TIGHTENING_ENGINE_V2.missing_waves; MissingWaveDetector.detect",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_identity_binding_mismatch_fails_closed",
+        "test_candidate_map_requires_exact_id_plus_composite_identity"
+      ],
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MW-MEASURE-003",
+      "requirement": "Derive point count from complete normalized OHLC rows inside the selected pivot endpoint span, not candidate assertions.",
+      "implementation": "_derive_measured_evidence",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_build_measures_count_from_signed_ohlc_span_and_ignores_claimed_candidate_fields",
+        "test_contract_revalidates_outer_digest_and_recomputes_measured_count",
+        "test_all_malformed_ohlc_and_pivot_mutations_fail_or_remain_untestable"
+      ],
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MW-MEASURE-004",
+      "requirement": "Reconcile the exact source time series and selected span with the L17 certifier input.",
+      "implementation": "MissingWaveDetector.detect; validate_missing_wave_evidence_input expected_source_series_sha256/expected_source_span",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_l17_uses_authenticated_count_and_exact_input_series_hash_and_span",
+        "test_l17_refuses_segment_only_counts_and_source_series_substitution"
+      ],
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MW-DERIVE-005",
+      "requirement": "Derive scale from sealed CH7 recursive-complexity evidence; do not accept caller scale flags.",
+      "implementation": "_scale_from_sealed_ch7; NEOWAVE_CH12_SOURCE_TIGHTENING_ENGINE_V2.missing_waves",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_ch12_st_ignores_all_caller_missing_wave_assertions_and_uses_sealed_values_only"
+      ],
+      "status": "IMPLEMENTED; UNRECOGNIZED_LEVEL_CATEGORY_PAIR_UNTESTABLE"
+    },
+    {
+      "id": "MW-DERIVE-006",
+      "requirement": "Do not default simple corrective families to standard/nonstandard; require an authenticated classifier receipt.",
+      "implementation": "_standard_correction_from_identity; MW-STANDARD-CORRECTION rule",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_build_measures_count_from_signed_ohlc_span_and_ignores_claimed_candidate_fields",
+        "test_ch12_st_ignores_all_caller_missing_wave_assertions_and_uses_sealed_values_only"
+      ],
+      "status": "PARTIAL; SIMPLE_ZIGZAG_FLAT_TRIANGLE_UNTESTABLE_PENDING_CH4_CH8_RECEIPT"
+    },
+    {
+      "id": "MW-CALLER-007",
+      "requirement": "Ignore caller data_points, scale, standard_correction and extension claims.",
+      "implementation": "NEOWAVE_CH12_SOURCE_TIGHTENING_ENGINE_V2.missing_waves; Fullstack exact CH9 map binding",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py; tests/test_ch12_missing_wave_policy_unification.py",
+      "tests": [
+        "test_ch12_st_ignores_all_caller_missing_wave_assertions_and_uses_sealed_values_only",
+        "test_caller_scale_standard_correction_and_extension_are_ignored",
+        "test_unauthenticated_claims_are_untestable_in_both_adapters"
+      ],
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MW-ENVELOPE-008",
+      "requirement": "Reject altered status, authority, eligibility, final-lock, certification and mutation declarations, even after outer rehash.",
+      "implementation": "validate_missing_wave_evidence_input",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py",
+      "tests": [
+        "test_outer_contract_cannot_upgrade_itself_to_final_lock_or_certifying_authority",
+        "test_policy_eligibility_flag_is_mandatory_and_true",
+        "test_declared_verified_status_cannot_be_forged_or_downgraded"
+      ],
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MW-FAIL-CLOSED-009",
+      "requirement": "Missing or ambiguous contract binding remains untestable; malformed or tampered evidence fails validation; no segment-only fallback.",
+      "implementation": "CH12 evaluate_candidates binding; MissingWaveDetector.detect; integrated runtime pinned-root load",
+      "test_module": "tests/test_neowave_ch12_missing_wave_evidence_input_contract.py; tests/test_ch12_missing_wave_policy_unification.py",
+      "tests": [
+        "test_missing_contract_is_untestable_and_forged_assertions_do_not_fallback",
+        "test_candidate_map_requires_exact_id_plus_composite_identity",
+        "test_l17_segment_only_counts_are_untestable",
+        "test_builder_unavailable_roots_propagate_as_untestable_not_failed"
+      ],
+      "status": "IMPLEMENTED"
+    }
+  ],
+  "production_authorization": {
+    "trust_root_file": "qualification/CH6_EXTERNAL_TRUST_ROOTS.json",
+    "current_activation_status": "BLOCKED_EXTERNAL_GOVERNANCE_APPROVAL_REQUIRED",
+    "trust_root_count": 0,
+    "production_evidence_status": "UNTESTABLE_UNTIL_EXTERNAL_GOVERNANCE_APPROVES_AND_INSTALLS_TWO_DISTINCT_AUTHORITY_KEYS",
+    "test_signers_are_production_trusted": false
+  },
+  "authority": {
+    "final_lock_permitted": false,
+    "certification_authority": "NONE",
+    "canonical_selection": "NONE",
+    "structural_mutation_allowed": false
+  },
+  "contract_schema": "CH12_MISSING_WAVE_EVIDENCE_INPUT_1_1",
+  "trust_root_policy": {
+    "loader": "neowave_ch12_missing_wave_evidence_input_contract_v1._load_pinned_trust_roots",
+    "path": "qualification/CH6_EXTERNAL_TRUST_ROOTS.json",
+    "sha256": "41e24d6732a497243142e7c2bad7eb8bb95712650cc89a278b435df918b97ada",
+    "caller_trust_roots": "IGNORED_COMPATIBILITY_ONLY",
+    "rotation": "REQUIRES_REVIEWED_MODULE_PIN_AND_DNA_LOCK_UPDATE",
+    "failure": "UNTESTABLE_NO_FALLBACK"
+  },
+  "evidence_revalidation": "BUILD_AND_EACH_CONSUMPTION; CH9_SIGNATURES_REVALIDATED; OHLC_AND_PIVOT_MEASUREMENTS_RECOMPUTED",
+  "tests": {
+    "caller_root_override": "test_public_trust_root_arguments_cannot_override_release_pinned_empty_roots",
+    "trust_root_digest_tamper": "test_modified_distribution_trust_root_file_digest_is_unavailable_not_authoritative",
+    "production_root_override": "test_public_trust_root_arguments_cannot_override_release_pinned_empty_roots"
+  }
+}

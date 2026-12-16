@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neowave.local/schemas/CH9_ACTUAL_AJ_WORKFLOW_1_0.schema.json",
+  "title": "NEOWAVE Chapter 9 actual A-J workflow policy",
+  "type": "object",
+  "required": [
+    "schema",
+    "source",
+    "workflow",
+    "compaction_control",
+    "recursive_reassessment",
+    "status_vocabulary",
+    "authority",
+    "limitations"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH9_ACTUAL_AJ_WORKFLOW_1_0"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_pdf_sha256",
+        "physical_pdf_pages",
+        "printed_footer_folios"
+      ],
+      "properties": {
+        "source_pdf_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "physical_pdf_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "printed_footer_folios": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "workflow": {
+      "type": "object",
+      "required": [
+        "order",
+        "repeat",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "properties": {
+        "order": {
+          "const": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ]
+        },
+        "repeat": {
+          "type": "string"
+        }
+      }
+    },
+    "compaction_control": {
+      "type": "object",
+      "required": [
+        "parent_immutable",
+        "compaction_receipt_hash_recomputed",
+        "fresh_ch3_execution_required",
+        "parent_ch6_receipt_reusable_for_child"
+      ]
+    },
+    "recursive_reassessment": {
+      "type": "object",
+      "required": [
+        "max_iterations",
+        "max_children",
+        "cycle_detection",
+        "convergence",
+        "stable_scope"
+      ],
+      "properties": {
+        "max_iterations": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "max_children": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        }
+      }
+    },
+    "status_vocabulary": {
+      "const": [
+        "PASS",
+        "PENDING",
+        "UNTESTABLE",
+        "NOT_APPLICABLE",
+        "FAIL",
+        "BLOCKED"
+      ]
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "final_lock_permitted",
+        "final_lock_grant_authority",
+        "final_lock_veto_authority",
+        "structural_mutation_allowed",
+        "certification_authority"
+      ],
+      "properties": {
+        "final_lock_permitted": {
+          "const": false
+        },
+        "final_lock_grant_authority": {
+          "const": false
+        },
+        "final_lock_veto_authority": {
+          "const": false
+        },
+        "structural_mutation_allowed": {
+          "const": false
+        },
+        "certification_authority": {
+          "const": "NONE"
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  }
+}

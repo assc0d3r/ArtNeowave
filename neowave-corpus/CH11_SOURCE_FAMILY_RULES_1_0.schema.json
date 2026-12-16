@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "CH11_SOURCE_FAMILY_RULES_1_0.schema.json",
+  "title": "NEOWAVE CH11 Source Family Rules Policy 1.0",
+  "type": "object",
+  "required": [
+    "policy_id",
+    "version",
+    "engine",
+    "source",
+    "family_registry",
+    "branch_count",
+    "unique_rule_id_count",
+    "branches",
+    "rules",
+    "coverage",
+    "authorization"
+  ],
+  "properties": {
+    "policy_id": {
+      "const": "CH11_SOURCE_FAMILY_RULES_1_0"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "engine": {
+      "const": "CH11-APL-1.4-SOURCE-FAMILY-RULES-DIAGNOSTIC-ONLY"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "sha256",
+        "pdf_page_count",
+        "chapter_body_physical_pdf_pages",
+        "crosswalk_status"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "pdf_page_count": {
+          "const": 513
+        },
+        "chapter_body_physical_pdf_pages": {
+          "const": [
+            374,
+            422
+          ]
+        },
+        "crosswalk_status": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "family_registry": {
+      "type": "object"
+    },
+    "branch_count": {
+      "const": 56
+    },
+    "unique_rule_id_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "branch_rule_mapping_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "branches": {
+      "type": "array",
+      "minItems": 56,
+      "maxItems": 56,
+      "items": {
+        "type": "object",
+        "required": [
+          "section_id",
+          "source_physical_pdf_pages",
+          "engine_rule_ids",
+          "test_module",
+          "implementation_status",
+          "source_attestation_status"
+        ],
+        "properties": {
+          "section_id": {
+            "type": "string"
+          },
+          "source_physical_pdf_pages": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "integer"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "engine_rule_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "test_module": {
+            "type": "string"
+          },
+          "implementation_status": {
+            "type": "string"
+          },
+          "source_attestation_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "rule_id",
+          "branch_sections",
+          "observed_modalities",
+          "source_pdf_sha256"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string"
+          },
+          "branch_sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "observed_modalities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_pdf_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "status",
+        "family_variation_dispatch_implemented",
+        "source_rule_coverage_complete",
+        "aggregate_pass_authorized",
+        "source_parity_claim_authorized"
+      ],
+      "properties": {
+        "status": {
+          "const": "PARTIAL_SOURCE_RULE_IMPLEMENTATION"
+        },
+        "family_variation_dispatch_implemented": {
+          "const": true
+        },
+        "source_rule_coverage_complete": {
+          "const": false
+        },
+        "aggregate_pass_authorized": {
+          "const": false
+        },
+        "source_parity_claim_authorized": {
+          "const": false
+        }
+      },
+      "additionalProperties": true
+    },
+    "authorization": {
+      "type": "object",
+      "required": [
+        "mode",
+        "non_gating",
+        "certification_evidence_eligible",
+        "final_lock_permitted",
+        "certification_authority"
+      ],
+      "properties": {
+        "mode": {
+          "const": "DIAGNOSTIC_ONLY"
+        },
+        "non_gating": {
+          "const": true
+        },
+        "certification_evidence_eligible": {
+          "const": false
+        },
+        "final_lock_permitted": {
+          "const": false
+        },
+        "certification_authority": {
+          "const": "NONE"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

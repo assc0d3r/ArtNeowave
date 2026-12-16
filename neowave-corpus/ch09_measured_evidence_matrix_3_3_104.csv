@@ -1,0 +1,29 @@
+obligation_id,source_obligation,implementation_release,exact_test_function,acceptance_criterion
+CH9-ME-01,Exact CH3–CH5 composite identity,CH9-3.3.104,test_contract_binds_exact_ch3_ch5_ch6_ch7_ch8_ohlc_pivots_timeframe_and_cutoff,identity + MDA binds; no authority grant
+CH9-ME-02,Exact CH6 receipt binding,CH9-3.3.104,test_contract_rejects_tampered_ch6_receipt,receipt hash and candidate identity checked
+CH9-ME-03,CH7 sealed wave order and ledger hash,CH9-3.3.104,test_contract_rejects_ch7_proof_tree_substitution,wave ids and ledger digest exact
+CH9-ME-04,CH7 same-Degree series binding,CH9-3.3.104,test_time_measurements_are_reconstructed_from_sealed_wave_timestamps_and_no_tolerance_is_invented,exact ordered same-degree assessment
+CH9-ME-05,Immutable pivot ledger digest,CH9-3.3.104,test_contract_rejects_pivot_price_outside_matched_ohlc_bar,pivot geometry joined to OHLC
+CH9-ME-06,Unique endpoint-to-bar timestamp binding,CH9-3.3.104,test_contract_rejects_future_ohlc_bars_and_noncontiguous_bar_indices,no ambiguous timestamp or post-cutoff endpoints
+CH9-ME-07,A–C line constructed from pivots 0 and 2,CH9-3.3.104,test_five_wave_touchpoints_and_2_4_line_breaks_are_measured_from_pivots_and_ohlc,line anchor pivot IDs recorded
+CH9-ME-08,B–D line constructed from pivots 1 and 3,CH9-3.3.104,test_five_wave_touchpoints_and_2_4_line_breaks_are_measured_from_pivots_and_ohlc,independent line anchor IDs recorded
+CH9-ME-09,Line distinction uses slope/intercept,CH9-3.3.104,test_five_wave_touchpoints_and_2_4_line_breaks_are_measured_from_pivots_and_ohlc,distinct lines validated
+CH9-ME-10,Six same-Degree contact events measured,CH9-3.3.104,test_five_wave_touchpoints_and_2_4_line_breaks_are_measured_from_pivots_and_ohlc,six contacts enumerated
+CH9-ME-11,Four-contact ceiling for five-segment patterns,CH9-3.3.104,test_measured_five_wave_evaluator_replaces_all_caller_touchpoint_time_and_aspect2_flags,six measured contacts are FAIL
+CH9-ME-12,No invented tick/price tolerance,CH9-3.3.104,test_five_wave_touchpoints_and_2_4_line_breaks_are_measured_from_pivots_and_ohlc,floating-point roundoff only
+CH9-ME-13,Correction/Zigzag anchors not fabricated,CH9-3.3.104,test_forged_caller_touchpoint_time_and_exception_flags_do_not_change_measured_rule_rows,missing anchors remain UNTESTABLE
+CH9-ME-14,Wave duration derived from sealed timestamps,CH9-3.3.104,test_time_measurements_are_reconstructed_from_sealed_wave_timestamps_and_no_tolerance_is_invented,UTC microsecond integer arithmetic
+CH9-ME-15,No numeric time-equivalence tolerance,CH9-3.3.104,test_time_measurements_are_reconstructed_from_sealed_wave_timestamps_and_no_tolerance_is_invented,equivalence_tolerance null
+CH9-ME-16,Exact three-adjacent equality fails,CH9-3.3.104,test_measured_five_wave_evaluator_replaces_all_caller_touchpoint_time_and_aspect2_flags,sealed equal durations produce FAIL
+CH9-ME-17,Caller time/touchpoint assertions ignored,CH9-3.3.104,test_forged_caller_touchpoint_time_and_exception_flags_do_not_change_measured_rule_rows,forged duration/contact flags no effect
+CH9-ME-18,Aspect-1 Terminal context derives exact identity,CH9-3.3.104,test_terminal_exception_evaluator_uses_bound_terminal_identity_but_keeps_full_failure_coverage_untestable,Terminal identity and final :5 required
+CH9-ME-19,Aspect-1 Triangle context derives measured width,CH9-3.3.104,test_triangle_exception_context_and_apex_time_thrust_come_from_authenticated_geometry,contracting A–C/B–D measured geometry
+CH9-ME-20,Multiwave-end requires termination receipt,CH9-3.3.104,test_complexity_level_alone_cannot_assert_end_of_multiwave_exception_context,complexity alone is UNTESTABLE
+CH9-ME-21,Aspect-1 complete Ch3/4 failure coverage required,CH9-3.3.104,test_exception_context_is_bound_to_terminal_identity_and_cannot_pass_incomplete_failure_coverage,PARTIAL ledger; no eligibility PASS
+CH9-ME-22,Aspect-2 Wave-3/Wave-5 path extremes measured,CH9-3.3.104,test_measured_five_wave_evaluator_replaces_all_caller_touchpoint_time_and_aspect2_flags,W3/W5 2–4 line breaks independently detected
+CH9-ME-23,Wave-5 break activates Terminal reclassification candidate,CH9-3.3.104,test_measured_five_wave_evaluator_replaces_all_caller_touchpoint_time_and_aspect2_flags,non-Terminal identity cannot satisfy reclassification
+CH9-ME-24,Triangle apex derived from A–C/B–D intersection,CH9-3.3.104,test_triangle_exception_context_and_apex_time_thrust_come_from_authenticated_geometry,apex in bar-index space
+CH9-ME-25,Triangle thrust must continue at/after apex time,CH9-3.3.104,test_triangle_exception_context_and_apex_time_thrust_come_from_authenticated_geometry,post-E breakout + same-direction continuation
+CH9-ME-26,Both Triangle exception alternatives retained,CH9-3.3.104,test_triangle_exception_context_and_apex_time_thrust_come_from_authenticated_geometry,Terminal and Non-Limiting alternatives emitted
+CH9-ME-27,Recomputation detects measured-evidence tamper,CH9-3.3.104,test_measured_contract_recomputation_detects_tampered_geometry_even_after_contract_rehash,digest rehash cannot bypass remeasurement
+CH9-ME-28,No exception waiver or authority grant,CH9-3.3.104,test_terminal_exception_evaluator_uses_bound_terminal_identity_but_keeps_full_failure_coverage_untestable,"no waiver, final-lock remains false"

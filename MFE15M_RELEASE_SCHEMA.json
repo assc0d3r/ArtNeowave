@@ -1,0 +1,98 @@
+{
+  "engine": "MFE-15M-1.4-PIVOT-BASED-CURRENT-LEG",
+  "timeframe": "15M",
+  "authority": "CANDIDATE_EVIDENCE_ONLY",
+  "structural_mutation_allowed": false,
+  "calibration_status": "UN_CALIBRATED_HEURISTIC_V1",
+  "branches": [
+    {
+      "role": "PRIMARY",
+      "required": [
+        "structural_status",
+        "current_leg",
+        "next_event",
+        "target",
+        "time_window",
+        "probability"
+      ]
+    },
+    {
+      "role": "ALTERNATE",
+      "required": [
+        "structural_status",
+        "current_leg",
+        "next_event",
+        "target",
+        "time_window",
+        "probability"
+      ]
+    },
+    {
+      "role": "INVALIDATION_THIRD_BRANCH",
+      "required": [
+        "structural_status",
+        "current_leg",
+        "next_event",
+        "trigger",
+        "probability"
+      ]
+    }
+  ],
+  "probability_sum": 100,
+  "parent_certification_states_supported": [
+    "PROVISIONAL",
+    "BLOCKED",
+    "CERTIFIED"
+  ],
+  "claim_boundary": "Scenario probability is not probability of parent-count correctness and is not a probability of profit.",
+  "efficacy_tracking": {
+    "prediction_id": "required",
+    "outcome_status": "OPEN|HIT|MISSED|INVALIDATED|EXPIRED",
+    "calibration_ready": false
+  },
+  "scenario_resolution": {
+    "required": true,
+    "roles": [
+      "PRIMARY",
+      "ALTERNATE",
+      "INVALIDATION_THIRD_BRANCH"
+    ],
+    "probability_sum": 100,
+    "method": "STRUCTURAL_RANK_PLUS_15M_COMPATIBILITY",
+    "third_branch": "AGGREGATED_REMAINING_PROVISIONAL_CANDIDATES",
+    "claim_boundary": "Top-level role probabilities rank the emitted structural candidate set; they are not probabilities of parent-count correctness or profit."
+  },
+  "parent_engine": "MFE-MTF-1.5-CLOSE-LEG-SCOPE-RECONCILIATION",
+  "scope": "15M specialization of the governed MFE-MTF layer",
+  "invalidation_zone": {
+    "required": true,
+    "fields": [
+      "low",
+      "high",
+      "basis"
+    ],
+    "semantics": "Scenario-support breach zone; non-certifying."
+  },
+  "micro_wave_geometry": {
+    "required": true,
+    "fields": [
+      "label",
+      "type",
+      "price",
+      "timestamp",
+      "role"
+    ],
+    "source": "COMPLETED_15M_OHLC"
+  },
+  "forecast_gates": {
+    "immutable_cutoff_required": true,
+    "freshness_required": true,
+    "target_invalidation_consistency_required": true,
+    "branches_withheld_on_inconsistency": true,
+    "current_leg_direction_source": "VALIDATED_LATEST_PIVOT_TO_IMMUTABLE_CUTOFF_CLOSE; NEVER_LAST_CANDLE_BODY_COLOUR",
+    "same_leg_direction_conflict": "HARD_BLOCK_ONLY_WHEN_SDE_AND_MFE_BOTH_DESCRIBE_THE_SAME_CLOSE_SIDE_LEG",
+    "intrabar_extreme_scope_divergence": "WARNING_WITH_EVIDENCE_WHEN_SDE_ENDPOINT_IS_VALID_OHLC_HIGH_OR_LOW_BUT_NOT_MFE_CLOSE_SIDE_ORIGIN",
+    "unassigned_historical_parent": "BLOCK_PARENT_LINKED_C_WAVE_SUBWAVE_PROJECTION_ONLY; INDEPENDENT_CURRENT_MICRO_MFE_MAY_REMAIN_CONDITIONAL_IF_ITS_OWN_GATES_PASS",
+    "true_geometry_conflicts": "BLOCK_ON_ENDPOINT_ORIGIN_TIMESTAMP_PRICE_OR_OHLC_MISMATCH"
+  }
+}

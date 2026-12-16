@@ -1,0 +1,1956 @@
+{
+  "schema": "CH9_RULE_SOURCE_CROSSWALK_3_3_107_1_0",
+  "release": "3.3.107-CH9-SOURCE-PAGE-CROSSWALK",
+  "source": {
+    "title": "Mastering Elliott Wave",
+    "authors": [
+      "Glenn Neely",
+      "Eric Hall"
+    ],
+    "edition": "Version 2.0; revised April 1990",
+    "isbn": "0-930233-44-1",
+    "url": "https://djvu.online/file/XJkXvTT1bIJyE",
+    "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "physical_pdf_page_range": [
+      335,
+      352
+    ],
+    "substantive_body_physical_pdf_page_range": [
+      336,
+      352
+    ],
+    "document_footer_folio_range": [
+      "000323",
+      "000340"
+    ],
+    "chapter_relative_page_range": "9-1..9-10",
+    "coordinate_rule": "PHYSICAL_PDF_1_BASED; VISIBLE_FOOTER_6_DIGIT; CHAPTER_RELATIVE_PAGE_FROM_SOURCE_TOC_AND_RUNNING_HEADERS; NEVER_LINEARLY_CONVERT_COORDINATES",
+    "text_layer_status": "DIRECTLY_EXTRACTED_AND_REVIEWED",
+    "figure_visual_status": "FIGURE_RASTER_GAPS_IN_PINNED_PDF; VISUAL_ATTESTATION_FALSE",
+    "figure_transcription_status": "SECONDARY_DIGITAL_TRANSCRIPTION_PARAPHRASE_ONLY"
+  },
+  "section_crosswalk": [
+    {
+      "section": "CHAPTER_CONTENTS",
+      "chapter_relative_pages": null,
+      "physical_pdf_pages": [
+        335
+      ],
+      "footer_folios": [
+        "000323"
+      ],
+      "mapping_status": "CONTENTS_PAGE_NOT_SUBSTANTIVE_RULE_LOCATOR"
+    },
+    {
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        336,
+        337,
+        338,
+        339
+      ],
+      "footer_folios": [
+        "000324",
+        "000325",
+        "000326",
+        "000327"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        340,
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "footer_folios": [
+        "000328",
+        "000329",
+        "000330",
+        "000331",
+        "000332",
+        "000333"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "INDEPENDENT_RULE",
+      "chapter_relative_pages": "9-6",
+      "physical_pdf_pages": [
+        346,
+        347
+      ],
+      "footer_folios": [
+        "000334",
+        "000335"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "EXCEPTION_RULE_ASPECT_2",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348
+      ],
+      "footer_folios": [
+        "000336"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348,
+        349
+      ],
+      "footer_folios": [
+        "000336",
+        "000337"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        349,
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000337",
+        "000338",
+        "000339"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    },
+    {
+      "section": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "mapping_status": "TEXT_LAYER_AND_FOOTER_REVIEWED"
+    }
+  ],
+  "figure_inventory": [
+    {
+      "figure": "9-1",
+      "physical_pdf_page": 337,
+      "footer_folio": "000325",
+      "chapter_relative_section": "9-1",
+      "caption_and_explanatory_text": "Four of six same-Degree points touch the opposing lines; non-limiting triangle may require leeway.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8466,
+        8484
+      ]
+    },
+    {
+      "figure": "9-2",
+      "physical_pdf_page": 339,
+      "footer_folio": "000327",
+      "chapter_relative_section": "9-3",
+      "caption_and_explanatory_text": "Four termination points on parallel Zigzag lines imply larger complex continuation; if Zigzag is not complete, fourth touch may correspond to an internal first-wave extension in C.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8498,
+        8522
+      ]
+    },
+    {
+      "figure": "9-3",
+      "physical_pdf_page": 341,
+      "footer_folio": "000329",
+      "chapter_relative_section": "9-4",
+      "caption_and_explanatory_text": "Three adjacent patterns and the relative time similarity conditions.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8537,
+        8548
+      ]
+    },
+    {
+      "figure": "9-4",
+      "physical_pdf_page": 343,
+      "footer_folio": "000331",
+      "chapter_relative_section": "9-4..9-5",
+      "caption_and_explanatory_text": "Illustrates accumulated A+B time, A+C=B arrangement and possible Fibonacci time relations.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8559,
+        8573
+      ]
+    },
+    {
+      "figure": "9-5",
+      "physical_pdf_page": 345,
+      "footer_folio": "000333",
+      "chapter_relative_section": "9-5..9-6",
+      "caption_and_explanatory_text": "Equal-time three-wave count is rejected; alternatives include lower-Degree third segment, larger structure, running correction or C-wave subdivision.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8585,
+        8621
+      ]
+    }
+  ],
+  "secondary_transcription": {
+    "url": "https://djvu.online/file/XJkXvTT1bIJyE",
+    "role": "PARALLEL_TEXT_CROSSCHECK_ONLY_NOT_PRIMARY_SOURCE",
+    "line_ranges": {
+      "TT": [
+        8456,
+        8524
+      ],
+      "TIME": [
+        8530,
+        8622
+      ],
+      "IND": [
+        8623,
+        8631
+      ],
+      "SIM": [
+        8632,
+        8640
+      ],
+      "EX1": [
+        8641,
+        8659
+      ],
+      "EX2": [
+        8665,
+        8675
+      ],
+      "SI": [
+        8676,
+        8683
+      ],
+      "LOCK": [
+        8684,
+        8749
+      ],
+      "PL": [
+        8755,
+        8775
+      ]
+    }
+  },
+  "legacy_crosswalk_corrections": [
+    {
+      "item_id": "ch09-trendline-touchpoints-4-of-6",
+      "old_chapter_relative_page": "9-1",
+      "old_physical_pdf_page": 335,
+      "old_footer_folio": "000323",
+      "correct_chapter_relative_page": "9-1",
+      "correct_physical_pdf_page": 336,
+      "correct_footer_folio": "000324",
+      "reason": "Physical page 335 is the Chapter 9 contents/index page; substantive 4-of-6 rule begins on physical 336/footer 000324."
+    },
+    {
+      "item_id": "ch09-three-adjacent-time-equal",
+      "old_chapter_relative_page": "9-3",
+      "old_physical_pdf_page": 337,
+      "old_footer_folio": "000325",
+      "correct_chapter_relative_page": "9-4",
+      "correct_physical_pdf_page": 341,
+      "correct_footer_folio": "000329",
+      "reason": "Physical 337/footer 000325 is Figure 9-1. Time Rule heading begins physical 340/footer000328; explicit three-adjacent statement is physical341/footer000329."
+    }
+  ],
+  "rule_locators": {
+    "CH9-TT-01": {
+      "rule_id": "CH9-TT-01",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        336,
+        337
+      ],
+      "footer_folios": [
+        "000324",
+        "000325"
+      ],
+      "figure_references": [
+        "Figure 9-1"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-02": {
+      "rule_id": "CH9-TT-02",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        336,
+        337
+      ],
+      "footer_folios": [
+        "000324",
+        "000325"
+      ],
+      "figure_references": [
+        "Figure 9-1"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-03": {
+      "rule_id": "CH9-TT-03",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        339
+      ],
+      "footer_folios": [
+        "000327"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-04": {
+      "rule_id": "CH9-TT-04",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        336,
+        337
+      ],
+      "footer_folios": [
+        "000324",
+        "000325"
+      ],
+      "figure_references": [
+        "Figure 9-1"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-05": {
+      "rule_id": "CH9-TT-05",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        338,
+        339
+      ],
+      "footer_folios": [
+        "000326",
+        "000327"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-06": {
+      "rule_id": "CH9-TT-06",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        338,
+        339
+      ],
+      "footer_folios": [
+        "000326",
+        "000327"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-07": {
+      "rule_id": "CH9-TT-07",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        339
+      ],
+      "footer_folios": [
+        "000327"
+      ],
+      "figure_references": [
+        "Figure 9-2"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TT-08": {
+      "rule_id": "CH9-TT-08",
+      "section_id": "TRENDLINE_TOUCHPOINTS",
+      "chapter_relative_pages": "9-1..9-3",
+      "physical_pdf_pages": [
+        339
+      ],
+      "footer_folios": [
+        "000327"
+      ],
+      "figure_references": [
+        "Figure 9-2"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8456,
+        8524
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-01": {
+      "rule_id": "CH9-TIME-01",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        340,
+        341
+      ],
+      "footer_folios": [
+        "000328",
+        "000329"
+      ],
+      "figure_references": [
+        "Figure 9-3"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-02": {
+      "rule_id": "CH9-TIME-02",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        341
+      ],
+      "footer_folios": [
+        "000329"
+      ],
+      "figure_references": [
+        "Figure 9-3"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-03": {
+      "rule_id": "CH9-TIME-03",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        342,
+        343
+      ],
+      "footer_folios": [
+        "000330",
+        "000331"
+      ],
+      "figure_references": [
+        "Figure 9-4"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-04": {
+      "rule_id": "CH9-TIME-04",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        342,
+        343
+      ],
+      "footer_folios": [
+        "000330",
+        "000331"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-05": {
+      "rule_id": "CH9-TIME-05",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        343
+      ],
+      "footer_folios": [
+        "000331"
+      ],
+      "figure_references": [
+        "Figure 9-4"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-06": {
+      "rule_id": "CH9-TIME-06",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        343
+      ],
+      "footer_folios": [
+        "000331"
+      ],
+      "figure_references": [
+        "Figure 9-4"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-07": {
+      "rule_id": "CH9-TIME-07",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        343
+      ],
+      "footer_folios": [
+        "000331"
+      ],
+      "figure_references": [
+        "Figure 9-4"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-TIME-08": {
+      "rule_id": "CH9-TIME-08",
+      "section_id": "TIME_RULE",
+      "chapter_relative_pages": "9-4..9-6",
+      "physical_pdf_pages": [
+        344,
+        345
+      ],
+      "footer_folios": [
+        "000332",
+        "000333"
+      ],
+      "figure_references": [
+        "Figure 9-5"
+      ],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8530,
+        8622
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-IND-01": {
+      "rule_id": "CH9-IND-01",
+      "section_id": "INDEPENDENT_RULE",
+      "chapter_relative_pages": "9-6",
+      "physical_pdf_pages": [
+        346,
+        347
+      ],
+      "footer_folios": [
+        "000334",
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8623,
+        8631
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-IND-02": {
+      "rule_id": "CH9-IND-02",
+      "section_id": "INDEPENDENT_RULE",
+      "chapter_relative_pages": "9-6",
+      "physical_pdf_pages": [
+        346,
+        347
+      ],
+      "footer_folios": [
+        "000334",
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8623,
+        8631
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-IND-03": {
+      "rule_id": "CH9-IND-03",
+      "section_id": "INDEPENDENT_RULE",
+      "chapter_relative_pages": "9-6",
+      "physical_pdf_pages": [
+        346,
+        347
+      ],
+      "footer_folios": [
+        "000334",
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8623,
+        8631
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-IND-04": {
+      "rule_id": "CH9-IND-04",
+      "section_id": "INDEPENDENT_RULE",
+      "chapter_relative_pages": "9-6",
+      "physical_pdf_pages": [
+        346,
+        347
+      ],
+      "footer_folios": [
+        "000334",
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8623,
+        8631
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-01": {
+      "rule_id": "CH9-SIM-01",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-02": {
+      "rule_id": "CH9-SIM-02",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-03": {
+      "rule_id": "CH9-SIM-03",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-04": {
+      "rule_id": "CH9-SIM-04",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-05": {
+      "rule_id": "CH9-SIM-05",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SIM-06": {
+      "rule_id": "CH9-SIM-06",
+      "section_id": "SIMULTANEOUS_OCCURRENCE",
+      "chapter_relative_pages": "9-7",
+      "physical_pdf_pages": [
+        347
+      ],
+      "footer_folios": [
+        "000335"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8632,
+        8640
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-01": {
+      "rule_id": "CH9-EX1-01",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-02": {
+      "rule_id": "CH9-EX1-02",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-03": {
+      "rule_id": "CH9-EX1-03",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-04": {
+      "rule_id": "CH9-EX1-04",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-05": {
+      "rule_id": "CH9-EX1-05",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-06": {
+      "rule_id": "CH9-EX1-06",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-07": {
+      "rule_id": "CH9-EX1-07",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX1-08": {
+      "rule_id": "CH9-EX1-08",
+      "section_id": "EXCEPTION_RULE_ASPECT_1",
+      "chapter_relative_pages": "9-7..9-8",
+      "physical_pdf_pages": [
+        347,
+        348
+      ],
+      "footer_folios": [
+        "000335",
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8641,
+        8659
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX2-01": {
+      "rule_id": "CH9-EX2-01",
+      "section_id": "EXCEPTION_RULE_ASPECT_2",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348
+      ],
+      "footer_folios": [
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8665,
+        8675
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX2-02": {
+      "rule_id": "CH9-EX2-02",
+      "section_id": "EXCEPTION_RULE_ASPECT_2",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348
+      ],
+      "footer_folios": [
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8665,
+        8675
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-EX2-03": {
+      "rule_id": "CH9-EX2-03",
+      "section_id": "EXCEPTION_RULE_ASPECT_2",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348
+      ],
+      "footer_folios": [
+        "000336"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8665,
+        8675
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SI-01": {
+      "rule_id": "CH9-SI-01",
+      "section_id": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        348,
+        349
+      ],
+      "footer_folios": [
+        "000336",
+        "000337"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8676,
+        8683
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SI-02": {
+      "rule_id": "CH9-SI-02",
+      "section_id": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        349
+      ],
+      "footer_folios": [
+        "000337"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8676,
+        8683
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SI-03": {
+      "rule_id": "CH9-SI-03",
+      "section_id": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        349
+      ],
+      "footer_folios": [
+        "000337"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8676,
+        8683
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SI-04": {
+      "rule_id": "CH9-SI-04",
+      "section_id": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        349,
+        350
+      ],
+      "footer_folios": [
+        "000337",
+        "000338"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8676,
+        8683
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-SI-05": {
+      "rule_id": "CH9-SI-05",
+      "section_id": "STRUCTURE_INTEGRITY",
+      "chapter_relative_pages": "9-8",
+      "physical_pdf_pages": [
+        350
+      ],
+      "footer_folios": [
+        "000338"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8676,
+        8683
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-01": {
+      "rule_id": "CH9-LOCK-01",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-02": {
+      "rule_id": "CH9-LOCK-02",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-03": {
+      "rule_id": "CH9-LOCK-03",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-04": {
+      "rule_id": "CH9-LOCK-04",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-05": {
+      "rule_id": "CH9-LOCK-05",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-06": {
+      "rule_id": "CH9-LOCK-06",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-07": {
+      "rule_id": "CH9-LOCK-07",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-08": {
+      "rule_id": "CH9-LOCK-08",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-09": {
+      "rule_id": "CH9-LOCK-09",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-10": {
+      "rule_id": "CH9-LOCK-10",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-LOCK-11": {
+      "rule_id": "CH9-LOCK-11",
+      "section_id": "LOCKING_IN_STRUCTURE",
+      "chapter_relative_pages": "9-8..9-9",
+      "physical_pdf_pages": [
+        350,
+        351
+      ],
+      "footer_folios": [
+        "000338",
+        "000339"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8684,
+        8749
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-01": {
+      "rule_id": "CH9-PL-01",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-02": {
+      "rule_id": "CH9-PL-02",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-03": {
+      "rule_id": "CH9-PL-03",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-04": {
+      "rule_id": "CH9-PL-04",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-05": {
+      "rule_id": "CH9-PL-05",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-06": {
+      "rule_id": "CH9-PL-06",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-07": {
+      "rule_id": "CH9-PL-07",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    },
+    "CH9-PL-08": {
+      "rule_id": "CH9-PL-08",
+      "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+      "chapter_relative_pages": "9-10",
+      "physical_pdf_pages": [
+        351,
+        352
+      ],
+      "footer_folios": [
+        "000339",
+        "000340"
+      ],
+      "figure_references": [],
+      "primary_source_status": "VERIFIED_PDF_CITED",
+      "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+      "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "secondary_transcription_lines": [
+        8755,
+        8775
+      ],
+      "no_linear_coordinate_conversion": true
+    }
+  },
+  "page_inventory": [
+    {
+      "physical_pdf_page": 335,
+      "footer_folio": "000323",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Contents/index page; no substantive chapter-body page locator.",
+      "section": "CHAPTER_CONTENTS",
+      "content_summary": "Chapter 9 section list; not the substantive touchpoint or Time Rule text.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 336,
+      "footer_folio": "000324",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Chapter introduction and five-segment/six-point/four-contact rule statement.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 337,
+      "footer_folio": "000325",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Figure 9-1 caption and figure reference; graphic absent from pinned raster.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 338,
+      "footer_folio": "000326",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Use of the touchpoint rule at complex Poly/Multi/Macrowave scale.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 339,
+      "footer_folio": "000327",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Same-Degree caveat; Standard Correction and Zigzag use; Figure 9-2 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 340,
+      "footer_folio": "000328",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Time Rule section opens; context on time duration of impulse and Zigzag waves.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 341,
+      "footer_folio": "000329",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Explicit no-three-adjacent-same-Degree-equal-time statement; Figure 9-3 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 342,
+      "footer_folio": "000330",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Time observation A begins: first two equal, assess third duration.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 343,
+      "footer_folio": "000331",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Observations A/B/C continuation and Figure 9-4 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 344,
+      "footer_folio": "000332",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Application of Time Rule: three equivalent consecutive durations signal incompletion or Degree mismatch.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 345,
+      "footer_folio": "000333",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Figure 9-5 caption and reference; graphic absent from pinned raster.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 346,
+      "footer_folio": "000334",
+      "chapter_relative_locator": "9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "INDEPENDENT_RULE",
+      "content_summary": "Independent Rule heading and requirement to apply applicable rules separately.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 347,
+      "footer_folio": "000335",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "INDEPENDENT_SIMULTANEOUS_EXCEPTION",
+      "content_summary": "Independent Rule continuation; Simultaneous Occurrence; Exception Rule Aspect 1 begins.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 348,
+      "footer_folio": "000336",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "EXCEPTION_RULE",
+      "content_summary": "Aspect 1 conditions B/C and one-important-failure limit; Aspect 2 examples begin; Structure Integrity opens.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 349,
+      "footer_folio": "000337",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "STRUCTURE_INTEGRITY_LOCKING",
+      "content_summary": "Structure Integrity continuation; Locking in Structure begins.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 350,
+      "footer_folio": "000338",
+      "chapter_relative_locator": "9-8..9-9",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "LOCKING_IN_STRUCTURE",
+      "content_summary": "Locking-in rationale and A-G workflow steps; compaction and complexity steps H/I are on the same page.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 351,
+      "footer_folio": "000339",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "LOCKING_AND_PROGRESS",
+      "content_summary": "Step J reassessment/iteration and transition to Progress Label flexibility.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 352,
+      "footer_folio": "000340",
+      "chapter_relative_locator": "9-10",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "PROGRESS_LABEL_FLEXIBILITY",
+      "content_summary": "Progress Labels are descriptive after structural completion; use compacted base Structure for larger integration.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    }
+  ]
+}

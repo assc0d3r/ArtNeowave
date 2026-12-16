@@ -1,0 +1,150 @@
+{
+  "module": "CH3-PRE-STRUCTURE-L8",
+  "version": "1.2",
+  "source_document": "Mastering Elliott Wave",
+  "source_pages": {
+    "R1": "40-41",
+    "R2": "41-43",
+    "R3": "43-45",
+    "R4": "45-48",
+    "R5": "48-50"
+  },
+  "rules": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "layers_1_to_7": "NEUTRALITY_EVIDENCE_ENGINE_PATCHED_NONCERTIFYING; RAW_OBSERVATION_AND_CERTIFICATION_GATES_UNCHANGED",
+  "authority": {
+    "structural_mutation_allowed": false,
+    "certification_authority": "NONE",
+    "output": "CANDIDATE_EVIDENCE_ONLY"
+  },
+  "semantics": {
+    "tri_state": [
+      "TRUE",
+      "FALSE",
+      "UNKNOWN"
+    ],
+    "unknown_policy": "UNKNOWN/PENDING; never rejection",
+    "selected_structure_label": "must remain empty until downstream Position Indicators + Pattern Isolation",
+    "exclusive_place_only": "overrides ordinary applying candidates but overridden labels remain visible as possible evidence",
+    "exclusive_conflict": "union preserved; status EXCLUSIVE_CONFLICT",
+    "fallback": "explicitly provenance-tagged",
+    "x_c3": "qualifier is UNDETERMINED when the observation model truncates m2 before an independent intram2 breach test can occur"
+  },
+  "verified_structure_lists": {
+    "1": [
+      ":5",
+      ":c3",
+      "x:c3",
+      ":sL3",
+      ":s5"
+    ],
+    "2": [
+      ":5",
+      ":sL3",
+      ":c3",
+      ":s5"
+    ],
+    "3": [
+      ":F3",
+      ":c3",
+      ":s5",
+      ":5",
+      ":sL3",
+      ":L5"
+    ],
+    "4a": [
+      ":F3",
+      ":c3",
+      ":s5",
+      ":sL3"
+    ],
+    "4b": [
+      ":F3",
+      ":c3",
+      ":s5",
+      ":sL3",
+      "x:c3",
+      ":L5"
+    ],
+    "4c": [
+      ":c3",
+      ":F3",
+      "x:c3"
+    ],
+    "4d": [
+      ":F3",
+      ":c3",
+      "x:c3"
+    ],
+    "4e": [
+      ":F3",
+      "x:c3",
+      ":c3"
+    ],
+    "5": [
+      ":F3",
+      ":c3",
+      ":5",
+      ":L5",
+      ":L3"
+    ]
+  },
+  "fallbacks": {
+    "5c": [
+      ":F3"
+    ],
+    "5d": [
+      ":F3"
+    ]
+  },
+  "deterministic_source_statements": {
+    "1d": [
+      ":5"
+    ]
+  },
+  "operational_assumptions": {
+    "ratio_leeway": 0.04,
+    "near": 0.1,
+    "approximately_equal": "within 10%",
+    "related_618": "within 4% of 0.618",
+    "longer": "price length",
+    "more_vertical": "price length / time span",
+    "faster": "strictly less time",
+    "quickly": "implementation proxy recorded as 50% of referenced time span where used",
+    "group_measure": "net displacement",
+    "approaches": "within 10%",
+    "trend_break_timing": "timed from m2 start when required"
+  },
+  "release_boundary": "The full scanned paragraph predicates remain evidence-bound. Any predicate not executable from current inputs is UNDETERMINED; no source rule is guessed.",
+  "source_corpus": {
+    "chapter_file": "neowave-corpus/ch03_preliminary_analysis.json",
+    "verification_registry": "neowave-corpus/verification_registry.json",
+    "provenance_default": "VERIFIED_PDF_CITED",
+    "human_verified": false,
+    "promotion_status": "PROVISIONAL_UNTIL_VERIFIED"
+  },
+  "governance_enhancements": [
+    "candidate_vs_selected_separation",
+    "exclusive_vs_only_plausible_separation",
+    "fallback_provenance",
+    "unknown_dependency_reasons",
+    "unobservable_x_c3_state",
+    "source_corpus_provenance"
+  ],
+  "neutrality_chapter3_rules": {
+    "aspect1_exceptions": [
+      "SHALLOW_RETRACEMENT_LT_61_8_PERCENT_THEN_PRIOR_END_EXCEEDED",
+      "ENDPOINT_TRANSFER_BEYOND_38_2_PERCENT_WITHHELD"
+    ],
+    "aspect2": "ANY_COUNTER_DIRECTIONAL_DATA_POINT_DISQUALIFIES_ASPECT_2",
+    "aspect2_more_than_one_time_unit": "THREE_SEGMENTS_REQUIRED; WITHHOLD_IF_OBSERVATION_RESOLUTION_CANNOT_FORM_THREE",
+    "status_semantics": "NONCERTIFYING_CANDIDATE_ONLY; MISSING_CONTEXT_IS_BLOCKED_UNRESOLVED; RAW_PLANE_UNCHANGED"
+  },
+  "r6_r7_source_scope": "ANY_STRUCTURE_POSSIBLE_IF_NO_SPECIFIC_DESCRIPTION_APPLIES; POSITION_INDICATOR_SEQUENCE_GUIDANCE_REQUIRED; NO_FIXED_LIST_SYNTHESIZED",
+  "source_parity_registry": "neowave-corpus/ch03_source_parity_registry.json"
+}

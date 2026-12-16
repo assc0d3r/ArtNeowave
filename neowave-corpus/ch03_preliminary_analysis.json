@@ -1,0 +1,309 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 3,
+  "title": "Preliminary Analysis",
+  "page_range": "3-1..3-108",
+  "elements": {
+    "chart_preparation": {
+      "starting_point": "Pick a middle monowave near the center of the price range; avoid historical significance",
+      "data_points": "Approximately 60 cash data points, 8 inches horizontal space",
+      "second_chart": "Double the detail starting from earliest important high/low",
+      "rule_of_proportion": {
+        "principle": "Data should oscillate around ~45 degree angle",
+        "reasoning": "Each pattern develops on its own price/time scale",
+        "deviation": "No more than 25% vertical or horizontal is acceptable"
+      }
+    },
+    "identification_of_monowaves": {
+      "procedure": "From important low, follow price up until first lower data point — first monowave. Continue until direction changes.",
+      "dot_placement": "DOT at end of each monowave (subject to Rule of Neutrality)",
+      "rule_of_neutrality": {
+        "purpose": "Handle near-horizontal price action",
+        "aspect_1": {
+          "condition": "Horizontal zone between two counter-directional waves",
+          "resolution": "End first wave at far right of horizontal action",
+          "exception": "Do not apply if monowave retraced <61.8% and market exceeds monowave end (Fig 3-15b)",
+          "figure": "Figure 3-15a, 3-15b"
+        },
+        "aspect_2": {
+          "condition": "Horizontal action separating two same-direction waves",
+          "resolution": "Ignore horizontal (one larger monowave) OR split into three smaller monowaves",
+          "restriction": "Horizontal must drift in same direction as the two waves",
+          "warning": "If horizontal consumes >1 time unit, must split into three segments",
+          "figure": "Figure 3-16"
+        },
+        "angle_threshold": "45 degrees from horizontal (0 degrees) and vertical (90 degrees) axis"
+      }
+    },
+    "chronology": "Chrono-1, Chrono-2, etc. from left to right",
+    "rules_of_observation": {
+      "m0_extent": "Determined backward in time based on break of later high/low",
+      "m2_extent": "Determined forward based on break of m1's high/low",
+      "m1_plus_one_time_unit": "Time measurement convention",
+      "figures": [
+        "3-20a",
+        "3-20b",
+        "3-21a",
+        "3-21b",
+        "3-22a",
+        "3-22b"
+      ],
+      "monowave_groups": "mg0 and mg2 if m0 or m2 has multiple monowaves"
+    },
+    "retracement_rules": {
+      "rule_identification": {
+        "r2_less_than_38.2": "Rule 1",
+        "r2_38.2_to_61.8": "Rule 2",
+        "r2_exactly_61.8": "Rule 3",
+        "r2_61.8_to_100": "Rule 4",
+        "r2_100_to_161.8": "Rule 5",
+        "r2_161.8_to_261.8": "Rule 6",
+        "r2_more_than_261.8": "Rule 7",
+        "measurement": "m2 price coverage / m1 price coverage * 100"
+      },
+      "conditions": {
+        "description": "Each Rule has alphabetic Conditions based on m0/m1 ratio",
+        "rule_1_conditions": [
+          "a: m0 < 61.8%",
+          "b: 61.8% <= m0 < 100%",
+          "c: 100% <= m0 <= 161.8%",
+          "d: m0 > 161.8%"
+        ],
+        "rule_2_conditions": [
+          "a: m0 < 38.2%",
+          "b: 38.2% <= m0 < 61.8%",
+          "c: 61.8% <= m0 < 100%",
+          "d: 100% <= m0 <= 161.8%",
+          "e: m0 > 161.8%"
+        ],
+        "rule_3_conditions": [
+          "a–f with boundaries at 38.2, 61.8, 100, 161.8, 261.8"
+        ],
+        "rule_4_conditions": [
+          "a–e with boundaries at 38.2, 100, 161.8, 261.8"
+        ],
+        "rules_5_6_7_conditions": [
+          "a–d with boundaries at 100, 161.8, 261.8"
+        ]
+      },
+      "category_rule_4": {
+        "i": "100% <= m3/m2 < 161.8%",
+        "ii": "161.8% <= m3/m2 <= 261.8% (inclusive upper — verification required)",
+        "iii": "m3/m2 > 261.8%"
+      },
+      "graphical_summary": "Rule Identification (m2 ray) + Condition Identification (m0 ray)",
+      "figures": [
+        "3-27",
+        "3-28",
+        "3-29",
+        "3-30"
+      ]
+    },
+    "pre_constructive_rules_of_logic": {
+      "note": "See Chapter 3 pages 3-32 to 3-60 — extracted separately in ch03_structure_lists.json",
+      "transformation": "Convert Rule+Condition into Structure Labels",
+      "tolerance": "~4% leeway on Fibonacci ratios; 'almost/close to' = within 10%"
+    },
+    "implementation_of_position_indicators": {
+      "purpose": "Reduce multiple Structure label possibilities to one",
+      "definitions": {
+        "F3": "First three — starts a series or after x:c3",
+        "c3": "Center three — mid-pattern corrective",
+        "sL3": "Second to Last three — penultimate of a five-segment pattern",
+        "L3": "Last three — terminal corrective segment",
+        "s5": "Special five — special Impulsive in complex formation",
+        "L5": "Last five — terminal Impulsive of larger pattern",
+        "x:c3": "Center three in x-wave position"
+      },
+      "sequences": {
+        "F3": [
+          "? - F3 - c3 - L5",
+          "? - F3 - c3 - c3",
+          "x:c3 ++ F3 - c3 - L5",
+          "x:c3 ++ F3 - c3 - c3",
+          "5 - F3 - 5 - F3 - L5",
+          "5 - F3 - 5 ++ x:c3",
+          "5 - F3 - s5 ++ x:c3",
+          "5 - F3 - L5",
+          "s5 - F3 - L5"
+        ],
+        "c3": [
+          "F3 - c3 - c3 - c3",
+          "F3 - c3 - 5",
+          "F3 - c3 - s5 ++ x:c3",
+          "F3 - c3 - L5",
+          "F3 - c3 - c3 - c3 - L3",
+          "F3 - c3 - c3 - sL3 - L3",
+          "c3 - c3 - c3 - L3",
+          ":3 - x:c3 - :3",
+          "5 ++ x:c3 ++ 5 - F3",
+          "5 ++ x:c3 ++ F3 - c3",
+          "s5 ++ x:c3 ++ 5 - F3",
+          "s5 ++ x:c3 ++ F3 - c3",
+          "L5 ++ x:c3 ++ F3 - c3"
+        ],
+        "x:c3": [
+          "L3 ++ x:c3 ++ F3 - c3",
+          "L3 ++ x:c3 ++ 5 - c3",
+          ":3* ++ x:c3 ++ :3*",
+          ":3* ++ x:c3 ++ :3* ++ x:c3 ++ :3*",
+          "5 ++ x:c3 ++ 5 - F3",
+          "5 ++ x:c3 ++ F3 - c3",
+          "s5 ++ x:c3 ++ 5 - F3",
+          "s5 ++ x:c3 ++ F3 - c3",
+          "s5 ++ x:c3 ++ :3*",
+          "L5 ++ x:c3 ++ F3 - c3"
+        ],
+        "sL3": [
+          "c3 - sL3 - L3 - ?"
+        ],
+        "L3": [
+          "F3 - c3 - c3 - c3 - L3 - ?",
+          "F3 - c3 - c3 - sL3 - L3 - ?",
+          "sL3 - L3 ++ x:c3 ++ F3"
+        ],
+        ":5": [
+          "? - 5 - F3 - 5",
+          "? - 5 - F3 - s5 - F3",
+          "? - 5 - F3 - s5 ++ x:c3",
+          "F3 - 5 - F3 - L5",
+          "F3 - 5 ++ x:c3 ++ F3",
+          "F3 - 5 ++ x:c3 ++ 5",
+          "c3 - 5 ++ x:c3 ++ F3"
+        ],
+        "s5": [
+          "5 - F3 - s5 ++ x:c3 ++ F3",
+          "5 - F3 - s5 - F3 - L5",
+          "F3 - c3 - s5 ++ x:c3 ++ F3"
+        ],
+        "L5": [
+          "5 - F3 - L5 - ?",
+          "s5 - F3 - L5 - ?",
+          "F3 - c3 - L5 - ?",
+          "F3 - c3 - L5 ++ x:c3 ++ F3"
+        ]
+      },
+      "source_locator": {
+        "physical_pdf_pages": [
+          157,
+          162
+        ],
+        "printed_footer_counters": [
+          145,
+          150
+        ],
+        "chapter_relative_scan_pages": [
+          "3-96",
+          "3-101"
+        ],
+        "book_internal_section": "Position Indicator Definitions and Sequences",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "note": "The previous physical PDF locator 121-126 was incorrect; those pages contain earlier Pre-Constructive Rules material. Source connectors in these examples are hyphen and double-plus. A merged/OCR-ambiguous F3 example 7 is listed separately as a transcription hold and is not executed."
+      },
+      "transcription_holds": [],
+      "source_template_count": 50,
+      "source_template_count_status": "SOURCE_TRANSCRIBED_WITH_ONE_EXPLICIT_OCR_HOLD",
+      "visual_transcription_resolutions": [
+        {
+          "source_example": "F3 examples, item 7",
+          "physical_pdf_page": 157,
+          "chapter_page": "3-96",
+          "printed_footer_counter": 145,
+          "transcribed_template": "5 - F3 - s5 ++ x:c3",
+          "source_clause": "s5 must be at least 38.2% of 5",
+          "visual_evidence": "pi157_example67_300dpi.png",
+          "resolution": "VISUALLY_RESOLVED_FROM_PINNED_SOURCE_SCAN",
+          "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+        }
+      ]
+    },
+    "pattern_isolation_procedures": {
+      "procedure": "1. Forward-search for first L5 or L3. 2. Count back three structure labels. 3. If third-back has F3, x:c3, L3, s5, or L5, it is the start of an Elliott Wave pattern.",
+      "figure": "Figure 3-31",
+      "special_circumstances": "If compacted pattern's price action exceeds its own beginning, base Structure is corrective (:3)",
+      "complexity": "Adjacent patterns never more than one Complexity Level removed",
+      "degree": "Refer to Rule of Similarity and Balance in Chapter 4"
+    }
+  },
+  "figures_referenced": [
+    "3-1",
+    "3-2a",
+    "3-2b",
+    "3-3",
+    "3-4",
+    "3-5",
+    "3-6",
+    "3-7",
+    "3-8",
+    "3-9",
+    "3-10",
+    "3-11",
+    "3-12",
+    "3-13a",
+    "3-13b",
+    "3-14a",
+    "3-14b",
+    "3-15a",
+    "3-15b",
+    "3-16",
+    "3-17",
+    "3-18",
+    "3-19",
+    "3-20a",
+    "3-20b",
+    "3-21a",
+    "3-21b",
+    "3-22a",
+    "3-22b",
+    "3-23",
+    "3-24",
+    "3-25",
+    "3-26",
+    "3-27",
+    "3-28",
+    "3-29",
+    "3-30",
+    "3-31",
+    "3-32",
+    "3-33",
+    "3-34",
+    "3-35",
+    "3-36"
+  ],
+  "verification_items": [
+    "R1-boundary-38.2",
+    "R1-boundary-61.8",
+    "R4-category-ii-boundary",
+    "R4-category-iii-boundary",
+    "R5-condition-a-upper",
+    "R1-tolerance-4pct",
+    "R1-close-to-10pct",
+    "notation-sL3-vs-s:L3",
+    "notation-x-c3-lowercase",
+    "page-number-rule4-start",
+    "aspect1-angle-45",
+    "aspect2-split-mandatory-over-1-unit",
+    "F3 Position Indicator example 7 visually transcribed as 5 - F3 - s5 ++ x:c3; s5 >= 38.2% of preceding :5",
+    "Figure 37 textual alias on physical p.70 resolved to Figure 3-7; no separate Figure 3-37"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    62,
+    169
+  ],
+  "verification_source": "PRIMARY_PDF_PENDING_RULE_ATTESTATION",
+  "figure_reference_aliases": [
+    {
+      "source_text": "Figure 37",
+      "physical_pdf_page": 70,
+      "chapter_page": "3-9",
+      "printed_footer_counter": 58,
+      "resolved_actual_caption": "Figure 3-7",
+      "resolution": "TYPOGRAPHIC_REFERENCE_ALIAS_NOT_A_SEPARATE_FIGURE",
+      "note": "The paragraph text refers to Figure 37; the following page visibly captions Figure 3-7. Do not count a separate Figure 3-37."
+    }
+  ]
+}

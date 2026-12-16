@@ -1,0 +1,109 @@
+{
+  "schema": "CH9_RULE_SEMANTICS_1_0",
+  "version": "1.0",
+  "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "rule_classifications": {
+    "HARD_RULE": {
+      "description": "An unconditional source requirement within its declared rule scope.",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "can_affect_normative_aggregate": true
+    },
+    "CONDITIONAL_RULE": {
+      "description": "A source requirement that becomes operative only when its authenticated activation condition is established.",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "can_affect_normative_aggregate": true
+    },
+    "GUIDANCE": {
+      "description": "A non-normative interpretive aid, recommendation or qualitative decision support. Preserve results and context; do not convert it to a hard requirement.",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "can_affect_normative_aggregate": false
+    },
+    "OBSERVATION": {
+      "description": "A descriptive or contextual source observation; not an independently enforceable construction requirement.",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "can_affect_normative_aggregate": false
+    }
+  },
+  "statuses": {
+    "PASS": {
+      "definition": "Applicable rule evaluated from adequate evidence and satisfied.",
+      "meaning": "Satisfied after applicable evaluation using adequate evidence.",
+      "required_basis": "Measured or verified evidence.",
+      "aggregate_rank": 0
+    },
+    "PENDING": {
+      "definition": "Applicable rule awaits a defined future artifact or completion event; evaluation can resume when it arrives.",
+      "meaning": "Evaluation awaits a defined artifact, completion or future event that is expected to arrive.",
+      "required_basis": "Known dependency/event with an explicit resumption condition.",
+      "aggregate_rank": 2
+    },
+    "UNTESTABLE": {
+      "definition": "The available evidence, provenance, resolution or source-defined operational detail is insufficient to conclude.",
+      "meaning": "A conclusion cannot be reached because evidence, provenance, resolution or source operational detail is inadequate or ambiguous.",
+      "required_basis": "Explicit missing/ambiguous evidence or unresolved source operationalization.",
+      "aggregate_rank": 3
+    },
+    "NOT_APPLICABLE": {
+      "definition": "Authenticated structure establishes that the rule's activation condition is false.",
+      "meaning": "The rule activation condition is affirmatively shown to be false for this authenticated candidate.",
+      "required_basis": "Authenticated evidence establishing the rule trigger is absent.",
+      "aggregate_rank": 0
+    },
+    "FAIL": {
+      "definition": "Adequate authenticated evidence demonstrates a contradiction to an applicable rule.",
+      "meaning": "Adequate authenticated evidence demonstrates a contradiction to an applicable rule.",
+      "required_basis": "Measured contradiction, not caller assertion or missing evidence.",
+      "aggregate_rank": 5
+    },
+    "BLOCKED": {
+      "definition": "Evaluation was withheld because a required prerequisite failed validation or a dependency was blocked; this is not a market-structure failure.",
+      "meaning": "Evaluation is withheld because a prerequisite failed validation or a dependency is blocked. This is not a structural market finding.",
+      "required_basis": "Identified failed prerequisite or blocked dependency.",
+      "aggregate_rank": 4
+    }
+  },
+  "aggregation": {
+    "scope": "HARD_RULE and triggered CONDITIONAL_RULE rows only",
+    "precedence": [
+      "FAIL",
+      "BLOCKED",
+      "UNTESTABLE",
+      "PENDING",
+      "PASS",
+      "NOT_APPLICABLE"
+    ],
+    "guidance_and_observations": "Retained in report and class/status summaries; cannot independently produce aggregate FAIL, BLOCKED, UNTESTABLE or PENDING.",
+    "all_gating_rows_not_applicable": "NOT_APPLICABLE",
+    "mix_pass_and_not_applicable": "PASS",
+    "empty_gating_set": "NOT_APPLICABLE",
+    "row_level_state_preservation": "All six status values remain independently represented in rule rows, candidate counts and aggregate counts; no truthy or fallback collapse."
+  },
+  "applicability": {
+    "APPLICABLE": "Rule trigger is established and evaluation may proceed.",
+    "NOT_APPLICABLE": "Authenticated evidence establishes trigger is false.",
+    "UNKNOWN": "Trigger cannot be established from adequate evidence.",
+    "BLOCKED": "Trigger or evaluation cannot proceed because an upstream prerequisite failed."
+  },
+  "prohibited_substitutions": [
+    "PENDING is not UNTESTABLE: PENDING requires a defined awaited event; UNTESTABLE does not.",
+    "UNTESTABLE is not FAIL: absence or ambiguity of evidence is not a measured contradiction.",
+    "BLOCKED is not FAIL: a failed evidence prerequisite withholds evaluation.",
+    "NOT_APPLICABLE requires positive authenticated proof of an inactive trigger; missing family evidence is UNTESTABLE.",
+    "Guidance or observation failure cannot become a hard-rule failure.",
+    "Caller-provided booleans, status strings or assertions cannot satisfy hard or conditional rules without a bound internal evidence receipt."
+  ],
+  "authority": {
+    "chapter9_role": "ACTIVE_REQUIRED_FINALIZATION_GATE; DIAGNOSTIC_ONLY; NO_FINAL_LOCK_GRANT_OR_VETO",
+    "final_lock_permitted": false,
+    "certification_authority": "NONE",
+    "structural_mutation_allowed": false
+  },
+  "rule_count": 61,
+  "class_counts": {
+    "HARD_RULE": 20,
+    "CONDITIONAL_RULE": 23,
+    "GUIDANCE": 9,
+    "OBSERVATION": 9
+  }
+}

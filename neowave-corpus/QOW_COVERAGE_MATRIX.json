@@ -1,0 +1,2577 @@
+{
+  "schema_version": "NEOWAVE-QOW-COVERAGE-MATRIX-1.0",
+  "audit_date": "2026-10-23",
+  "runtime_baseline": "NEOWAVE-V4.17-M3-WINDOWS-CLEAN-RUNTIME-3.3.25-QOW-VISIBLE-SOURCE-PARITY-HARDENING",
+  "scope": "One row per unique canonical official source URL in the current extension-engine source manifest (63 unique URLs), plus 8 source-context/cross-link records. This is still a curated executable-rule set, not an exhaustive archive corpus: 215 public index links were observed; 100 answer pages were opened in this audit and 115 were not opened. Answer-body review and executable coverage remain incomplete.",
+  "scope_limits": [
+    "The public official archive currently presents 215 visible Q&A links; the highest renderer link identifier is 230 and is not an item count. Archive search for additional answer material is login-gated.",
+    "100 public answer pages were opened during the source review, but opening a page is not equivalent to completely normalizing every rule/example/exception or creating an implementation test. The other 115 visible answer pages were not opened in this audit.",
+    "Only the source-specific rows and individual behaviors named in this matrix are evaluated. Unmapped archive entries are not considered implemented merely because another screen includes similar words.",
+    "The current matrix includes 65 unique source-manifest URLs and 6 additional cross-link/context sources. The larger 215-item visible archive inventory has not been fully reconciled to source records.",
+    "Source review, implementation, and rule-specific tests are tracked independently. A reviewed answer may still have blocking implementation or chart-level fixture gaps.",
+    "Approximate timing/thrust/degree guidelines remain diagnostics. Only explicitly stated hard rules may yield hard candidate rejection; no candidate screen alone certifies canonical NEoWave structure.",
+    "Official archive pages and referenced chart images are not all available as saved offline fixtures. A complete end-to-end corpus parity release remains BLOCKED until all pages, precedence conflicts and example fixtures are ingested and tested.",
+    "Any runtime refresh must preserve the immutable analysis cutoff, source provenance, no-fabrication policy and no-canonical-mutation firewall."
+  ],
+  "general_precedence_policy": [
+    "Latest explicit official revision wins over older contradictory Q&A/book text.",
+    "Later clarifying Q&A can supersede a book-era misconception in its stated scope.",
+    "A later forecast example corroborates an instance but does not create a universal hard rule.",
+    "Candidate screens and diagnostics must not mutate canonical structure or certify a pattern.",
+    "A 10% cross-phase Symmetrical median-separation threshold is an engineering proxy; it is not attributed to the source."
+  ],
+  "coverage_summary": {
+    "unique_source_records": 72,
+    "records_with_answer_or_article_text_reviewed": 66,
+    "full_answer_reviewed_records": 61,
+    "records_linked_or_title_only_not_fully_reviewed": 4,
+    "partial_implementation_records": 43,
+    "not_verified_implementation_records": 2,
+    "release_gate": "BLOCKED_ANSWER_BODY_ADJUDICATION_AND_END_TO_END_RULE_TESTS",
+    "symmetrical_source_screen_correction": "Implemented in successor source: majority same-phase price screen, cross-phase distinction proxy, direction alternation, time diagnostic only. Full archive coverage remains blocked.",
+    "partial_answer_reviewed_records": 2,
+    "article_context_reviewed_records": 3,
+    "index_reviewed_records": 2,
+    "implementation_status_counts": {
+      "CORROBORATION_ONLY": 2,
+      "DIAGNOSTIC_ONLY": 2,
+      "IMPLEMENTED_DIAGNOSTIC_ONLY": 4,
+      "IMPLEMENTED_SCREEN_ONLY": 19,
+      "NOT_VERIFIED": 2,
+      "PARTIAL": 43
+    },
+    "test_evidence_status_counts": {
+      "CANDIDATE_OR_DIAGNOSTIC_ONLY": 29,
+      "LEGACY_CONTEXT_ONLY": 1,
+      "NONBINDING_DIAGNOSTIC": 6,
+      "PARTIAL_OR_NO_SPECIFIC_TEST": 36
+    },
+    "release_gate_counts": {
+      "BLOCKING": 54,
+      "NONBLOCKING_DIAGNOSTIC": 5,
+      "REQUIRES_SOURCE-SPECIFIC_TEST": 13
+    },
+    "qow_registered_manifest_unique_urls": 64,
+    "additional_recursively_selected_crosslink_urls": 8,
+    "latest_public_archive_listing_count_seen": 215,
+    "archive_listing_item_by_item_complete": true,
+    "latest_public_archive_max_link_identifier_seen": 230,
+    "archive_answer_pages_opened_in_this_audit": 100,
+    "archive_answer_pages_not_opened_in_this_audit": 115,
+    "archive_answer_body_review_complete": false,
+    "runtime_baseline": "NEOWAVE-V4.17-M3-WINDOWS-CLEAN-RUNTIME-3.3.25-QOW-VISIBLE-SOURCE-PARITY-HARDENING",
+    "archive_answer_pages_opened_this_audit": 100,
+    "archive_answer_pages_not_opened_this_audit": 115
+  },
+  "source_index_url": "https://www.neowave.com/qow-archive.asp",
+  "records": [
+    {
+      "record_id": "QOW-F495B8673B",
+      "source_url": "https://www.neowave.com/qow-archive.asp",
+      "canonical_source_keys": [
+        "archive"
+      ],
+      "question_title": "Official NEoWave Questions & Answers archive index",
+      "source_type": "ARCHIVE_INDEX",
+      "source_review_status": "INDEX_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The public archive index currently exposes 215 visible Q&A links; the highest renderer link identifier is 230 and is not an entry count. The public search function is login-gated. Index inventory is not proof that every answer body, exception, chart or linked follow-up was reviewed.",
+      "authority_class": "ARCHIVE_INDEX",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "neowave-corpus/QOW_COVERAGE_MATRIX.json; engine/milestone3/current_layer/neowave_qow_coverage_registry.py",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Only 100 of the 215 visible answer pages were opened in this audit; 115 answer pages were not opened. The full archive inventory and authenticated searchable-library material remain unresolved; full source parity is not established."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-C4B481261C",
+      "source_url": "https://www.neowave.com/neowave-rules-of-reverse-logic.asp",
+      "canonical_source_keys": [
+        "reverse_logic_education"
+      ],
+      "question_title": "NEoWave rules of Reverse Logic education page",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "TITLE_AND_REFERENCE_REVIEWED",
+      "source_text_reviewed": false,
+      "effective_rule": "Treat Reverse Logic as official educational material for count preference after hard-rule eligibility, not as a structural override.",
+      "authority_class": "OFFICIAL_EDUCATION",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::early_abc_diagnostic and broader ranking (full Reverse Logic integration unverified)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Education page has not been fully reconciled statement-by-statement with current ranking logic."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-7C0238DD96",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=14",
+      "canonical_source_keys": [
+        "top_down_2016"
+      ],
+      "question_title": "Top Down 2016",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "LINK_REGISTERED_ONLY",
+      "source_text_reviewed": false,
+      "effective_rule": "Relevant source link is registered by the current engine, but the exact answer text is not represented in the audited evidence packet; no rule will be inferred from URL/key alone.",
+      "authority_class": "OFFICIAL_SOURCE_REFERENCE",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "NO_VERIFIED_RULE-SPECIFIC_IMPLEMENTATION_LOCATION",
+      "implementation_status": "NOT_VERIFIED",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Full answer/embedded images/related follow-up links not reviewed; keep this record open until the source is read and reconciled."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-B771C0A74A",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+      "canonical_source_keys": [
+        "symmetrical_2024_current"
+      ],
+      "question_title": "NEOWAVE UPDATE: New Pattern Forming (2024-01-10)",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Symmetrical advances: majority should be similar in price; declines: majority similar to each other but not similar to advance price coverage. The update expressly says time is not a consideration. Apply the majority rule and cross-phase distinction; do not hard-reject on time similarity.",
+      "authority_class": "OFFICIAL_EXPLICIT_CURRENT_REVISION",
+      "precedence": {
+        "priority_rank": 100,
+        "relation": "EXPLICIT_CURRENT_REVISION",
+        "supersedes": [
+          "https://www.neowave.com/qow/qow-archive-4029.asp",
+          "https://www.neowave.com/qow/qow-archive-5.asp"
+        ],
+        "rationale": "Later explicit 2024 rule “time is not a consideration” supersedes earlier Symmetrical time similarity while retaining compatible price-similarity guidance."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-4029.asp",
+        "https://www.neowave.com/qow/qow-archive-5.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::symmetrical_screen; engine/milestone3/current_layer/neowave_minor_structure_candidates.py::_screen_symmetrical",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_nine_leg_candidate_generation_and_screen",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_equal_trend_and_countertrend_price_coverage_is_not_positive",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_non_alternating_direction_sequence_fails"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The official text does not define a universal numeric threshold for cross-phase dissimilarity; runtime uses a clearly marked conservative 10% median-separation proxy. Structural certification remains unimplemented by this screen."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-EBC3F60BAD",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=191",
+      "canonical_source_keys": [
+        "unknown_new_pattern_2024"
+      ],
+      "question_title": "AFTER ELLIOTT WAVE, A NEW NEOWAVE PATTERN: Gold may be forming a NEW Wave pattern!",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "ARTICLE_CONTEXT_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "This is a speculative market-pattern hypothesis, not a finished certified NEoWave rule set. The article says the observed Gold price structure did not fit known EW/NEoWave rules and discusses a first-best-guess that may rely on channeling rather than Fibonacci relationships, while the pattern is still developing. Do not implement it as a known named family or use it to override existing hard rules; hold the case as unresolved research/unclassified until a later official source publishes a defined, validated rule set.",
+      "authority_class": "OFFICIAL_BLOG_UNPROVEN_PATTERN_HYPOTHESIS",
+      "precedence": {
+        "priority_rank": 20,
+        "relation": "RESEARCH_HYPOTHESIS_NOT_A_RULE_UPDATE",
+        "supersedes": [],
+        "rationale": "Forecasting speculation does not supersede formal Q&A/glossary rules. Current engine policy should abstain on the unclassified case, then re-check for later confirmed education updates."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+        "https://www.neowave.com/qow-archive.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::unresolved_new_pattern_hold / NEW-PATTERN-HOLD",
+      "implementation_status": "DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "engine/milestone3/current_layer/current_neowave_extensions_engine.py::unresolved_new_pattern_hold (hold behavior exists); no future official-confirmation monitor/test is claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Re-check official updates for a later confirmed rule set and keep the phenomenon unclassified until then."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-7EB22EFD17",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=195",
+      "canonical_source_keys": [
+        "triangle_2024_extreme_alternation"
+      ],
+      "question_title": "Using NEoWave to Forecast S&P 500 with Extreme Accuracy (2024 example)",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "ARTICLE_CONTEXT_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A single chart example mentions a Triangle with extreme alternation analogous to Terminals; this is illustrative context, not a universal standalone rule update.",
+      "authority_class": "FORECAST_EXAMPLE_ONLY",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "ILLUSTRATIVE_CONTEXT_ONLY",
+        "supersedes": [],
+        "rationale": "Forecast chart example; not a dedicated universal rule publication."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Do not promote this page to formal Triangle rule precedence without a dedicated explicit Q&A/educational rule statement."
+      ],
+      "release_gate": "NONBLOCKING_DIAGNOSTIC",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-7EC14FF62D",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=197",
+      "canonical_source_keys": [
+        "top_down_5_step"
+      ],
+      "question_title": "Top Down 5 Step",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "LINK_REGISTERED_ONLY",
+      "source_text_reviewed": false,
+      "effective_rule": "Relevant source link is registered by the current engine, but the exact answer text is not represented in the audited evidence packet; no rule will be inferred from URL/key alone.",
+      "authority_class": "OFFICIAL_SOURCE_REFERENCE",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "NO_VERIFIED_RULE-SPECIFIC_IMPLEMENTATION_LOCATION",
+      "implementation_status": "NOT_VERIFIED",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Full answer/embedded images/related follow-up links not reviewed; keep this record open until the source is read and reconciled."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-EBB6B789AE",
+      "source_url": "https://www.neowave.com/tradingblog/blog.asp?bid=203",
+      "canonical_source_keys": [
+        "triangle_embedded_2026"
+      ],
+      "question_title": "The 26-year Bear Market is Over! (2026 forecast example)",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "ARTICLE_CONTEXT_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Official 2026 forecast illustrates a Contracting Triangle within wave-e of a larger Neutral Triangle; treat as a corroborating example, not an independently stated universal rule.",
+      "authority_class": "FORECAST_EXAMPLE_ONLY",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "ILLUSTRATIVE_CONTEXT_ONLY",
+        "supersedes": [],
+        "rationale": "Official 2026 forecast example corroborates one nested pattern; does not replace general rule text."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "CORROBORATION_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Do not elevate a market forecast example to universal precedence absent a formal Q&A rule."
+      ],
+      "release_gate": "NONBLOCKING_DIAGNOSTIC",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-503F3F2918",
+      "source_url": "https://www.neowave.com/what-is-neowave.asp",
+      "canonical_source_keys": [
+        "wave_chart"
+      ],
+      "question_title": "NEoWave educational overview / wave chart",
+      "source_type": "OFFICIAL_EDUCATION_OR_BLOG",
+      "source_review_status": "TITLE_ONLY_REGISTERED",
+      "source_text_reviewed": false,
+      "effective_rule": "General method and charting context; not a substitute for source-specific Q&A rules.",
+      "authority_class": "OFFICIAL_EDUCATION",
+      "precedence": {
+        "priority_rank": 30,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "NO_VERIFIED_RULE-SPECIFIC_IMPLEMENTATION_LOCATION",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Full page and figures not fully reconciled to current skill/runtime."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-D966D07FF4",
+      "source_url": "https://www.neowave.com/glossary/",
+      "canonical_source_keys": [
+        "glossary"
+      ],
+      "question_title": "Official NEoWave glossary",
+      "source_type": "OFFICIAL_GLOSSARY",
+      "source_review_status": "INDEX_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Use glossary as terminology/navigation support; specific pattern definitions should cite the specific glossary entry/Q&A and respect later explicit revisions.",
+      "authority_class": "OFFICIAL_GLOSSARY_INDEX",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "neowave-corpus/QOW_COVERAGE_MATRIX.json; engine/milestone3/current_layer/neowave_qow_coverage_registry.py",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Glossary-wide entry-by-entry reconciliation has not been completed; specific current Symmetrical entry separately registered."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-4087F9BB2A",
+      "source_url": "https://www.neowave.com/glossary/symmetrical.asp",
+      "canonical_source_keys": [
+        "symmetrical_glossary_current",
+        "extra:How is an official Symmetrical defined today?"
+      ],
+      "question_title": "Current official Symmetrical glossary entry",
+      "source_type": "OFFICIAL_GLOSSARY",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Symmetrical is a corrective phenomenon not in the original book; current official glossary says it contains 3–4 waves of similar price in trend direction and 2–3 similar-price waves countertrend, and remains corrective. This supports the 2024 majority/distinct-phase reading.",
+      "authority_class": "OFFICIAL_GLOSSARY_CURRENT",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::symmetrical_screen; engine/milestone3/current_layer/neowave_minor_structure_candidates.py::_screen_symmetrical",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_nine_leg_candidate_generation_and_screen",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_equal_trend_and_countertrend_price_coverage_is_not_positive",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_non_alternating_direction_sequence_fails"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The glossary does not specify a universal cross-phase numeric cutoff; runtime’s 10% median screen remains an operational proxy."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-29AD155A65",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1103.asp",
+      "canonical_source_keys": [
+        "extra:Should cash or futures data be used for long-term wave analysis?"
+      ],
+      "question_title": "Should cash or futures data be used for long-term wave analysis?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Cash data is preferred in the cited long-term context because futures premium decay can distort price structure; instrument source and adjustment policy must be known before comparing price geometry.",
+      "authority_class": "OFFICIAL_QOW_DATA_SELECTION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/exchange_sessions.py; ingestion/session validation (specific Q&A parity not fully verified)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Ingestion source provenance and cash/futures choice do not yet appear as a mandatory source-specific adjudication test."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-B170546D73",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1109.asp",
+      "canonical_source_keys": [
+        "type2_confirmation"
+      ],
+      "question_title": "How does Type-2 pattern confirmation work?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Type-2 confirmation is a post-structure price/time confirmation concept and is applicable when structure is unclear; evaluate timing, comparative countertrend move size/speed, and possible false signals in expanding structures.",
+      "authority_class": "OFFICIAL_QOW_CONFIRMATION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::type2_confirmation",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Type-2 evidence must remain contextual, not replace full structure rules."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-F8C3B81547",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1115.asp",
+      "canonical_source_keys": [
+        "extra:Does expanding Triangle wave E have to exceed C?"
+      ],
+      "question_title": "Does expanding Triangle wave E have to exceed C?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "In an Expanding Triangle, E must extend beyond C in price; the exact relationship to D and C affects where E may terminate.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Add explicit E>C and terminal-boundary regressions to triangle classifier."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-F73AD9C8A3",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1117.asp",
+      "canonical_source_keys": [
+        "extra:Can an opening gap hide a wave structure?"
+      ],
+      "question_title": "Can an opening gap hide a wave structure?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Opening gaps can conceal internal structure, especially around news/violent moves; do not automatically fabricate or impute missing wave legs from a gap.",
+      "authority_class": "OFFICIAL_QOW_DATA_INTEGRITY",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/exchange_sessions.py; ingestion/session validation (specific Q&A parity not fully verified)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need explicit gap-related evidence state distinct from a structurally absent wave."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-F40BAE942E",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1226.asp",
+      "canonical_source_keys": [
+        "extra:How does time measurement apply to the last leg of a pattern?"
+      ],
+      "question_title": "How does time measurement apply to the last leg of a pattern?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Triangle wave-E time projection can use the more informative A/C or C/D pair; where comparable adjacent times differ vastly, the third member is often around half the combined prior two under the described diagnostic.",
+      "authority_class": "OFFICIAL_QOW_PROJECTION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::pattern-specific time screens / supporting diagnostics (scope varies)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "No dedicated wave-E duration projection fixture found in current tests."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-9080CF52F5",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1334.asp",
+      "canonical_source_keys": [
+        "triangle_c_time_2012"
+      ],
+      "question_title": "Triangle C versus A duration",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "In contracting and expanding Triangles, C takes more time than A; Neutral Triangles may allow A to exceed C in time.",
+      "authority_class": "OFFICIAL_QOW_CORROBORATION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Cross-timeframe disagreement and data aggregation conditions require test coverage."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-165D8B0061",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1353.asp",
+      "canonical_source_keys": [
+        "extra:What is the official time-measure strategy?"
+      ],
+      "question_title": "What is the official time-measure strategy?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Use nearby high/low points around structural start/end when projecting duration; if the relevant endpoint is unreliable, the chosen pattern or time projection may be unreliable.",
+      "authority_class": "OFFICIAL_QOW_MEASUREMENT",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::pattern-specific time screens / supporting diagnostics (scope varies)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Dedicated test mapping endpoint selection to this Q&A is absent."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-892D32C041",
+      "source_url": "https://www.neowave.com/qow/qow-archive-16.asp",
+      "canonical_source_keys": [
+        "triangle_variations"
+      ],
+      "question_title": "Triangle variation and alternation forms",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Triangle variation includes contracting, neutral and expanding types; standard/reverse alternation is determined by leg relationships and should not be collapsed into a single branch.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Two distinct alternation forms need dedicated fixture coverage."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-CE88BAE9EE",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1645.asp",
+      "canonical_source_keys": [
+        "extra:Do leading diagonals exist in NEoWave?"
+      ],
+      "question_title": "Do leading diagonals (Terminal in wave-1 or wave-a) exist in NEoWave?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Do not classify a Terminal/diagonal as a leading structure in wave 1 or wave A: the official answer rejects “leading diagonals” in the NEoWave framework and emphasizes required post-pattern behavior. Do not import Elliott-wave nomenclature as a valid NEoWave pattern by default.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::leading_diagonal_exclusion_screen; run_extension_audit::LEADING-DIAGONAL-EXCLUSION",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_leading_diagonal_is_rejected_only_in_wave1_or_wave_a_positions"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Screen is wired through optional pattern_position_context. Verify the governed CH6/CSEA path passes the actual position and the result blocks Wave-1/Wave-A leading-diagonal proposals, while no generic label suppresses other valid Terminals."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-9590297F24",
+      "source_url": "https://www.neowave.com/qow/qow-archive-2.asp",
+      "canonical_source_keys": [
+        "flat_b_time"
+      ],
+      "question_title": "What are time limits for wave B of a Flat?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "For a Flat, wave A time must be strictly shorter than wave B time (A < B); equality is disallowed. Common B/A duration is roughly 2–4x, but this is a guideline rather than a hard ceiling; >5–7x is suspicious, not automatically invalid. When B appears to terminate too early on a weekly chart, re-evaluate its endpoint and complexity using the higher timeframe/monthly structure.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::flat_time_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_flat_requires_b_time_greater_than_a_time",
+        "tests/test_qow_source_parity.py::test_flat_long_b_ratio_is_diagnostic_not_an_absolute_hard_ceiling",
+        "tests/test_qow_source_parity.py::test_higher_timeframe_flat_context_is_not_overridden_by_lower_timeframe_conflict"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Rule-specific scalar timing tests pass, but the original linked chart example and a full weekly/monthly parent-child chart replay are not encoded as a golden fixture."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-F73AE654FF",
+      "source_url": "https://www.neowave.com/qow/qow-archive-2008.asp",
+      "canonical_source_keys": [
+        "extra:Can an expanding Triangle require D/B overlap?"
+      ],
+      "question_title": "In expanding Triangles, is it necessary for wave-d to overlap wave-b?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Wave D must overlap some portion of wave B’s price range for an Expanding Triangle. The entire B range need not be engulfed by D; do not require full-range engulfment.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_db_overlap_screen; run_extension_audit::TRI-DB-OVERLAP",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_triangle_b_d_overlap_all_families_candidate_and_no_overlap_fails",
+        "tests/test_qow_expanded_source_rules.py::test_triangle_b_d_overlap_derived_from_ranges_and_missing_data_is_untestable"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "No-overlap and partial-overlap geometry are tested; verify the canonical Triangle provider emits actual B/D ranges and the certification gate distinguishes missing ranges (UNTESTABLE) from confirmed non-overlap (FAIL)."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-E0AF0F82DD",
+      "source_url": "https://www.neowave.com/qow/qow-archive-21.asp",
+      "canonical_source_keys": [
+        "running_c_minimum"
+      ],
+      "question_title": "Running B-wave correction: minimum wave C size",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "For a running B-wave correction, C must be at least 161.8% of subwave b inside running wave-B. In Flat/Zigzag C is usually about 161.8% of A, but that A-relative relationship is not a hard condition and need not carry through a Triangle.",
+      "authority_class": "OFFICIAL_QOW_SCOPED_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::running_c_minimum_screen; run_extension_audit::RUN-C-MIN",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_qow21_running_c_minimum_requires_1618_times_running_b_measure",
+        "tests/test_qow_expanded_source_rules.py::test_qow21_running_c_minimum_missing_or_nonpositive_operands_are_untestable",
+        "tests/test_qow_expanded_source_rules.py::test_qow21_running_c_minimum_is_wired_to_extension_audit"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The minimum C/running-B ratio and boundary are tested. Verify the canonical running-B subwave endpoint and C length are supplied from the correct same-scale price measurement by CSEA/CH5; C/A is intentionally contextual, not hard."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-1582CFE202",
+      "source_url": "https://www.neowave.com/qow/qow-archive-2301.asp",
+      "canonical_source_keys": [
+        "diametric_overlap"
+      ],
+      "question_title": "Is b/d or d/f overlap required in a Diametric?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Diametric does not require the b/d or d/f overlaps that are structurally required by a Triangle; overlap alone must not be imported as a Triangle hard rule into Diametrics.",
+      "authority_class": "OFFICIAL_QOW_CLARIFICATION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::diametric_screen; diametric_post_g_screen",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated exhaustive source-rule mapping test established by this audit; inspect current diametric screen and add per-boundary regression."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need focused regression ensuring overlap does not veto a Diametric and Triangle overlap rules remain distinct."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-2D84EAB8DC",
+      "source_url": "https://www.neowave.com/qow/qow-archive-2324.asp",
+      "canonical_source_keys": [
+        "x_wave_override_2020"
+      ],
+      "question_title": "X-wave explicit override (2020)",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Explicit later answer overrides conflicting book-era rules: X-wave must not exceed preceding ABC in time, monowave count, or 161.8% in price; if it does, abandon the X-wave interpretation.",
+      "authority_class": "OFFICIAL_QOW_EXPLICIT_REVISION",
+      "precedence": {
+        "priority_rank": 100,
+        "relation": "EXPLICIT_REVISION",
+        "supersedes": [
+          "https://www.neowave.com/qow/qow-archive-7.asp",
+          "https://www.neowave.com/qow/qow-archive-94.asp"
+        ],
+        "rationale": "2020 X-wave answer explicitly overrides contradictory book-era constraints; use its three explicit ceilings."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-7.asp",
+        "https://www.neowave.com/qow/qow-archive-94.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::x_wave_screen; active 2020 override for time, monowave count and 161.8% price cap",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "X-wave limits are registered in source precedence; no complete parameter-matrix test established for this answer."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Verify all three dimensions and running-correction exceptions are enforced at the same adjudication boundary."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-E43329C758",
+      "source_url": "https://www.neowave.com/qow/qow-archive-2350.asp",
+      "canonical_source_keys": [
+        "x_wave_price_special"
+      ],
+      "question_title": "When can an X-wave be similar in price to the preceding pattern?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "X-wave price similarity to a preceding standard pattern is specially allowed when the preceding pattern is an expanding Triangle; otherwise do not normalize this as a general permission.",
+      "authority_class": "OFFICIAL_QOW_EXCEPTION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::x_wave_screen; expanding-Triangle price-similarity exception branch",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "X-wave limits are registered in source precedence; no complete parameter-matrix test established for this answer."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Dedicated exception regression not verified."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-E22BB8F922",
+      "source_url": "https://www.neowave.com/qow/qow-archive-24.asp",
+      "canonical_source_keys": [
+        "triangle_classification"
+      ],
+      "question_title": "How do I classify a Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Classify by largest price leg: A largest → contracting; C largest → neutral; E largest → expanding. Legacy “extracting triangle” term was later retired.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Candidate screen does not certify complete five-leg subdivision/parent context."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-AC127537EB",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3.asp",
+      "canonical_source_keys": [
+        "diametric"
+      ],
+      "question_title": "What is a NEoWave Diametric formation?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Diametric is a seven-leg A-G corrective pattern with no X-wave inserted within it; its legs show relevant time/complexity similarity but differ in price. Pattern identity remains contextual.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::diametric_screen; diametric_post_g_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "No dedicated exhaustive source-rule mapping test established by this audit; inspect current diametric screen and add per-boundary regression."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Seven legs are candidate skeleton only; nested complexity and parent structure still require adjudication."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-D38427EA29",
+      "source_url": "https://www.neowave.com/qow/qow-archive-34.asp",
+      "canonical_source_keys": [
+        "double_three_running_x"
+      ],
+      "question_title": "In a Double Three Running Correction, how large can wave-X get?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The 2006 answer describes a Running Double-Three X-wave with price 138.2%–261.8% of the longest leg in the preceding ABC and no longer duration than the prior ABC. The 2020 X-wave override measures X against the whole preceding ABC pattern price coverage and caps it at 161.8%, while also constraining time and monowave count. These price ratios use different denominators, so enforce both separately; the legacy longest-leg band can never waive the active whole-pattern cap.",
+      "authority_class": "OFFICIAL_QOW_LEGACY_SPECIAL_CASE",
+      "precedence": {
+        "priority_rank": 60,
+        "relation": "CURRENT_OVERRIDE_ADDS_WHOLE_PATTERN_CEILING_WITH_LEGACY_SUBRULE",
+        "supersedes": [],
+        "rationale": "Apply QOW 2324 to X versus whole-ABC pattern price, duration and monowave count. Preserve the QOW 34 longest-leg comparison only as an additional legacy special-case check; it must not be substituted for or exempt the whole-pattern limits."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-2324.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE[x_wave_override_2020] and legacy running-X context; exact special-case behavior not verified",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE[x_wave_override_2020] registers the later ceiling; no isolated legacy-vs-current conflict regression test is claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Add a regression where X/longest-leg is within 138.2%-261.8% but X/whole-ABC exceeds 161.8%, and confirm the current cap rejects it; also test duration and monowave-count boundaries."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-D101617FF5",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3510.asp",
+      "canonical_source_keys": [
+        "chapter3_update_2021"
+      ],
+      "question_title": "Does Chapter 3 still provide the proper foundation after newer patterns were discovered?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Newer post-book patterns including Diametrics, Symmetricals and Neutral Triangles supplement rather than eliminate the need for foundational Chapter 3 analysis; current candidate screens must still defer to full structural adjudication.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/neowave_skill_classify.py; governed CH3/CH12/CH8 follow-up",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Chapter 3 integration remains represented as required follow-up/adjudication, not exhaustive answer-by-answer executable parity."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-FCE4831115",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3518.asp",
+      "canonical_source_keys": [
+        "supplemental_price_time"
+      ],
+      "question_title": "What is Supplemental Price & Time and where is it allowed?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Supplemental time caps apply by pattern/final leg (e.g. Flat/Zigzag C, Triangle E, Diametric G, Symmetrical I) and are distinct from primary rule sets; exact admissibility depends on the Q&A’s pattern context.",
+      "authority_class": "OFFICIAL_QOW_SCOPED_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::pattern-specific time screens / supporting diagnostics (scope varies)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The full rule’s per-family scope and exceptions need one test per listed family; not all enumerated caps are independently attested in runtime."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-80A378ED9E",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3592.asp",
+      "canonical_source_keys": [
+        "extra:How should impulsion wave 2/4 timing be constrained?"
+      ],
+      "question_title": "How should impulsion wave 2/4 timing be constrained?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Standard/trending impulsions: wave 2 duration must be at least wave 1 and no more than 300% of wave 1; wave 4 duration must be at least wave 3 and no more than 300% of wave 3. Wave 2 and wave 4 cannot overlap in price; wave 3 must not be the shortest of waves 1, 3 and 5; wave 2/4 must differ in price, time and/or complexity. Terminal impulsions allow shorter W2/W4 and require W2/W4 price overlap; above 300% is increasingly atypical and the official >500% wording is probabilistic, not a hard prohibition.",
+      "authority_class": "OFFICIAL_QOW_TIME_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::impulse_time_relationship_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_standard_impulse_time_envelope_and_nonoverlap_can_pass_as_candidate",
+        "tests/test_qow_source_parity.py::test_standard_impulse_rejects_wave_two_shorter_than_wave_one",
+        "tests/test_qow_source_parity.py::test_standard_impulse_rejects_wave_two_above_three_times_wave_one",
+        "tests/test_qow_source_parity.py::test_standard_impulse_rejects_wave_four_shorter_than_wave_three",
+        "tests/test_qow_source_parity.py::test_standard_impulse_rejects_wave_two_wave_four_overlap",
+        "tests/test_qow_source_parity.py::test_standard_impulse_rejects_wave_three_shortest",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_allows_w2_shorter_than_w1_and_w4_shorter_than_w3_when_overlap_exists",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_warns_above_three_x_but_does_not_apply_standard_three_x_ceiling",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_above_five_x_is_strong_diagnostic_not_fabricated_hard_rule"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Rule screen requires supplied scalar duration/overlap/complexity operands; it is not yet demonstrated on a broad corpus of independently annotated historical impulse charts."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-246AF01243",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3654.asp",
+      "canonical_source_keys": [
+        "extra:How should price/time relationships be measured?"
+      ],
+      "question_title": "How should price/time relationships be measured?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Price relationships are normally measured from the structural start/end of the wave; time is measured using the high/low points closest to the pattern start/end as described in the Q&A.",
+      "authority_class": "OFFICIAL_QOW_MEASUREMENT",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::pattern-specific time screens / supporting diagnostics (scope varies)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need verify all engine geometry/time ratios share this measurement convention and no close-only proxy silently substitutes."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-6DA342DA2E",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3687.asp",
+      "canonical_source_keys": [
+        "complex_after_x_time"
+      ],
+      "question_title": "Can the correction after an X-wave take less time?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "When the first corrective phase is a Triangle and the second phase is a Flat/Zigzag, the latter phase is described as almost certainly taking less time; this is conditional diagnostic guidance.",
+      "authority_class": "OFFICIAL_QOW_DIAGNOSTIC",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::complex_after_x_time_screen",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "X-wave limits are registered in source precedence; no complete parameter-matrix test established for this answer."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "No test shown for conditional family/time relationship."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-98F801494C",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3730.asp",
+      "canonical_source_keys": [
+        "triangle_b_size_2022"
+      ],
+      "question_title": "Can wave B be the longest-price Triangle wave?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Triangle type follows which of A/C/E is largest; B may exceed A, and a large B can affect expected post-Triangle thrust. Do not classify solely from whether B exceeds A.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_classifier_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_triangle_family_uses_only_a_c_e_not_largest_b_or_d"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "A/C/E family selection is tested; downstream thrust branch handling for oversized B and chart-level classification remain incompletely covered."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-ED87C03C33",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3782.asp",
+      "canonical_source_keys": [
+        "extra:Can a Terminal wave 5 take more or less time than wave 4?"
+      ],
+      "question_title": "Can a Terminal wave 5 take more or less time than wave 4?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Terminal timing differs from a standard impulse: W5 can take more or less time than W4; ordinary standard-impulse time limits do not apply; W2 and W4 can be shorter and extreme alternation is permitted. W2/W4 price overlap is required. Time ratios beyond about 300% are warnings; the official statement that >500% is probably excessive is a strong diagnostic, not a hard law.",
+      "authority_class": "OFFICIAL_QOW_EXCEPTION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::impulse_time_relationship_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_terminal_impulse_allows_w2_shorter_than_w1_and_w4_shorter_than_w3_when_overlap_exists",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_missing_overlap_is_not_a_pass",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_rejects_no_overlap",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_warns_above_three_x_but_does_not_apply_standard_three_x_ceiling",
+        "tests/test_qow_source_parity.py::test_terminal_impulse_above_five_x_is_strong_diagnostic_not_fabricated_hard_rule"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Terminal W5 vs W4 timing and extreme alternation are documented but not yet validated against a full chart-level Terminal classification fixture."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-0938FAA1C1",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3789.asp",
+      "canonical_source_keys": [
+        "extra:How should missing holiday sessions be plotted?"
+      ],
+      "question_title": "How should missing holiday sessions be plotted?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Plot only the actual trading-week bars; do not use future-session bars to fill a holiday gap or “make up time.” Charting/data ingestion must preserve the true market session calendar.",
+      "authority_class": "OFFICIAL_QOW_DATA_INTEGRITY",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/exchange_sessions.py; ingestion/session validation (specific Q&A parity not fully verified)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Exchange session calendar exists, but this specific charting rule needs an end-to-end ingestion/render regression."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-496B267849",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3803.asp",
+      "canonical_source_keys": [
+        "neutral_triangle_time_rules"
+      ],
+      "question_title": "Does Triangle wave C always take more time than A?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Contracting/expanding Triangle C typically takes more time than A; Neutral Triangle can allow A to take more time than C.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Confirm all current time-edge cases from the complete Q&A answer and related Chapter 9 rules."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-062AE8BCD4",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3849.asp",
+      "canonical_source_keys": [
+        "neutral_triangle_size",
+        "extra:How can a Neutral Triangle wave C become extremely large?"
+      ],
+      "question_title": "How large can wave C get in a Neutral Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Ordinary neutral-Triangle C is usually capped around 161.8% of A; an extreme-volatility branch can reach about 261.8% with additional B/D overlap/alternation and A/E relationship checks.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen; run_extension_audit::NT-CANDIDATE",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_neutral_triangle_c_above_normal_cap_needs_exception_evidence_and_cannot_exceed_2618"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Normal 161.8%, exceptional 261.8%, and exception operands are unit-tested. Verify extreme-volatility, B/D overlap/alternation and A/E similarity-or-Fibonacci facts derive from canonical evidence, not manual flags, before a Terminal/Neutral count can be certified."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-353C78F030",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3882.asp",
+      "canonical_source_keys": [
+        "symmetrical_fibonacci"
+      ],
+      "question_title": "What Fibonacci relationships occur in Diametrics and Symmetricals?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Neither Diametrics nor Symmetricals are governed by Fibonacci price/time relationships as pattern-definition requirements.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+        "https://www.neowave.com/glossary/symmetrical.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::symmetrical_screen; engine/milestone3/current_layer/neowave_minor_structure_candidates.py::_screen_symmetrical",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_nine_leg_candidate_generation_and_screen",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_equal_trend_and_countertrend_price_coverage_is_not_positive",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_non_alternating_direction_sequence_fails"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need broader tests preventing accidental use of Fibonacci hard rules in these families."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-5E3CF07093",
+      "source_url": "https://www.neowave.com/qow/qow-archive-39.asp",
+      "canonical_source_keys": [
+        "back_to_back_same_degree"
+      ],
+      "question_title": "Can two impulsive (or corrective) patterns occur one after the other, on the same time frame?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Back-to-back patterns can occur; different-degree patterns may be adjacent. For same-degree corrective structures, relative price/time/complexity and degree compaction govern whether a second pattern is an independent correction or an X-wave is required. Similar-size adjacent corrections and a second correction smaller than roughly one-third of the first are not equivalent cases. Two same-degree impulses imply the first may be the end of a larger pattern and the second a subsequent wave-A or wave-1 structure, not two standalone same-degree impulses.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_ADJACENCY_RULE_REQUIRES_STRUCTURAL_TESTS",
+        "supersedes": [],
+        "rationale": "Use as a structural adjacency rule; it supplements, rather than overrides, later explicit X-wave ceilings and parent-degree consistency."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-887.asp",
+        "https://www.neowave.com/qow/qow-archive-2324.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::X-wave/composite correction evaluation; adjacency thresholds not proven source-conformant",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated tests for different degree, same-degree compaction, one-third thresholds and paired impulses are currently claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need a cross-product test set for degree, pattern family, similarity and X-wave insertion decision; confirm numeric “one-third” case semantics from full answer and chart."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-1D6B4839F8",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3942.asp",
+      "canonical_source_keys": [
+        "extra:How should higher timeframes resolve conflicting time evidence?"
+      ],
+      "question_title": "How should higher timeframes resolve conflicting time evidence?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Where a Flat B endpoint appears too early on the weekly timeframe, inspect the higher timeframe for a larger/more complex B and preserve parent-directed structure; the Flat’s hard timing test remains A < B. The lower timeframe is supporting evidence and cannot silently overwrite the monthly parent.",
+      "authority_class": "OFFICIAL_QOW_TIMEFRAME_PRECEDENCE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::flat_time_screen; engine/milestone3/current_layer/current_neowave_extensions_engine.py::parent_directed_mtf",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_flat_requires_b_time_greater_than_a_time",
+        "tests/test_qow_source_parity.py::test_higher_timeframe_flat_context_is_not_overridden_by_lower_timeframe_conflict"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Exact cross-timeframe linked chart scenario is not yet a golden regression fixture; parent-directed MTF and Flat timing are tested separately."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-1A35B57582",
+      "source_url": "https://www.neowave.com/qow/qow-archive-3976.asp",
+      "canonical_source_keys": [
+        "reverse_logic",
+        "extra:How does Reverse Logic rank compliant counts?"
+      ],
+      "question_title": "What is NEoWave Reverse Logic?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "When multiple counts pass the rules, use larger-pattern context and prefer the count fitting a more complete/central path over the most exciting near-term path; this is count-selection guidance, not permission to violate hard rules.",
+      "authority_class": "OFFICIAL_QOW_HEURISTIC",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::reverse_logic_rank; run_extension_audit invokes the ranker under check ID RLOG-CURRENT",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_reverse_logic_prefers_middle_then_longer_remaining_time_then_less_eventful",
+        "tests/test_qow_source_parity.py::test_reverse_logic_fails_closed_when_structural_status_or_metrics_missing",
+        "tests/test_qow_source_parity.py::test_reverse_logic_alias_metrics_count_as_complete_and_run_audit_uses_same_ranker"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Reverse Logic now ranks only explicitly eligible candidates by middle-of-development fit, remaining duration and low eventfulness; its educational source page is not reviewed statement-by-statement and full production candidate-pipeline integration remains unproven."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-DD8764EDF2",
+      "source_url": "https://www.neowave.com/qow/qow-archive-4.asp",
+      "canonical_source_keys": [
+        "wave2_triangle"
+      ],
+      "question_title": "Can wave-2 ever be a Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A Triangle at wave 2 is not allowed in a standard/trending impulse. A Terminal context is the exception discussed in the older Q&A; the later 2023 answer is the source to apply for current wording and scope. Do not infer that every Terminal can use it without checking all Terminal constraints.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 50,
+        "relation": "LEGACY_SOURCE_CLARIFIED_BY_LATER_QOW",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-5174.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::impulse/Terminal eligibility; exact rule-specific path not verified",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only)",
+        "No dedicated standard-impulse versus Terminal wave-2 Triangle behavior test is claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Confirm the 2023 Q&A is applied as the active rule in the actual impulse/Terminal certifier and add paired positive/negative tests."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-A324873A71",
+      "source_url": "https://www.neowave.com/qow/qow-archive-4029.asp",
+      "canonical_source_keys": [
+        "diametric_time_current_2022",
+        "symmetrical_limits",
+        "symmetrical_latest_limits"
+      ],
+      "question_title": "What are allowed price/time relationships in Symmetricals and Diametrics? (2022)",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Symmetrical and Diametric patterns have no Fibonacci price/time relationships. Legacy Symmetrical same-direction similarity guidance gives a 0–10% band, but its time similarity component is superseded by the 2024 update. Diametric adjacent wave time differences are about 0–15%; adjacent waves should retrace comfortably beyond 61.8% to avoid fib-like relationships.",
+      "authority_class": "OFFICIAL_QOW_RULE_WITH_PARTIAL_SUPERSESSION",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "NUMERIC_RULE_WITH_PARTIAL_SUPERSESSION",
+        "supersedes": [
+          "https://www.neowave.com/qow/qow-archive-875.asp"
+        ],
+        "rationale": "2022 Q&A supersedes legacy Diametric adjacent-time numeric guidance; its Symmetrical time clause is itself superseded by the 2024 update."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-875.asp",
+        "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+        "https://www.neowave.com/glossary/symmetrical.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::symmetrical_screen; engine/milestone3/current_layer/neowave_minor_structure_candidates.py::_screen_symmetrical",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_nine_leg_candidate_generation_and_screen",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_equal_trend_and_countertrend_price_coverage_is_not_positive",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_non_alternating_direction_sequence_fails"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Diametric adjacent-time and retracement checks require source-specific boundary tests; Symmetrical time is intentionally not enforced."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-383CEFE551",
+      "source_url": "https://www.neowave.com/qow/qow-archive-411.asp",
+      "canonical_source_keys": [
+        "triangle_time"
+      ],
+      "question_title": "How do the time rules vary among pattern families?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Pattern-specific time requirements differ for Flats, Zigzags and Triangles; Flat/Zigzag B cannot take less time than A in the cited guidance, while equal time can shift C’s expected duration. Apply only in stated scope and reconcile with later updates.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Cross-family time rules are not all mapped to individually tested functions; full exact answer boundary audit remains open."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-295AF00B33",
+      "source_url": "https://www.neowave.com/qow/qow-archive-43.asp",
+      "canonical_source_keys": [
+        "terminal_5_failure"
+      ],
+      "question_title": "Can a Terminal impulse end with a 5th wave failure?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A fifth-wave failure is possible in a third-wave-extended Terminal when wave 4 retraces at least 61.8% of wave 3 and wave 4 exceeds wave 2 in price. A standard trending impulse can only allow the failure in the stated restrictive case where wave 3 is extended and the wave-4 conditions are met; treat this as a pattern-specific exception, not a generic impulse allowance.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE[terminal_5_failure] / terminal screening; implementation semantics require review",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE terminal_5_failure registration (source registration only)",
+        "No dedicated failure/valid Terminal fifth-wave matrix test is currently claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Dedicated test matrix missing for extended versus non-extended wave 3; wave 4 >=61.8% retracement; wave 4 versus wave 2 size; Terminal versus trending parent."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-90095304F6",
+      "source_url": "https://www.neowave.com/qow/qow-archive-454.asp",
+      "canonical_source_keys": [
+        "triangle_not_triangle_2006_b"
+      ],
+      "question_title": "Since triangles occur frequently but are often misinterpreted, what clues help identify a non-Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_PARTIALLY_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The page title and opening context identify a Triangle-lookalike exclusion question, but the rest of this page timed out and the chart/image was not reviewed. QOW 509 is a related cross-check of early A/B price, time and complexity clues, not a replacement for this record. No full source-specific rule is asserted until the answer body and image are recovered.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 60,
+        "relation": "PARTIAL_SOURCE_TEXT_CROSS_CHECK_ONLY",
+        "supersedes": [],
+        "rationale": "The official page fetch timed out after title/opening context; the related QOW 509 is a cross-check, not a substitute for full text or embedded chart review."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-509.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_early_abc_screen; early_abc_diagnostic; run_extension_audit",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_qow454_b_near_382_and_not_shorter_excludes_triangle_diagnostic",
+        "tests/test_qow_expanded_source_rules.py::test_qow454_b_at_least_618_and_shorter_time_excludes_flat_diagnostic",
+        "tests/test_qow_expanded_source_rules.py::test_qow454_missing_or_conflicting_a_b_evidence_is_untestable_and_is_wired"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The early A/B ratios and price-time velocity clues are candidate diagnostics only. Verify that canonical A/B operands are generated from sourced pivots and that these diagnostics never masquerade as a completed pattern certification."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-A6896B070B",
+      "source_url": "https://www.neowave.com/qow/qow-archive-474.asp",
+      "canonical_source_keys": [
+        "diametric_post_g"
+      ],
+      "question_title": "What does the move after Diametric wave G imply?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A post-G move larger and faster than the same-direction comparison legs is evidence the Diametric may terminate one larger-degree leg; otherwise consider ongoing larger structure/X-wave or Terminal hypotheses.",
+      "authority_class": "OFFICIAL_QOW_DIAGNOSTIC",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::diametric_screen; diametric_post_g_screen",
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "No dedicated exhaustive source-rule mapping test established by this audit; inspect current diametric screen and add per-boundary regression."
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "No positive certification from this diagnostic; broad surrounding structure must be considered."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-40CDF56CE6",
+      "source_url": "https://www.neowave.com/qow/qow-archive-5.asp",
+      "canonical_source_keys": [
+        "symmetrical"
+      ],
+      "question_title": "What is a NEoWave Symmetrical formation?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Symmetrical is a nine-leg A-I corrective structure, without an X-wave. Older descriptions of time similarity are superseded for current time-screening by the 2024 official update.",
+      "authority_class": "OFFICIAL_QOW_BASE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+        "https://www.neowave.com/glossary/symmetrical.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::symmetrical_screen; engine/milestone3/current_layer/neowave_minor_structure_candidates.py::_screen_symmetrical",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_nine_leg_candidate_generation_and_screen",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_equal_trend_and_countertrend_price_coverage_is_not_positive",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_non_alternating_direction_sequence_fails"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "No positive candidate is a certified structure; all nine internal subdivisions, degree and context still need adjudication."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-DB1A648DFC",
+      "source_url": "https://www.neowave.com/qow/qow-archive-50.asp",
+      "canonical_source_keys": [
+        "diametric_5th_wave"
+      ],
+      "question_title": "Can a Diametric appear as the fifth wave of an impulse?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A Diametric may occupy wave 5 only when the containing impulsion is Terminal: a Diametric is corrective and its internal pattern is :3, incompatible with a standard trending impulse wave that must have the required impulsive :5 construction.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE[diametric_5th_wave] / parent-family eligibility",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "engine/milestone3/current_layer/current_neowave_extensions_engine.py::CURRENT_PRECEDENCE diametric_5th_wave registration (source registration only)",
+        "No parent-family positive/negative regression pair is claimed."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Add a parent-family test: Diametric at wave 5 accepted only under Terminal, rejected under standard trending impulse."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-BF699608EA",
+      "source_url": "https://www.neowave.com/qow/qow-archive-509.asp",
+      "canonical_source_keys": [
+        "triangle_early_diagnostic"
+      ],
+      "question_title": "What early clues help distinguish Triangle from other corrections?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Price/time/complexity relationships in early waves are diagnostic likelihood evidence, not by themselves certification of a Triangle.",
+      "authority_class": "OFFICIAL_QOW_DIAGNOSTIC",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Diagnostics remain heuristic and require full family adjudication."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-7192156AA2",
+      "source_url": "https://www.neowave.com/qow/qow-archive-5161.asp",
+      "canonical_source_keys": [
+        "triangle_thrust_time",
+        "post_pattern_thrust",
+        "extra:Does the post-pattern thrust of a limiting Triangle have a time limit? (2023)"
+      ],
+      "question_title": "Is there a time limit for post-pattern thrust after a limiting Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "After a limiting Contracting, Neutral or Expanding Triangle, post-pattern thrust generally consumes about 20–40% of Triangle duration. This is approximate guidance, not a hard rejection rule; it applies only when the Triangle is limiting.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_post_thrust_time",
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_limited_triangle_post_thrust_time_is_approximate_and_nonbinding"
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "NONE",
+      "unresolved_items": [],
+      "release_gate": "NONBLOCKING_DIAGNOSTIC",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "The 20–40% band is nonbinding diagnostic evidence only. Out-of-band values remain pending/contextual and cannot alone reject a structure or authorize a target."
+    },
+    {
+      "record_id": "QOW-67367569F2",
+      "source_url": "https://www.neowave.com/qow/qow-archive-5174.asp",
+      "canonical_source_keys": [
+        "extra:Can wave 2 be a Triangle? (2023 current clarification)"
+      ],
+      "question_title": "Can wave 2 be a Triangle? (2023 current clarification)",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A Triangle as wave 2 is not compatible with a standard trending Impulsion when waves 2 and 4 do not overlap; it can be considered in a Terminal Impulsion where overlap is intrinsic.",
+      "authority_class": "OFFICIAL_QOW_CLARIFICATION",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::wave2_triangle_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_wave2_triangle_standard_vs_terminal_parent_aliases"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Parent-family gate is tested by scalar fixture; full W2 Triangle internal subdivision, surrounding structure and final certification remain separate required gates."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-1EBE543DA9",
+      "source_url": "https://www.neowave.com/qow/qow-archive-6.asp",
+      "canonical_source_keys": [
+        "triangle_reverse_alternation"
+      ],
+      "question_title": "Reverse Alternation in Triangles",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Reverse alternation rules vary by contracting versus expanding construction and relative price sizing; treat source-specific exceptions rather than enforcing one universal triangle alternation template.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need full variant branch coverage against all A/B/C/D/E boundary combinations."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-CF6CE89B2F",
+      "source_url": "https://www.neowave.com/qow/qow-archive-7.asp",
+      "canonical_source_keys": [
+        "x_wave_rules"
+      ],
+      "question_title": "What is an X-wave?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "An X-wave links corrective components at the same degree. Older guidance described usual duration/complexity relationships, but the explicit 2020 override governs contradictory limits.",
+      "authority_class": "OFFICIAL_QOW_LEGACY_WITH_OVERRIDE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::x_wave_screen; current X-wave eligibility screen",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "X-wave limits are registered in source precedence; no complete parameter-matrix test established for this answer."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need all X-wave dimensions tested together across every allowed running-correction exception."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-D5192BF2C4",
+      "source_url": "https://www.neowave.com/qow/qow-archive-8.asp",
+      "canonical_source_keys": [
+        "neutral_triangle"
+      ],
+      "question_title": "What is a Neutral Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_PARTIALLY_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Neutral Triangle is a distinct five-leg Triangle family; the C wave is the longest trending leg under the current classification rule. Review exact answer/embedded chart before promotion to hard-rule status.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Full answer text and diagram-specific nuance need final audit."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-9D43B1C547",
+      "source_url": "https://www.neowave.com/qow/qow-archive-81.asp",
+      "canonical_source_keys": [
+        "diametric_role"
+      ],
+      "question_title": "Is a Diametric corrective?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Diametrics are corrective patterns in the described classification framework; do not promote to a trending motive impulse merely from net direction.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::diametric_screen; diametric_post_g_screen",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated exhaustive source-rule mapping test established by this audit; inspect current diametric screen and add per-boundary regression."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Family-level status is recorded but no dedicated test ties this source to final classification output."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-182FB8C350",
+      "source_url": "https://www.neowave.com/qow/qow-archive-852.asp",
+      "canonical_source_keys": [
+        "triangle_embedded",
+        "triangle_e_nested_2009"
+      ],
+      "question_title": "Can a Triangle occur inside wave C as well as wave E?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Later official Q&A allows a Triangle in wave C of a larger Neutral Triangle; the older notion that only wave E may contain a Triangle is superseded.",
+      "authority_class": "OFFICIAL_QOW_REVISION",
+      "precedence": {
+        "priority_rank": 90,
+        "relation": "EXPLICIT_QOW_CLARIFICATION",
+        "supersedes": [
+          "older book-era view that only Triangle wave-E may itself be a Triangle"
+        ],
+        "rationale": "Later Q&A clarifies nested Neutral Triangle wave-C case."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Nested candidate generation exists; no demonstrated exhaustive rule-specific test covering all permitted nested parent/leg positions."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-8FFDA80325",
+      "source_url": "https://www.neowave.com/qow/qow-archive-875.asp",
+      "canonical_source_keys": [
+        "diametric_time_legacy_2009"
+      ],
+      "question_title": "What is the maximum time deviation between adjacent Diametric waves? (2009)",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Retain the 2009 page as historical source provenance. The 2022 explicit Q&A qow-archive-4029.asp supplies the active Diametric adjacent-time guidance (~0–15%); where wording conflicts, the newer source governs. Do not enforce an obsolete legacy maximum as an independent hard rule.",
+      "authority_class": "OFFICIAL_QOW_LEGACY",
+      "precedence": {
+        "priority_rank": 40,
+        "relation": "SUPERSEDED_IN_CONFLICTING_SCOPE_BY_2022_DIAMETRIC_TIME_CLARIFICATION",
+        "supersedes": [],
+        "superseded_by": [
+          "https://www.neowave.com/qow/qow-archive-4029.asp"
+        ],
+        "rationale": "Preserve original source history, but the newer 2022 Q&A is the current source for Diametric adjacent-time relationships."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::diametric_screen; diametric_post_g_screen",
+      "implementation_status": "CORROBORATION_ONLY",
+      "test_evidence": [
+        "No dedicated exhaustive source-rule mapping test established by this audit; inspect current diametric screen and add per-boundary regression."
+      ],
+      "test_evidence_status": "LEGACY_CONTEXT_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The older answer text and numeric interpretation must remain linked for provenance; active enforcement is governed by the 2022 source and dedicated boundary fixtures."
+      ],
+      "release_gate": "NONBLOCKING_DIAGNOSTIC",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-CE45B60C8C",
+      "source_url": "https://www.neowave.com/qow/qow-archive-883.asp",
+      "canonical_source_keys": [
+        "extra:What is the maximum time for wave E of an expanding Triangle?"
+      ],
+      "question_title": "In an Expanding Triangle, is there a maximum time limit for wave E?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A wave in an unfinished pattern containing more than three segments must not exceed the combined time of the preceding three segments; if it does, question the degree or whether the segment belongs to that pattern. For the page’s Expanding Triangle case this applies to wave E relative to the preceding three segments. Enforce as a timing screen without overriding higher-degree context.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::unfinished_segment_time_cap_screen; run_extension_audit::UNFINISHED-SEG-TIME",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_unfinished_segment_time_cap_uses_preceding_three_and_holds_on_exceedance",
+        "tests/test_qow_expanded_source_rules.py::test_unfinished_segment_time_cap_missing_and_completed_context_not_passed"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Screen is currently invoked by explicit unfinished_segment_time_context. Verify canonical CSEA/bridge populates the current unfinished E/segment and prior-three time operands from canonical pivots; gate must hold/re-degree rather than silently mutate structure."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-1F511605CE",
+      "source_url": "https://www.neowave.com/qow/qow-archive-887.asp",
+      "canonical_source_keys": [
+        "extra:Can two patterns be adjacent without an X-wave?"
+      ],
+      "question_title": "Can two corrective patterns be adjacent without an X-wave?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Adjacent Flat/Zigzag patterns without a separate X-wave are only a candidate when both are explicitly compacted into consecutive legs of one validated larger pattern. If an X follows a Flat, QOW 887 describes either (1) retracement under 61.8% and X duration from one-third through 99% of Flat duration, or (2) a Running Double-Three X larger than the Flat, nominally around 161.8%, with the same time band. These are subordinate to current X-wave restrictions and cannot by themselves certify a count.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::adjacent_patterns_without_x_screen; x_wave_after_flat_screen; x_wave_screen; double_three_running_x_screen; parent-compaction and X-case tests; run_extension_audit",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_qow887_adjacent_different_degree_patterns_require_validated_parent_compaction",
+        "tests/test_qow_expanded_source_rules.py::test_qow887_same_degree_needs_validated_parent_and_never_auto_certifies",
+        "tests/test_qow_expanded_source_rules.py::test_qow887_x_after_flat_ordinary_case_uses_retracement_and_time_and_remains_candidate_only",
+        "tests/test_qow_expanded_source_rules.py::test_qow887_running_double_three_branch_is_diagnostic_near_1618_and_current_gate_remains_required",
+        "tests/test_qow_expanded_source_rules.py::test_qow887_x_after_flat_missing_retracement_never_false_passes",
+        "tests/test_qow_expanded_source_rules.py::test_qow887_x_after_flat_wired_to_extension_audit"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Answer text now mapped to parent-compaction-without-X and X-after-Flat geometry. Verify canonical CSEA/CH8 supplies parent-leg, retracement and time operands; current X-wave limits must also run; linked figures and final certification-gate integration remain open."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-C60A293C69",
+      "source_url": "https://www.neowave.com/qow/qow-archive-923.asp",
+      "canonical_source_keys": [
+        "triangle_extraction_retired"
+      ],
+      "question_title": "Retiring the term “extracting Triangle”",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The “extracting Triangle” label is retired; current classification uses contracting, neutral and expanding categories.",
+      "authority_class": "OFFICIAL_QOW_TERMINOLOGY_REVISION",
+      "precedence": {
+        "priority_rank": 90,
+        "relation": "TERMINOLOGY_REVISION",
+        "supersedes": [
+          "legacy “extracting Triangle” label"
+        ],
+        "rationale": "Current taxonomy is contracting/neutral/expanding."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Search source/docs/runtime reports for old term and ensure no active classification path relies on it."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-D8A9BD125E",
+      "source_url": "https://www.neowave.com/qow/qow-archive-929.asp",
+      "canonical_source_keys": [
+        "extra:What are valid chart scales for percentage/Fibonacci relationships?"
+      ],
+      "question_title": "What are valid chart scales for percentage/Fibonacci relationships?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Logarithmic scale is preferred over arithmetic when percentage relationships/extension conclusions depend on scaling; consistency of measurement scale matters.",
+      "authority_class": "OFFICIAL_QOW_MEASUREMENT",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::pattern-specific time screens / supporting diagnostics (scope varies)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated one-answer/one-rule regression test confirmed for this record."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Need ensure chart view scale never changes raw price operands and percentage tests are scale invariant."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-DC71999178",
+      "source_url": "https://www.neowave.com/qow/qow-archive-94.asp",
+      "canonical_source_keys": [
+        "x_wave_complexity",
+        "x_wave_adjacent_complexity"
+      ],
+      "question_title": "How complex can an X-wave be?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Legacy X-wave price/time/complexity bounds must be reconciled against the later 2020 explicit override; do not use old guidance where contradictory.",
+      "authority_class": "OFFICIAL_QOW_LEGACY_WITH_OVERRIDE",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::x_wave_screen; older complexity guidance remains subordinate to current explicit override",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "X-wave limits are registered in source precedence; no complete parameter-matrix test established for this answer."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Complexity-specific interactions and exact exceptions require focused tests."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-5878D0B996",
+      "source_url": "https://www.neowave.com/qow/qow-archive-98.asp",
+      "canonical_source_keys": [
+        "triangle_not_triangle",
+        "triangle_not_triangle_2006"
+      ],
+      "question_title": "What clues indicate a pattern that looks like a Triangle is not one?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Use current Triangle-specific price/time/alternation checks to avoid false classification; an apparent converging shape is insufficient.",
+      "authority_class": "OFFICIAL_QOW_DIAGNOSTIC",
+      "precedence": {
+        "priority_rank": 70,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Apply the general precedence policy: latest explicit official revision wins; scoped Q&A rule wins over nonbinding example; examples corroborate but do not supersede rules."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::neutral_triangle_screen / triangle-specific diagnostic screens",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_neowave_source_corpus.py (source corpus integrity only; not every Triangle edge case)",
+        "Source-specific Triangle boundary coverage remains open unless separately named by a test."
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Specific per-answer exclusion scenarios require expanded regression fixtures."
+      ],
+      "release_gate": "REQUIRES_SOURCE-SPECIFIC_TEST",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-10E268977F",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1079.asp",
+      "canonical_source_keys": [
+        "qow-archive-1079"
+      ],
+      "question_title": "How much can wave 2 retrace of wave 1?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Wave-2 retracement limits depend on parent impulse type. In a standard/trending impulse where waves 2 and 4 cannot overlap, a monowave wave 2 is limited to 61.8%; for a subdivided a-b-c correction, wave a can rarely exceed that level but wave c must finish at or below it. In a Terminal, wave 2/4 overlap is required and wave 2 may exceed 61.8%, potentially approaching 99%, but cannot retrace 100% or more.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::wave2_retracement_screen; run_extension_audit::W2-RETRACE",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_standard_wave2_monowave_limit_618_boundary_and_over_limit",
+        "tests/test_qow_expanded_source_rules.py::test_standard_wave2_abc_allows_rare_a_extension_but_c_must_end_inside_limit",
+        "tests/test_qow_expanded_source_rules.py::test_terminal_wave2_allows_overlap_but_never_100_percent_retracement",
+        "tests/test_qow_expanded_source_rules.py::test_wave2_retracement_fails_closed_on_missing_parent_or_overlap"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Numeric/parent/subdivision boundaries are unit-tested, including Standard/Terminal and 99%/100%. Verify canonical CH5/CSEA computes retracement endpoints and explicitly sends parent type, A/C subdivision and W2/W4 overlap into this screen; until then it is not a full-stack hard gate."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-7C7F992496",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1006.asp",
+      "canonical_source_keys": [
+        "qow-archive-1006"
+      ],
+      "question_title": "Is the rule of extension a requirement or preferred condition?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The rule of extension is a hard NEoWave eligibility rule, not merely a preference. A presumed 1-2-3-4-5 impulsion lacking a qualifying extension should not be certified as a valid impulse; reconsider an unfinished or complex correction instead.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "SOURCE_RULE_REQUIRES_RULE_SPECIFIC_TEST",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/neely_preconstructive.py::NeelyClassifySkill._extension_test; complete canonical impulse-path integration remains blocking",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_qow1006_extension_rule_is_required_unless_a_documented_extension_exception_applies"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The dedicated helper tests prove the base extension requirement and documented Terminal exception branch; verify every eligible impulse class feeds canonical measured segment values into this helper and that exception IDs are current and bounded before clearing the release gate."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-DF2EB75C17",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1075.asp",
+      "canonical_source_keys": [
+        "qow-archive-1075"
+      ],
+      "question_title": "Can wave-A of a Flat, Zigzag or Triangle equal the combined times of waves B and C?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "The cited general timing constraint says wave A must not consume the most time of the first three pattern waves; wave A cannot equal or exceed B+C time in the covered corrective patterns. Reconcile by scope: the 2024 Symmetrical update removes time similarity as a defining Symmetrical feature, but does not automatically erase every general timing limit; where application to Symmetricals is ambiguous, keep as unresolved rather than enforce blindly.",
+      "authority_class": "OFFICIAL_QOW",
+      "precedence": {
+        "priority_rank": 65,
+        "relation": "GENERAL_PATTERN_TIME_RULE_SCOPE_REQUIRES_RECONCILIATION",
+        "supersedes": [],
+        "rationale": "Source body was reviewed from the official public page to the extent stated. Apply the latest explicit official revision over older conflicting text; where a conflict or missing rule-specific test remains, keep the runtime release gate open."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-4029.asp",
+        "https://www.neowave.com/tradingblog/blog.asp?bid=190",
+        "https://www.neowave.com/glossary/symmetrical.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::time constraints and CURRENT_PRECEDENCE.symmetrical_time (scope reconciliation missing)",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "No dedicated equality boundary tests for A_time versus B_time + C_time are currently claimed.",
+        "tests/test_symmetrical_candidate_integration.py::test_symmetrical_time_is_diagnostic_not_rejection covers candidate-screen time handling, not all supplemental time rules."
+      ],
+      "test_evidence_status": "PARTIAL_OR_NO_SPECIFIC_TEST",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "Official source scope needs human resolution: distinguish “time similarity is not a Symmetrical defining condition” from general A-versus-B+C timing limits; test equality and > boundary only after resolving the scope."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-22",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    },
+    {
+      "record_id": "QOW-TRI-THRUST-76",
+      "source_url": "https://www.neowave.com/qow/qow-archive-76.asp",
+      "canonical_source_keys": [
+        "triangle_thrust_magnitude"
+      ],
+      "question_title": "What is the expected thrust after a Triangle?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "Approximate thrust distance is measured against the widest Triangle leg: near 100% for Contracting (usually A or B), near 75% for Neutral (usually C, but B or D can occur), and near 50% for Expanding (usually E; D can occur). These are approximate expectations, not hard rules or authorized targets.",
+      "authority_class": "OFFICIAL_QOW_GUIDELINE",
+      "precedence": {
+        "priority_rank": 65,
+        "relation": "NONBINDING_DIAGNOSTIC",
+        "supersedes": [],
+        "rationale": "Thrust magnitude is approximate diagnostic guidance; it cannot override structural classification or authorize a forecast target."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-3730.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_thrust_magnitude_screen",
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_triangle_thrust_magnitude_is_nonbinding_and_family_specific",
+        "tests/test_qow_source_parity.py::test_generic_triangle_thrust_family_is_inferred_and_never_authorizes_target"
+      ],
+      "test_evidence_status": "NONBINDING_DIAGNOSTIC",
+      "unresolved_status": "NONE",
+      "unresolved_items": [],
+      "release_gate": "NONBLOCKING_DIAGNOSTIC",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Approximate thrust distance is nonbinding evidence only; it never authorizes or emits a target and never changes canonical structure."
+    },
+    {
+      "record_id": "QOW-SIMILARITY-BALANCE-78",
+      "source_url": "https://www.neowave.com/qow/qow-archive-78.asp",
+      "canonical_source_keys": [
+        "similarity_balance"
+      ],
+      "question_title": "How do Similarity and Balance affect same-degree wave identification?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "For two adjacent waves to be same-degree candidates, Similarity & Balance may be supported when the smaller/larger ratio is at least one-third for price OR time. If neither price nor time reaches one-third, same-degree likelihood is very slim, not impossible; other structure and context remain necessary.",
+      "authority_class": "OFFICIAL_QOW_GUIDELINE",
+      "precedence": {
+        "priority_rank": 65,
+        "relation": "CURRENT_SOURCE_REFERENCE",
+        "supersedes": [],
+        "rationale": "Similarity and Balance is a degree diagnostic; failure of both one-third comparisons weakens same-degree likelihood but is not an absolute impossibility rule."
+      },
+      "related_source_urls": [],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::similarity_balance_screen",
+      "implementation_status": "IMPLEMENTED_SCREEN_ONLY",
+      "test_evidence": [
+        "tests/test_qow_source_parity.py::test_similarity_balance_same_degree_requires_price_or_time_ratio_at_least_one_third",
+        "tests/test_qow_source_parity.py::test_similarity_balance_missing_measurement_is_untestable"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "The scalar similarity screen is tested, but its orchestration into all active degree-resolution/certification paths and historical chart examples is not yet exhaustively proven."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Degree suggestion only. Neither one-third similarity nor its absence certifies a wave count; missing measures remain untestable."
+    },
+    {
+      "record_id": "QOW-16EF99EA3C",
+      "source_url": "https://www.neowave.com/qow/qow-archive-1658.asp",
+      "canonical_source_keys": [
+        "triangle_contracting_leg_order"
+      ],
+      "question_title": "In a contracting triangle, can the e-leg be larger in price than the d-leg?",
+      "source_type": "QOW",
+      "source_review_status": "ANSWER_REVIEWED",
+      "source_text_reviewed": true,
+      "effective_rule": "A contracting Triangle is determined from A/C/E geometry: A is largest and E is shortest among A/C/E. E may exceed D in price if the required A/C/E ordering and B/D alternation/overlap rules remain satisfied; comparing E only with D must not decide family validity.",
+      "authority_class": "OFFICIAL_QOW_RULE",
+      "precedence": {
+        "priority_rank": 80,
+        "relation": "CURRENT_RULE_WITH_FAMILY_GEOMETRY",
+        "supersedes": [],
+        "rationale": "Explicit current Q&A about contracting-Triangle geometry; applies with the general source-precedence policy and does not supersede the separate universal B/D overlap rule."
+      },
+      "related_source_urls": [
+        "https://www.neowave.com/qow/qow-archive-3730.asp",
+        "https://www.neowave.com/qow/qow-archive-2008.asp"
+      ],
+      "implementation_location": "engine/milestone3/current_layer/current_neowave_extensions_engine.py::triangle_family_geometry_screen; run_extension_audit check ID TRI-FAMILY-GEOMETRY",
+      "implementation_status": "PARTIAL",
+      "test_evidence": [
+        "tests/test_qow_expanded_source_rules.py::test_contracting_triangle_requires_a_largest_and_e_shortest_among_a_c_e_but_e_may_exceed_d",
+        "tests/test_qow_expanded_source_rules.py::test_triangle_a_c_e_family_order_and_declared_family_mismatch_are_audited"
+      ],
+      "test_evidence_status": "CANDIDATE_OR_DIAGNOSTIC_ONLY",
+      "unresolved_status": "OPEN",
+      "unresolved_items": [
+        "A/C/E ordering and the E>D allowance are unit-tested. Verify CSEA supplies the canonical leg price lengths and routes contradictory inferred/declared family results into the final structural gate."
+      ],
+      "release_gate": "BLOCKING",
+      "audited_at": "2026-10-23",
+      "noncertifying_policy": "Candidate/diagnostic implementation is not structural certification; canonical source/Level Lock mutation remains prohibited."
+    }
+  ],
+  "successor_working_tree": "NEOWAVE-V4.17-M3-WINDOWS-CLEAN-RUNTIME-3.3.22-QOW-SOURCE-LINKED-COVERAGE-MATRIX",
+  "inventory_refresh_policy": {
+    "tool": "engine/milestone3/current_layer/neowave_qow_inventory.py",
+    "input": "Saved official archive index HTML plus optional JSON manifest of saved official pages (local-only; no implicit network fetching)",
+    "behavior": "Extract unique official NEoWave links, recursively add links from supplied saved pages, compare against QOW_COVERAGE_MATRIX.json, preserve existing review status, mark unseen links DISCOVERED_NOT_REVIEWED, and never promote a source to reviewed automatically.",
+    "release_gate": "Any discovered-but-unreviewed official Q&A or missing source-specific tests remain blockers."
+  }
+}

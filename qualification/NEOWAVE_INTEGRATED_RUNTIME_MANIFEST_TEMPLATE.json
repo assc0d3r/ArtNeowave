@@ -1,0 +1,69 @@
+{
+  "schema": "NEOWAVE_INTEGRATED_RUNTIME_MANIFEST_V1",
+  "instrument": {
+    "symbol": "NIFTY 50",
+    "exchange": "NSE"
+  },
+  "analysis_cutoff": "REPLACE_WITH_TIMEZONE_AWARE_CANDLE_END_ISO8601",
+  "timeframes": {
+    "15M": {
+      "csv": "../data/NIFTY50_15M.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    },
+    "1H": {
+      "csv": "../data/NIFTY50_1H.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    },
+    "3H": {
+      "csv": "../data/NIFTY50_3H.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    },
+    "1D": {
+      "csv": "../data/NIFTY50_1D.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    },
+    "1W": {
+      "csv": "../data/NIFTY50_1W.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    },
+    "1M": {
+      "csv": "../data/NIFTY50_1M.csv",
+      "timestamp_semantics": "CANDLE_END",
+      "bar_status": "COMPLETED",
+      "source_reference": "REPLACE_WITH_SOURCE_REFERENCE",
+      "data_source_authority": "USER_CANONICAL_DATASET",
+      "source_frame_sha256": "REPLACE_WITH_NORMALIZED_OHLC_SHA256"
+    }
+  },
+  "certification_requests": null,
+  "structural_states": null,
+  "validation_cutoffs": null,
+  "validation_policy": null,
+  "notes": [
+    "CSV columns: CandleEnd, Open, High, Low, Close; Volume and IsPartialBar are optional.",
+    "Use prepare_neowave_integrated_manifest.py to calculate normalized source hashes from native CSVs.",
+    "Do not set bar_status=COMPLETED unless the bars are actually complete at the declared cutoff.",
+    "Source and market-validation approval registries are currently PENDING_APPROVAL.",
+    "This template is for deterministic analysis; it does not grant market certification."
+  ]
+}

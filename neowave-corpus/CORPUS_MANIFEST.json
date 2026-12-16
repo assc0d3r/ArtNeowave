@@ -1,0 +1,437 @@
+{
+  "corpus": "NEOWAVE-SOURCE-CORPUS-1.1",
+  "schema": "NEOWAVE_MINIMAL_SOURCE_CORPUS_MANIFEST_1_0",
+  "source_file": "MASTER_BIBLE_SOURCE_V2.json",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "status": "SOURCE_CORPUS_PRESERVED; TEST_AND_QA_ARTIFACTS_EXCLUDED",
+  "authority": "READ_ONLY_SOURCE_EVIDENCE; NOT_PROVIDER_AUTHENTICATION; NOT_CERTIFICATION",
+  "source_attestation_implementation_boundary": "SOURCE_ATTESTATION_STATUS_IS_DISTINCT_FROM_IMPLEMENTATION_STATUS",
+  "file_count": 85,
+  "files": [
+    {
+      "path": "neowave-corpus/CH11_SOURCE_FAMILY_RULES_1_0.schema.json",
+      "sha256": "5329c5a4b0a62767aed1d99e95e56ffb6010b75e5046843b8576c225a6575198",
+      "size_bytes": 4944
+    },
+    {
+      "path": "neowave-corpus/CH11_SOURCE_FAMILY_RULES_1_1.schema.json",
+      "sha256": "5116275350cd487fe9f997d22ed28ac34c72658f4d9f69c324e33677fdcdf31e",
+      "size_bytes": 2936
+    },
+    {
+      "path": "neowave-corpus/CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_1_1.schema.json",
+      "sha256": "dff0b0047ad7461fafd444dd9aa7263ceb3c5aae7a2847505f972ab7c596173a",
+      "size_bytes": 1506
+    },
+    {
+      "path": "neowave-corpus/INDEX.json",
+      "sha256": "132b3914d3e978537be385f7c8898fc4c698b7f5fc24ff53ebe7ad07758f9160",
+      "size_bytes": 26017
+    },
+    {
+      "path": "neowave-corpus/MASTER_BIBLE_DOCTRINE_V2.json",
+      "sha256": "faef358f7c0bae983c4f55c6a59dd2e133a87b90032d0c05210fc3d7d806bb8d",
+      "size_bytes": 56632
+    },
+    {
+      "path": "neowave-corpus/MASTER_BIBLE_SOURCE_V2.json",
+      "sha256": "e9843b29d6d2186b9478a8dffbf867ae041091d8a12aa3ba8d36594a8c8dee97",
+      "size_bytes": 9372
+    },
+    {
+      "path": "neowave-corpus/QOW_COVERAGE_MATRIX.json",
+      "sha256": "c236b6c3cee1d2d3ea9c35baebd6473e669cea248479165c75b83dab2732cfc2",
+      "size_bytes": 156876
+    },
+    {
+      "path": "neowave-corpus/QOW_VISIBLE_SOURCE_PARITY_LEDGER.json",
+      "sha256": "b9da37c59ccfcf3d9dd9ee997efe4f428e9de1d6bad081ff7970e4e31f4a1964",
+      "size_bytes": 952100
+    },
+    {
+      "path": "neowave-corpus/README.md",
+      "sha256": "2a0ec5e42a87a33ff7caeb77a01868103ab6833b3becd2b1124e0f54e99657d5",
+      "size_bytes": 6852
+    },
+    {
+      "path": "neowave-corpus/ch01_doctrine_atomic_records_1_0.json",
+      "sha256": "0727f227e0911f16854a3bc38a053b28ed0f843cbbb794cca49164be5a38e1c9",
+      "size_bytes": 50313
+    },
+    {
+      "path": "neowave-corpus/ch01_introduction.json",
+      "sha256": "50bffb3a0de76d1c7204fac06d7e95f291bfc57c5047dbb03f15136eb13d757b",
+      "size_bytes": 9259
+    },
+    {
+      "path": "neowave-corpus/ch01_section_inventory_1_1.json",
+      "sha256": "3dbd72ca33ce2b5d13f287cec6dcca4bb52d3d9926571756bcd5b4d9e6805ad7",
+      "size_bytes": 91147
+    },
+    {
+      "path": "neowave-corpus/ch02_figure_inventory_3_3_124.csv",
+      "sha256": "2813ef3c2a6bfef4684e535edd3ca96cb3cb8a7e56d1078c261988fc763861c8",
+      "size_bytes": 6359
+    },
+    {
+      "path": "neowave-corpus/ch02_general_concepts.json",
+      "sha256": "a3ffb294b3130627dc62260d95c9d7c79abc8648f89b19966ca4ffd0b20efb1f",
+      "size_bytes": 11241
+    },
+    {
+      "path": "neowave-corpus/ch02_source_page_inventory_3_3_124.csv",
+      "sha256": "8845fa3f1727bb4732b4ac428085978ecdb9530091fa03c513d2212c46d7210b",
+      "size_bytes": 9383
+    },
+    {
+      "path": "neowave-corpus/ch03_preliminary_analysis.json",
+      "sha256": "c9bc9e489e2c14bb290b293a0bd242c2a9cf084634f6b2eaaf01beaec9ee660b",
+      "size_bytes": 10856
+    },
+    {
+      "path": "neowave-corpus/ch03_source_page_text_hash_index.json",
+      "sha256": "3efb8b886a09a58f9fb948985d5249d195439130a65042a4acde4ba5aec5cb6d",
+      "size_bytes": 80542
+    },
+    {
+      "path": "neowave-corpus/ch03_source_parity_registry.json",
+      "sha256": "248b1db0d2476a33d84fe7529b380650531c8192b42fb4a59bb16f8108f143da",
+      "size_bytes": 536147
+    },
+    {
+      "path": "neowave-corpus/ch03_structure_lists.json",
+      "sha256": "f0c7f7cd5233b84e48ea177a755071ec3d133659e1bebebeaef86f2ce3346685",
+      "size_bytes": 3461
+    },
+    {
+      "path": "neowave-corpus/ch04_intermediary_observations.json",
+      "sha256": "8aff67eba79b7db5c904762630d0ced6f9d3fe01850b9ad58b5183a941343b8c",
+      "size_bytes": 6783
+    },
+    {
+      "path": "neowave-corpus/ch05_central_considerations.json",
+      "sha256": "b1743797af307111f37b39c7b8c5a826796ec34a147cfca07aae883edaac25db",
+      "size_bytes": 5482
+    },
+    {
+      "path": "neowave-corpus/ch05_source_page_inventory.json",
+      "sha256": "55896e42bc4c1871156e2e1af020c0f14cdbf4b50ae8f69d341a1bd9a7909d1a",
+      "size_bytes": 34872
+    },
+    {
+      "path": "neowave-corpus/ch06_post_constructive.json",
+      "sha256": "c86ce8f803b1771436aa68a1c259596e012a46a8fb376f657563707cb4a00394",
+      "size_bytes": 8253
+    },
+    {
+      "path": "neowave-corpus/ch06_source_page_inventory_3_3_85.csv",
+      "sha256": "9ac13ca580baa04f419fafa025b167364c6cbfef5284bc3f344623de8015a175",
+      "size_bytes": 2769
+    },
+    {
+      "path": "neowave-corpus/ch07_conclusions.json",
+      "sha256": "c18fbb95a993044849c67c7d43c767f0a2535daee36839e361295d2b2e9f2338",
+      "size_bytes": 23710
+    },
+    {
+      "path": "neowave-corpus/ch07_source_page_inventory_3_3_92.csv",
+      "sha256": "aedbae91788d1d7c28ab3e4dd8910913aa48e692dab6519e5fe9405f0b55400d",
+      "size_bytes": 12103
+    },
+    {
+      "path": "neowave-corpus/ch08_complex_polywaves.json",
+      "sha256": "68128890761fb05e25f81c8a040b66a92aeafa67eec8f881f0fa6b6cbfad6c0b",
+      "size_bytes": 7226
+    },
+    {
+      "path": "neowave-corpus/ch08_source_page_inventory_3_3_99.csv",
+      "sha256": "ef30d210afc6d53c053e3b94f76f9e9862ec939eded8c516a61dda22fa4f9067",
+      "size_bytes": 24421
+    },
+    {
+      "path": "neowave-corpus/ch09_actual_aj_workflow_matrix_3_3_106.csv",
+      "sha256": "94ab0ec9cfa4433fb8fd92808dce2fbbf233a9eba3700627e0ec83796c37cd01",
+      "size_bytes": 4648
+    },
+    {
+      "path": "neowave-corpus/ch09_basic_extensions.json",
+      "sha256": "6d852fa4e4b5e27d050a57779fa37c07ae414123683e7bda400c708751fd4a9c",
+      "size_bytes": 23193
+    },
+    {
+      "path": "neowave-corpus/ch09_candidate_input_preservation_matrix_3_3_103.csv",
+      "sha256": "c9e4287dd5c710732c9a59d0163e1196c4995fdb32f62453f470bde134537ca0",
+      "size_bytes": 4643
+    },
+    {
+      "path": "neowave-corpus/ch09_measured_evidence_matrix_3_3_104.csv",
+      "sha256": "663611a31f00b9dc5c6a4a287e9c4b226f9742e1f5f731d2bad58f7f40325ee6",
+      "size_bytes": 5293
+    },
+    {
+      "path": "neowave-corpus/ch09_rule_level_report_schema_1_0.json",
+      "sha256": "700fc13bbb9aa4b27a2d3d246df3e2d2baae19e52c43ef99b43b06bf7fbd0a0d",
+      "size_bytes": 5641
+    },
+    {
+      "path": "neowave-corpus/ch09_rule_level_reporting_policy_1_0.json",
+      "sha256": "004f88da9c762b172d485120856eaa98341ef1fc257cbe11509f8f41591f4e1e",
+      "size_bytes": 1747
+    },
+    {
+      "path": "neowave-corpus/ch09_rule_semantics_1_0.csv",
+      "sha256": "a257b9d89b5660eeceaa82d915d7c5cbd155af89c2564b19e45da315688b928a",
+      "size_bytes": 26474
+    },
+    {
+      "path": "neowave-corpus/ch09_rule_source_crosswalk_3_3_107.json",
+      "sha256": "c3ccd62a490642b32dbd39ef65cee81896dc666caaa91d08417a9b8136515a0c",
+      "size_bytes": 68374
+    },
+    {
+      "path": "neowave-corpus/ch09_source_page_inventory_3_3_107.csv",
+      "sha256": "66efa53563c48d4b27b947dacd8a80de6bb8cbb17b66691bea0f396608437396",
+      "size_bytes": 5430
+    },
+    {
+      "path": "neowave-corpus/ch10_advanced_logic.json",
+      "sha256": "2140ed2b49312d383fc21657ee701b4a1b8f583a370030821bf00e36331d7ce3",
+      "size_bytes": 4891
+    },
+    {
+      "path": "neowave-corpus/ch11_authorization_decision_1_0.json",
+      "sha256": "5590fbc3e3156a6b138597bc145e0ccd8d6cfdcb3281276c82ba45202f16e4ac",
+      "size_bytes": 2041
+    },
+    {
+      "path": "neowave-corpus/ch11_progress_labels.json",
+      "sha256": "71c6feabecdf90b9d132408552796a69019806e0bd1deb23e9161b71f41eb34d",
+      "size_bytes": 3655
+    },
+    {
+      "path": "neowave-corpus/ch11_source_family_rules_1_0.json",
+      "sha256": "0a96dc99a33d684cf439f99e9fca6696a677e5c2aa1af8aeb24082cbe030a920",
+      "size_bytes": 150701
+    },
+    {
+      "path": "neowave-corpus/ch11_source_family_rules_1_1.json",
+      "sha256": "e03964007d44e422e76e657ff0501764348379b09ecc0c9bfe11f23aa5948c1b",
+      "size_bytes": 119637
+    },
+    {
+      "path": "neowave-corpus/ch11_source_numeric_page_semantics_1_1.json",
+      "sha256": "0f06ef78d7aaf329d6ede4285b2dda777c267d3223216cf6a7192ee6086ab75f",
+      "size_bytes": 377151
+    },
+    {
+      "path": "neowave-corpus/ch12_advanced_extensions.json",
+      "sha256": "8a7ff24bb5023bb8fad762571983b442c8c36ab8a42291e31262319890dccc1d",
+      "size_bytes": 4484
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_0.json",
+      "sha256": "8f503bbba2ecba4d5ed73e81c30f9fb6ee0cf6044220a1128d77c9c4f23dfb93",
+      "size_bytes": 43637
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_0.schema.json",
+      "sha256": "7dd60edda6f8cff218550a34146b587abc69463b060dc173f5c22ac64043d15f",
+      "size_bytes": 9561
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_1.json",
+      "sha256": "3604cc459e9b64ed40de1c08092e514feaf52fec16fb19a6d42af827cda497e7",
+      "size_bytes": 53125
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_1.schema.json",
+      "sha256": "9be19a43cc3c6c872e90053e0f6ca9c491408f08ef6230fbfdc4457be0ad390f",
+      "size_bytes": 9553
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_2.json",
+      "sha256": "ececb3a1b63c5bd765bee907240d1185e2d176795ea1e150bbba3fce866bb1d5",
+      "size_bytes": 53147
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_2.schema.json",
+      "sha256": "d32f698fc0c4607d7de76b9d7d1ce1b4018a99bcf35a0ab1e08bac32a7484879",
+      "size_bytes": 9900
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_3.json",
+      "sha256": "5a4221c3f1a6742a8a4f4241a62373c26e9d2ba45ec62759cd19989c153e39c2",
+      "size_bytes": 59421
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_3.schema.json",
+      "sha256": "6c2ffaefeec215fc87a342f4836d30ebf10eedc3d8729b71bafc5902e09fb5ba",
+      "size_bytes": 10039
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_4.json",
+      "sha256": "57664a0cf4cbbdd9b08f1a04aa4af99e4477fa4f3c538c5c6850ab7fa7511a17",
+      "size_bytes": 59777
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_4.schema.json",
+      "sha256": "121c5803db0f64239573537056f53a8b2967c5f641b9b43c37999f6b2fa4577d",
+      "size_bytes": 10039
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_5.json",
+      "sha256": "75c6433e497b5651fac1fc4d811b73a5fdffde70b5be666daa1ec88446a3aa4e",
+      "size_bytes": 61834
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_5.schema.json",
+      "sha256": "17a4e5000c8b5391e994ebc5aae0001b053b6ac5148a0d244e57a4295115f25c",
+      "size_bytes": 10039
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_6.json",
+      "sha256": "ad44cea6fc601f855f5067257bc4e7f356b208378d5f5e9ecd6ada353e9b9836",
+      "size_bytes": 62884
+    },
+    {
+      "path": "neowave-corpus/ch12_closed_rule_registry_1_6.schema.json",
+      "sha256": "384f1978449a9db40a8d8e4af06aa6d0ded8583459decee00fb2334b740ebbe7",
+      "size_bytes": 10039
+    },
+    {
+      "path": "neowave-corpus/ch12_localized_label_change_evidence_input_1_0.schema.json",
+      "sha256": "c47e9a8de054f739d46552c5ba946180717e81edabbc12878f69cf69416688bf",
+      "size_bytes": 8671
+    },
+    {
+      "path": "neowave-corpus/ch12_missing_wave_evidence_contract_traceability.json",
+      "sha256": "82e705db4f304be240c168d90141df63e2a3a266959e44e12018c8622c0d7f3a",
+      "size_bytes": 8586
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_39.png",
+      "sha256": "8c85dad9f385fe43ba93314e8ccc83065176bf4726d0ffd3571e1e20c6160751",
+      "size_bytes": 271402
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_40.png",
+      "sha256": "a09fa229245f07746cfc2a0fc309436120e3458aac25f31144b42f900b00766c",
+      "size_bytes": 276521
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_41.png",
+      "sha256": "9edb86845cc8d222082cfa121ad57ab2b60d38f7ce8d01c9dd44d692b4b9aadc",
+      "size_bytes": 180988
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_50.png",
+      "sha256": "f779027f162d40e5a57fc788ed8f2540f7c8d87b2f4a069261d7ae7ff16397ab",
+      "size_bytes": 213951
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_51.png",
+      "sha256": "31e2fc0b11117bb861b2b7b6e0ffc39477b4eeadee67e56412c5ff3e2de158f9",
+      "size_bytes": 125472
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_52.png",
+      "sha256": "33583730e2491b9fab9c167fb044d4e46fc00cda6aaec494191c8100983e0052",
+      "size_bytes": 312801
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch02_page_58.png",
+      "sha256": "eb21c0665cd2ab263b58ef3772be9a2154a6fc65a91a8901efc21eae2bf6ff3a",
+      "size_bytes": 207694
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch04_figure4_3_page173.png",
+      "sha256": "a49cac9d147fc74e98c7721dbfe00fbd6e97339669f80e2851b6fd136861297e",
+      "size_bytes": 454041
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_287.png",
+      "sha256": "9c138ccebd141f58671995020cf0cf3d76109ef091534dbbf4404c0ebf48c4fc",
+      "size_bytes": 140295
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_290.png",
+      "sha256": "345ea384b7ca06931e7101c1d36ac781e212ecd1e10ca5eccc879d87c980d70e",
+      "size_bytes": 145007
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_293.png",
+      "sha256": "a8d8c61bfd4d97bba88aa7c6d53959203bd7a5172cc1f27373c13155fbc7609d",
+      "size_bytes": 274058
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_294.png",
+      "sha256": "bfdeb562de7222f965b46f7c535eb3932b880cd16b221bb99a27c14eaae2a0fb",
+      "size_bytes": 414747
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_302.png",
+      "sha256": "fb31666a3e469a0e66f28573a7903189184d1d2d88ffafff1fb6dadfbbe4c5b1",
+      "size_bytes": 261981
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_303.png",
+      "sha256": "6462ddae4ebae9e0dea1c01a0c4ec7604da411cd2ee7d56bd6c5fdce06c2beb0",
+      "size_bytes": 266479
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_319.png",
+      "sha256": "667851f0a5b3f6729eaf95a047691c82e4d592921c2e31a94ff555803215d9ff",
+      "size_bytes": 169571
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_323.png",
+      "sha256": "bb17585643c82be6fe76140eee7fc8d9bf1bc094006cd9cc32dfcd52ea90b607",
+      "size_bytes": 53784
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_324.png",
+      "sha256": "7ca66d4d8152d0beabe15abe8c1ebab8418b59c5e4d517f9371ba019ca57d2ff",
+      "size_bytes": 309646
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_328.png",
+      "sha256": "1d55df4a855585246dd7eae8bfd27378c91ae08fe0ee400e45bb1b37c5407e36",
+      "size_bytes": 113425
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_329.png",
+      "sha256": "2f16e0cc7986c9b8c09500dcdc1a5ffbf6434c9226661ffbfd97262dab844f5a",
+      "size_bytes": 108606
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_330.png",
+      "sha256": "763efc6e965876f3ad8d900916d50b1eda2b08def3ab3747ed5174906b80ece8",
+      "size_bytes": 217209
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_331.png",
+      "sha256": "4e231eb940b08aa97dddd698d30cd8e011a8cdc4b219e9c127d23821a69f5a5d",
+      "size_bytes": 402517
+    },
+    {
+      "path": "neowave-corpus/source_review_assets/ch08_page_332.png",
+      "sha256": "3031a9fe99c3f7f5b00b40d8941aabd9f0f7865e573fb1d84f4251be05e7513a",
+      "size_bytes": 185798
+    },
+    {
+      "path": "neowave-corpus/verification_registry.json",
+      "sha256": "e81c1f297d6e12cd38798ab21bcb44faacfa9891f798647dc850599a6bd940b5",
+      "size_bytes": 383244
+    },
+    {
+      "path": "neowave-corpus/verification_registry_page_map_3_3_92.csv",
+      "sha256": "a5422f17fe34692467e41d8226a15f0306ce177126341692d137d1274a37f52e",
+      "size_bytes": 21428
+    },
+    {
+      "path": "neowave-corpus/verification_registry_page_map_3_3_99.csv",
+      "sha256": "6df80514df8c4b1495f8ac7f1d31fb391f6a71638c3db60f572c5ab149bad3a9",
+      "size_bytes": 37573
+    }
+  ]
+}

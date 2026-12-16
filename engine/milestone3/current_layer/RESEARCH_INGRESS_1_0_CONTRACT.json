@@ -1,0 +1,34 @@
+{
+  "contract": "RESEARCH-INGRESS-1.0",
+  "purpose": "Bounded public-evidence acquisition for supporting intelligence only",
+  "windows_first": true,
+  "network_guard": {
+    "max_runtime_seconds": 45,
+    "robots_timeout_seconds": 4,
+    "document_timeout_seconds": 8,
+    "max_documents": 12,
+    "max_response_bytes": 8388608,
+    "unbounded_socket_waits_allowed": false,
+    "unix_signal_dependency": false
+  },
+  "access_policy": {
+    "robots_respected": true,
+    "captcha_bypass": false,
+    "paywall_bypass": false,
+    "bot_control_bypass": false,
+    "unauthorized_automation": false,
+    "systematic_scraping": false
+  },
+  "verification_states": [
+    "VERIFIED",
+    "PARTIALLY_VERIFIED",
+    "SOURCE_NOT_AVAILABLE",
+    "INSUFFICIENT_EVIDENCE",
+    "STALE",
+    "CONFLICT",
+    "RESTRICTED_SOURCE"
+  ],
+  "structural_mutation_allowed": false,
+  "fail_closed": true,
+  "no_silent_substitution": true
+}

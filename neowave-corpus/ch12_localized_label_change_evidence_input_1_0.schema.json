@@ -1,0 +1,346 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "CH12_LOCALIZED_LABEL_CHANGE_EVIDENCE_INPUT_1_0",
+  "title": "Chapter 12 Localized Label Change Evidence Input 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_version",
+    "contract_sha256",
+    "payload",
+    "market_data_provider_signature",
+    "independent_adjudicator_signature"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH12_LOCALIZED_LABEL_CHANGE_EVIDENCE_INPUT_1_0"
+    },
+    "contract_version": {
+      "const": "1.0"
+    },
+    "contract_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "candidate_identity_sha256",
+        "source_series_sha256",
+        "structure_label",
+        "base_progress_labels",
+        "segment_geometry",
+        "proposed_changes",
+        "immutable_cutoff",
+        "degree_transition",
+        "normalized_bars",
+        "normalized_bars_sha256",
+        "pivot_ledger",
+        "pivot_ledger_sha256",
+        "trigger_evidence",
+        "source_pdf_sha256",
+        "source_file_sha256",
+        "source_endpoint_or_file_id",
+        "license_or_entitlement_id",
+        "retrieval_timestamp",
+        "instrument",
+        "exchange",
+        "timeframe"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "candidate_identity_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_series_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "structure_label": {
+          "const": "5"
+        },
+        "base_progress_labels": {
+          "const": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "segment_geometry": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start_idx",
+              "end_idx",
+              "start_price",
+              "end_price",
+              "direction"
+            ],
+            "properties": {
+              "start_idx": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_idx": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "start_price": {
+                "type": "number"
+              },
+              "end_price": {
+                "type": "number"
+              },
+              "direction": {
+                "enum": [
+                  -1,
+                  1
+                ]
+              }
+            }
+          }
+        },
+        "proposed_changes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "segment_index",
+              "old_label",
+              "new_label"
+            ],
+            "properties": {
+              "segment_index": {
+                "const": 4
+              },
+              "old_label": {
+                "const": "5"
+              },
+              "new_label": {
+                "const": "1"
+              }
+            }
+          }
+        },
+        "immutable_cutoff": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "degree_transition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "segment_index",
+            "from_degree",
+            "to_degree"
+          ],
+          "properties": {
+            "segment_index": {
+              "const": 4
+            },
+            "from_degree": {
+              "type": "string"
+            },
+            "to_degree": {
+              "type": "string"
+            }
+          }
+        },
+        "normalized_bars": {
+          "type": "array",
+          "minItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "bar_index",
+              "timestamp_utc",
+              "open",
+              "high",
+              "low",
+              "close"
+            ],
+            "properties": {
+              "bar_index": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "timestamp_utc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "open": {
+                "type": "number"
+              },
+              "high": {
+                "type": "number"
+              },
+              "low": {
+                "type": "number"
+              },
+              "close": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "normalized_bars_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pivot_ledger": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pivot_id",
+              "bar_index",
+              "timestamp_utc",
+              "price",
+              "kind"
+            ],
+            "properties": {
+              "pivot_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "bar_index": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "timestamp_utc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "price": {
+                "type": "number"
+              },
+              "kind": {
+                "enum": [
+                  "HIGH",
+                  "LOW"
+                ]
+              }
+            }
+          }
+        },
+        "pivot_ledger_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "trigger_evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "trigger_type",
+            "prior_wave5_terminal_pivot_id",
+            "correction_end_pivot_id",
+            "new_high_pivot_id"
+          ],
+          "properties": {
+            "trigger_type": {
+              "const": "POST_CORRECTION_NEW_HIGH_AFTER_PREVIOUS_IMPULSE_WAVE5"
+            },
+            "prior_wave5_terminal_pivot_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correction_end_pivot_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "new_high_pivot_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "source_pdf_sha256": {
+          "const": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585"
+        },
+        "source_file_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_endpoint_or_file_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_or_entitlement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrieval_timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "instrument": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exchange": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timeframe": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "market_data_provider_signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key_id",
+        "signature_base64"
+      ],
+      "properties": {
+        "key_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signature_base64": {
+          "type": "string",
+          "minLength": 80
+        }
+      }
+    },
+    "independent_adjudicator_signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key_id",
+        "signature_base64"
+      ],
+      "properties": {
+        "key_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signature_base64": {
+          "type": "string",
+          "minLength": 80
+        }
+      }
+    }
+  }
+}

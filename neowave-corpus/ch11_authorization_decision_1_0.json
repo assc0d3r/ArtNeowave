@@ -1,0 +1,64 @@
+{
+  "schema": "CH11_AUTHORIZATION_DECISION_1_0",
+  "decision_id": "CH11-DIAGNOSTIC-ONLY-1.0",
+  "chapter": "CH11",
+  "authorization_mode": "DIAGNOSTIC_ONLY",
+  "execution_required": true,
+  "execution_order_preserved": true,
+  "diagnostics_preserved": true,
+  "diagnostic_status_vocabulary": [
+    "PASS",
+    "PROVISIONAL",
+    "BLOCKED",
+    "UNTESTABLE",
+    "FAILED_VALIDATION",
+    "NO_STRUCTURED_CANDIDATES"
+  ],
+  "public_result_status": "DIAGNOSTIC_ONLY",
+  "raw_rule_outcome_field": "diagnostic_status",
+  "source_rule_semantics_preserved": true,
+  "authorization": {
+    "gate_effect": "DIAGNOSTIC_ONLY",
+    "finalization_gate_participant": false,
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false,
+    "certification_authority": "NONE",
+    "certification_evidence_eligible": false,
+    "recursive_certification_evidence": false,
+    "hard_gate_projection": false,
+    "may_satisfy_other_chapter_prerequisite": false,
+    "may_block_finalization": false
+  },
+  "ch9_consumption": {
+    "step_g_role": "NON_GATING_DIAGNOSTIC_SIDECAR",
+    "status_consumption": false,
+    "diagnostic_status_retained": true,
+    "identity_binding_retained_for_display_only": true,
+    "hard_blockers_consumed": false,
+    "receipt_consumed_as_certification_evidence": false,
+    "applies_to_recursive_children": true,
+    "missing_or_mismatched_ch11_identity_blocks_step_g": false,
+    "step_g_active_chapters": [
+      "CH10",
+      "CH12"
+    ],
+    "excluded_chapters": [
+      "CH11"
+    ]
+  },
+  "failure_containment": {
+    "diagnostic_engine_exception": "DIAGNOSTIC_FAILURE_ONLY",
+    "diagnostic_hard_blockers_preserved": true,
+    "cannot_mutate_determinism_gate": true,
+    "cannot_create_finalization_gate_failure": true
+  },
+  "future_upgrade": {
+    "automatic_upgrade_allowed": false,
+    "requires_separate_versioned_authorization": true,
+    "requires_independent_adversarial_qualification": true
+  },
+  "authority": {
+    "final_lock_permitted": false,
+    "structural_mutation_allowed": false
+  }
+}

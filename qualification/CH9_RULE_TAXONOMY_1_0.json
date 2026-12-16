@@ -1,0 +1,2102 @@
+{
+  "schema": "CH9_RULE_TAXONOMY_1_0",
+  "version": "1.0",
+  "source": {
+    "authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "physical_pdf_pages": [
+      335,
+      352
+    ],
+    "printed_pages": "9-1..9-10",
+    "sections": {
+      "trendline_touchpoints": "9-1..9-3",
+      "time_rule": "9-4..9-5",
+      "independent_rule": "9-6..9-7",
+      "simultaneous_occurrence": "9-7",
+      "exception_rule": "9-7..9-8",
+      "structure_integrity": "9-8",
+      "locking_in_structure": "9-8..9-9",
+      "progress_label_flexibility": "9-10"
+    },
+    "substantive_text_physical_pdf_pages": [
+      336,
+      352
+    ],
+    "document_footer_folios": [
+      "000323",
+      "000340"
+    ],
+    "coordinate_contract": "DISTINCT_CHAPTER_RELATIVE_PHYSICAL_PDF_AND_FOOTER_COORDINATES; NO_LINEAR_CONVERSION",
+    "source_page_crosswalk": "neowave-corpus/ch09_rule_source_crosswalk_3_3_107.json",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+  },
+  "rule_class_counts": {
+    "HARD_RULE": 20,
+    "CONDITIONAL_RULE": 23,
+    "GUIDANCE": 9,
+    "OBSERVATION": 9
+  },
+  "rules": [
+    {
+      "rule_id": "CH9-TT-01",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Six possible same-Degree contact opportunities in a five-segment sequence.",
+      "applicability_trigger": "Authenticated five-segment identity and six ordered same-Degree pivots.",
+      "source_locator": {
+        "rule_id": "CH9-TT-01",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          336,
+          337
+        ],
+        "footer_folios": [
+          "000324",
+          "000325"
+        ],
+        "figure_references": [
+          "Figure 9-1"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-02",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "No more than four of six same-Degree contacts may touch the two opposing lines in qualifying five-segment Impulse/Terminal/Triangle patterns.",
+      "applicability_trigger": "Qualifying five-segment family and measured contacts on pivot-derived opposing lines.",
+      "source_locator": {
+        "rule_id": "CH9-TT-02",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          336,
+          337
+        ],
+        "footer_folios": [
+          "000324",
+          "000325"
+        ],
+        "figure_references": [
+          "Figure 9-1"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-03",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Only same-Degree contacts count toward the touchpoint rule.",
+      "applicability_trigger": "Exact CH7 same-Degree proof for the ordered wave series.",
+      "source_locator": {
+        "rule_id": "CH9-TT-03",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          339
+        ],
+        "footer_folios": [
+          "000327"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-04",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Touchpoints are counted against two opposing, distinct trendlines.",
+      "applicability_trigger": "Two distinct lines independently constructed from the A-C and B-D pivot pairs.",
+      "source_locator": {
+        "rule_id": "CH9-TT-04",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          336,
+          337
+        ],
+        "footer_folios": [
+          "000324",
+          "000325"
+        ],
+        "figure_references": [
+          "Figure 9-1"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-05",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "More than four contacts at complex Poly/Multi/Macrowave scale signal corrective activity; they do not automatically relabel structure.",
+      "applicability_trigger": "Complex-scale identity and measured excess contacts.",
+      "source_locator": {
+        "rule_id": "CH9-TT-05",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          338,
+          339
+        ],
+        "footer_folios": [
+          "000326",
+          "000327"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-06",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Excess Impulse contacts cannot be treated as same-Degree without evidence that distinguishes the degrees.",
+      "applicability_trigger": "Impulse family, measured excess contacts and exact CH7 Degree support.",
+      "source_locator": {
+        "rule_id": "CH9-TT-06",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          338,
+          339
+        ],
+        "footer_folios": [
+          "000326",
+          "000327"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-07",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Four same-Degree contacts in a Standard non-Triangle correction indicate likely Complex/Non-Standard development.",
+      "applicability_trigger": "Authenticated Standard-correction identity and source-defined correction trendline anchors.",
+      "source_locator": {
+        "rule_id": "CH9-TT-07",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          339
+        ],
+        "footer_folios": [
+          "000327"
+        ],
+        "figure_references": [
+          "Figure 9-2"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TT-08",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-1..9-3",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "A Zigzag fourth-touch branch requires resolution through the source-described X-wave/larger-complex or C-wave-first-extension alternatives.",
+      "applicability_trigger": "Authenticated Zigzag identity plus higher/lower-Degree source line anchors.",
+      "source_locator": {
+        "rule_id": "CH9-TT-08",
+        "section_id": "TRENDLINE_TOUCHPOINTS",
+        "chapter_relative_pages": "9-1..9-3",
+        "physical_pdf_pages": [
+          339
+        ],
+        "footer_folios": [
+          "000327"
+        ],
+        "figure_references": [
+          "Figure 9-2"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8456,
+          8524
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-01",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "No three adjacent waves of the same Degree can be simultaneously equivalent in time.",
+      "applicability_trigger": "Three adjacent completed waves, exact CH7 same-Degree support and sealed endpoint timestamps.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-01",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          340,
+          341
+        ],
+        "footer_folios": [
+          "000328",
+          "000329"
+        ],
+        "figure_references": [
+          "Figure 9-3"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-02",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "The three compared segments must be adjacent and of the same Degree.",
+      "applicability_trigger": "Exact ordered CH7 same-Degree series proof.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-02",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          341
+        ],
+        "footer_folios": [
+          "000329"
+        ],
+        "figure_references": [
+          "Figure 9-3"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-03",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Observe the source's A/B/C time-relationship patterns without inventing a threshold for qualitative terms.",
+      "applicability_trigger": "Measured three-wave durations and sufficient source-defined relationship evidence.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-03",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          342,
+          343
+        ],
+        "footer_folios": [
+          "000330",
+          "000331"
+        ],
+        "figure_references": [
+          "Figure 9-4"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-04",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Observation A: after an equal first pair, compare the third duration with their accumulated duration.",
+      "applicability_trigger": "Exact first-pair equality and sealed duration arithmetic.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-04",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          342,
+          343
+        ],
+        "footer_folios": [
+          "000330",
+          "000331"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-05",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Observation B: when the second is much longer, compare the third with the first; 'much longer' is qualitative.",
+      "applicability_trigger": "A source-supported 'much longer' determination; numeric threshold is not supplied.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-05",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          343
+        ],
+        "footer_folios": [
+          "000331"
+        ],
+        "figure_references": [
+          "Figure 9-4"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-06",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Observation C: when no two durations are equal, inspect Fibonacci time relationships.",
+      "applicability_trigger": "Three measured durations and source-grounded Fibonacci comparison; no invented tolerance.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-06",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          343
+        ],
+        "footer_folios": [
+          "000331"
+        ],
+        "figure_references": [
+          "Figure 9-4"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-07",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Observe Flat-pattern time relationships shown in the Chapter 9 examples.",
+      "applicability_trigger": "Authenticated Flat identity and sealed adjacent-wave durations.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-07",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          343
+        ],
+        "footer_folios": [
+          "000331"
+        ],
+        "figure_references": [
+          "Figure 9-4"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-TIME-08",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-4..9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "An exact three-way time conflict above simple Polywave scale prompts incomplete-third or lower-Degree reassessment.",
+      "applicability_trigger": "Exact equal-time conflict, complexity context, and reassessment evidence.",
+      "source_locator": {
+        "rule_id": "CH9-TIME-08",
+        "section_id": "TIME_RULE",
+        "chapter_relative_pages": "9-4..9-6",
+        "physical_pdf_pages": [
+          344,
+          345
+        ],
+        "footer_folios": [
+          "000332",
+          "000333"
+        ],
+        "figure_references": [
+          "Figure 9-5"
+        ],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "SECONDARY_TRANSCRIPTION_PARAPHRASE_ONLY; PINNED_PDF_VISUAL_ATTESTATION_FALSE",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8530,
+          8622
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-IND-01",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Enumerate each rule applicable to the candidate as a separate assessment.",
+      "applicability_trigger": "Authenticated source-bound applicable-rule manifest.",
+      "source_locator": {
+        "rule_id": "CH9-IND-01",
+        "section_id": "INDEPENDENT_RULE",
+        "chapter_relative_pages": "9-6",
+        "physical_pdf_pages": [
+          346,
+          347
+        ],
+        "footer_folios": [
+          "000334",
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8623,
+          8631
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-IND-02",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Retain an independent result for every applicable rule.",
+      "applicability_trigger": "Bound result receipt for every rule in the applicable-rule manifest.",
+      "source_locator": {
+        "rule_id": "CH9-IND-02",
+        "section_id": "INDEPENDENT_RULE",
+        "chapter_relative_pages": "9-6",
+        "physical_pdf_pages": [
+          346,
+          347
+        ],
+        "footer_folios": [
+          "000334",
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8623,
+          8631
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-IND-03",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Evaluate Extension and Subdivision independently rather than assuming they coincide.",
+      "applicability_trigger": "Separate source-bound Extension and Subdivision measurements.",
+      "source_locator": {
+        "rule_id": "CH9-IND-03",
+        "section_id": "INDEPENDENT_RULE",
+        "chapter_relative_pages": "9-6",
+        "physical_pdf_pages": [
+          346,
+          347
+        ],
+        "footer_folios": [
+          "000334",
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8623,
+          8631
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-IND-04",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-6",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Insufficient detailed price action prevents application of a rule.",
+      "applicability_trigger": "Authenticated price path with completeness sufficient for the relevant rule.",
+      "source_locator": {
+        "rule_id": "CH9-IND-04",
+        "section_id": "INDEPENDENT_RULE",
+        "chapter_relative_pages": "9-6",
+        "physical_pdf_pages": [
+          346,
+          347
+        ],
+        "footer_folios": [
+          "000334",
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8623,
+          8631
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-01",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Surface every applicable hard-rule contradiction together.",
+      "applicability_trigger": "Authenticated applicable-rule set and verified rule-result ledger.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-01",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-02",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Identify missing applicable rules rather than silently omitting them.",
+      "applicability_trigger": "Complete applicable-rule manifest and exact result coverage.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-02",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-03",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Retain the ordered investigative chain from Preliminary Analysis through post-pattern behavior.",
+      "applicability_trigger": "Bound investigative-stage receipts.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-03",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-04",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Prefer the interpretation meeting all or most applicable parameters without an invented percentage threshold.",
+      "applicability_trigger": "Comparative evidence across applicable parameters; qualitative interpretation remains guidance.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-04",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-05",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Consider post-pattern behavior as part of pattern investigation.",
+      "applicability_trigger": "Source-bound post-pattern observations.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-05",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SIM-06",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-7",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Do not assume characteristics such as Extension and Subdivision are synonymous.",
+      "applicability_trigger": "Independent characteristic measurements.",
+      "source_locator": {
+        "rule_id": "CH9-SIM-06",
+        "section_id": "SIMULTANEOUS_OCCURRENCE",
+        "chapter_relative_pages": "9-7",
+        "physical_pdf_pages": [
+          347
+        ],
+        "footer_folios": [
+          "000335"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8632,
+          8640
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-01",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "An exception-eligible broken rule must be source-scoped to a pre-Breaking-Point rule.",
+      "applicability_trigger": "Authenticated complete CH3/CH4/CH5 pre-Breaking-Point failure ledger.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-01",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-02",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "A broken important rule requires at least one source-defined unusual context.",
+      "applicability_trigger": "Authenticated Multiwave-end, Terminal Wave-5/C, or Contracting/Expanding Triangle context.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-02",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-03",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "No more than one important pre-Breaking-Point rule may be broken simultaneously.",
+      "applicability_trigger": "Complete authenticated rule-failure universe, not a partial Chapter-5 subset.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-03",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-04",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Review Triangle/Terminal/Multiwave exception context; these are contextual substantiation pathways.",
+      "applicability_trigger": "Authenticated pattern identity and measured geometry.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-04",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-05",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Substantiate the specific failed rule with evidence for the actual exception context.",
+      "applicability_trigger": "Bound failed-rule record and context-specific substantiation.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-05",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-06",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Preserve the broken rule in the exception ledger; an exception is not deletion.",
+      "applicability_trigger": "Source-bound failure ledger.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-06",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-07",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Treat an exception as a candidate/reclassification pathway, never an automatic waiver.",
+      "applicability_trigger": "Non-waiving state transition with immutable parent candidate.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-07",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX1-08",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-7..9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Determine Aspect-1 eligibility only after the complete failure universe and substantiation are available.",
+      "applicability_trigger": "Complete CH3/CH4/CH5 failure coverage, exact context and one-failure maximum.",
+      "source_locator": {
+        "rule_id": "CH9-EX1-08",
+        "section_id": "EXCEPTION_RULE_ASPECT_1",
+        "chapter_relative_pages": "9-7..9-8",
+        "physical_pdf_pages": [
+          347,
+          348
+        ],
+        "footer_folios": [
+          "000335",
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8641,
+          8659
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX2-01",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Wave 3 must not break a valid Impulse 2-4 trendline.",
+      "applicability_trigger": "Authenticated five-wave Impulse and OHLC path measured against the P2-P4 line.",
+      "source_locator": {
+        "rule_id": "CH9-EX2-01",
+        "section_id": "EXCEPTION_RULE_ASPECT_2",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          348
+        ],
+        "footer_folios": [
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8665,
+          8675
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX2-02",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "A Wave-5 break of the true 2-4 line activates Terminal Impulse reclassification.",
+      "applicability_trigger": "Measured Wave-5 line break and exact Terminal candidate identity/reclassification branch.",
+      "source_locator": {
+        "rule_id": "CH9-EX2-02",
+        "section_id": "EXCEPTION_RULE_ASPECT_2",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          348
+        ],
+        "footer_folios": [
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8665,
+          8675
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-EX2-03",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Triangle thrust beyond the measured apex-time zone activates Terminal or prior Non-Limiting Triangle alternatives.",
+      "applicability_trigger": "Authenticated Triangle A-C/B-D geometry, apex time and post-E OHLC path.",
+      "source_locator": {
+        "rule_id": "CH9-EX2-03",
+        "section_id": "EXCEPTION_RULE_ASPECT_2",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          348
+        ],
+        "footer_folios": [
+          "000336"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8665,
+          8675
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SI-01",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Preserve past provable Structure as the basis for interpretation.",
+      "applicability_trigger": "Authenticated immutable upstream Structure ledger.",
+      "source_locator": {
+        "rule_id": "CH9-SI-01",
+        "section_id": "STRUCTURE_INTEGRITY",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          348,
+          349
+        ],
+        "footer_folios": [
+          "000336",
+          "000337"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8676,
+          8683
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SI-02",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Do not alter correctly compacted Structure to fit a preferred interpretation.",
+      "applicability_trigger": "Bound compaction receipt and parent/child ledger hashes.",
+      "source_locator": {
+        "rule_id": "CH9-SI-02",
+        "section_id": "STRUCTURE_INTEGRITY",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          349
+        ],
+        "footer_folios": [
+          "000337"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8676,
+          8683
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SI-03",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "External context must not rewrite canonical Structure.",
+      "applicability_trigger": "Canonical Structure identity and separation of non-structural context.",
+      "source_locator": {
+        "rule_id": "CH9-SI-03",
+        "section_id": "STRUCTURE_INTEGRITY",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          349
+        ],
+        "footer_folios": [
+          "000337"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8676,
+          8683
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SI-04",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Structure changes require data correction or replay invalidation evidence.",
+      "applicability_trigger": "Authenticated data-correction or replay-invalidation receipt.",
+      "source_locator": {
+        "rule_id": "CH9-SI-04",
+        "section_id": "STRUCTURE_INTEGRITY",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          349,
+          350
+        ],
+        "footer_folios": [
+          "000337",
+          "000338"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8676,
+          8683
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-SI-05",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Do not assign extreme directional confidence before the last segment terminates.",
+      "applicability_trigger": "Sealed last-segment completion/termination state.",
+      "source_locator": {
+        "rule_id": "CH9-SI-05",
+        "section_id": "STRUCTURE_INTEGRITY",
+        "chapter_relative_pages": "9-8",
+        "physical_pdf_pages": [
+          350
+        ],
+        "footer_folios": [
+          "000338"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8676,
+          8683
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-01",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Mark every Monowave termination.",
+      "applicability_trigger": "Complete sealed Monowave termination ledger.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-01",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-02",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Apply retracement and pre-constructive logic.",
+      "applicability_trigger": "Bound CH3 retracement and pre-constructive receipts.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-02",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-03",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Group and label Structure only from source-bound evidence.",
+      "applicability_trigger": "Exact ordered grouping and label ledger.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-03",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-04",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Classify each candidate as Impulsive or Corrective.",
+      "applicability_trigger": "Bound CH3/CH4 classification receipt.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-04",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-05",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Apply all applicable essential rules.",
+      "applicability_trigger": "Rule-level results and applicable-rule coverage.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-05",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-06",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Apply Progress Labels and conditional rules after prerequisites.",
+      "applicability_trigger": "Bound label and conditional-rule receipts.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-06",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-07",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Apply advanced rules and guidelines independently.",
+      "applicability_trigger": "Bound Chapter 10/11 rule and guidance results.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-07",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-08",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Compact to the source-defined base Structure.",
+      "applicability_trigger": "Verified CH7 compaction map receipt.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-08",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-09",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Assign Complexity from the verified recursive tree.",
+      "applicability_trigger": "Exact CH7 complexity derivation.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-09",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-10",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Recursively reassess the resulting Structure.",
+      "applicability_trigger": "Reassessment run identity and exact upstream result hashes.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-10",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-LOCK-11",
+      "rule_class": "HARD_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-8..9-9",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Repeat B-J until surrounding Structure is stable.",
+      "applicability_trigger": "Immutable reassessment-loop receipt ending in STABLE.",
+      "source_locator": {
+        "rule_id": "CH9-LOCK-11",
+        "section_id": "LOCKING_IN_STRUCTURE",
+        "chapter_relative_pages": "9-8..9-9",
+        "physical_pdf_pages": [
+          350,
+          351
+        ],
+        "footer_folios": [
+          "000338",
+          "000339"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8684,
+          8749
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-01",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Do not guess Progress Labels before the Series ends.",
+      "applicability_trigger": "Bound Series termination and label receipt.",
+      "source_locator": {
+        "rule_id": "CH9-PL-01",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-02",
+      "rule_class": "OBSERVATION",
+      "source_modality": "DESCRIPTIVE_SOURCE_OBSERVATION",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Trend direction may be assessed without assigning a Progress Label.",
+      "applicability_trigger": "This is a source observation/guideline, not a structural gate.",
+      "source_locator": {
+        "rule_id": "CH9-PL-02",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-03",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "At least three or five Structure Labels are required before completing/naming a pattern as specified by the applicable structure.",
+      "applicability_trigger": "Authenticated pattern family and ordered Structure Label ledger.",
+      "source_locator": {
+        "rule_id": "CH9-PL-03",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-04",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Avoid preconceived assumptions about future market behavior.",
+      "applicability_trigger": "Audit of analytical procedure; not a machine-certifiable market rule.",
+      "source_locator": {
+        "rule_id": "CH9-PL-04",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-05",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Combine patterns only when an identifiable Series is complete and source criteria are met.",
+      "applicability_trigger": "Bound complete-series and structure validation receipts.",
+      "source_locator": {
+        "rule_id": "CH9-PL-05",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-06",
+      "rule_class": "GUIDANCE",
+      "source_modality": "NON_NORMATIVE_INTERPRETIVE_GUIDANCE",
+      "gate_effect": "NON_GATING_CONTEXT_ONLY",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Progress Labels are the final descriptive layer, not the starting construction assumption.",
+      "applicability_trigger": "Workflow provenance showing labels assigned after structural analysis.",
+      "source_locator": {
+        "rule_id": "CH9-PL-06",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-07",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Use the compacted base Structure, rather than internal labels, for longer-term representation.",
+      "applicability_trigger": "Verified compaction receipt and longer-term representation identity.",
+      "source_locator": {
+        "rule_id": "CH9-PL-07",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    },
+    {
+      "rule_id": "CH9-PL-08",
+      "rule_class": "CONDITIONAL_RULE",
+      "source_modality": "NORMATIVE_REQUIREMENT_WHEN_TRIGGERED",
+      "gate_effect": "GATING_WHEN_APPLICABLE",
+      "source_page": "9-10",
+      "source_authority": "MASTER_BIBLE_CHAPTER_9_BASIC_NEELY_EXTENSIONS",
+      "statement": "Integrate the base Structure into the larger Series only with source-supported boundaries.",
+      "applicability_trigger": "Bound parent Series and base Structure endpoint linkage.",
+      "source_locator": {
+        "rule_id": "CH9-PL-08",
+        "section_id": "PROGRESS_LABEL_FLEXIBILITY",
+        "chapter_relative_pages": "9-10",
+        "physical_pdf_pages": [
+          351,
+          352
+        ],
+        "footer_folios": [
+          "000339",
+          "000340"
+        ],
+        "figure_references": [],
+        "primary_source_status": "VERIFIED_PDF_CITED",
+        "primary_source_evidence": "PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER_DIRECT_REVIEW",
+        "figure_evidence_status": "NO_FIGURE_DEPENDENCY",
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "secondary_transcription_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+        "secondary_transcription_lines": [
+          8755,
+          8775
+        ],
+        "no_linear_coordinate_conversion": true
+      }
+    }
+  ]
+}

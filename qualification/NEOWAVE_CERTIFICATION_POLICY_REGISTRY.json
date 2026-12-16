@@ -1,0 +1,18 @@
+{
+  "schema": "NEOWAVE_CERTIFICATION_POLICY_REGISTRY_V1",
+  "status": "PENDING_APPROVAL",
+  "market_validation_policy_sha256": null,
+  "approval_reference": null,
+  "approved_by": null,
+  "approved_at": null,
+  "required_controls": [
+    "OUT_OF_SAMPLE_WALK_FORWARD_CUT_OFFS",
+    "PRIMARY_AND_ALTERNATE_BRANCH_SCORING",
+    "TARGET_POINT_ERROR_MEDIAN_AND_P90",
+    "TARGET_ZONE_ACCURACY",
+    "MINIMUM_SCORED_AND_PRICED_BRANCH_COUNTS",
+    "NO_OVERLAPPING_FOLD_LEAKAGE_OR_EXPLICIT_DEPENDENCE_ADJUSTMENT",
+    "TRANSACTION_COST_AND_EXECUTION_MODEL_FOR_PROFITABILITY_CLAIMS"
+  ],
+  "note": "No market-performance policy has been approved for certification. This registry deliberately blocks market-performance certification until an authorized policy hash and approval record are added."
+}

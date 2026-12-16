@@ -1,0 +1,188 @@
+{
+  "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN_WITH_PRIMARY_PDF_PAGE_TEXT_AND_FIGURE_CROSSWALK_REVIEW",
+  "chapter": 2,
+  "title": "General Concepts",
+  "page_range": "2-1..2-24",
+  "elements": {
+    "monowave": {
+      "definition": "The movement of a market starting from a change in price direction until the next change in price direction occurs.",
+      "source_page": "2-2",
+      "figure": "Figure 2-2",
+      "properties": [
+        "Can be of any price and time duration",
+        "Endpoints defined by change in price direction",
+        "Points labeled m and n",
+        "Even if price slows down and speeds up, remains one monowave until price reverses"
+      ]
+    },
+    "why_waves_occur": "Imbalances between buy and sell orders. When demand relative to supply increases, price rises (up-wave). When supply exceeds demand, price falls (down-wave).",
+    "why_important": {
+      "finances": "Overview of economic conditions; can affect financial status",
+      "psychology": "Media alters public; the crowd's belief affects business activity",
+      "patterns": "Correct combinations of monowaves create larger patterns"
+    },
+    "categorization": {
+      "classes": {
+        "impulsions": "Occur in the direction of the trend. If more complex than monowave, composed of five segments.",
+        "corrections": "Occur against the trend. If more complex than monowave, usually three segments (or sideways consolidations)."
+      },
+      "degree": "Broad, hierarchical stratification of waves based on price and time interrelationships. Applied in relative 'levels', not absolute terms."
+    },
+    "labeling": {
+      "structure_labels": {
+        "impulsive": "5",
+        "corrective": "3",
+        "convention": "preceded by colon (e.g., :5, :3)"
+      },
+      "progress_labels": "1,2,3,4,5 for Impulse; a,b,c for Correction. Applied later."
+    },
+    "data_requirements": {
+      "preference": "Cash data (not futures) for cash markets",
+      "figure_per_period": "One figure per time unit (not OHLC bars)",
+      "reasoning": "Bar charts obscure whether the high or low came first",
+      "closing_price_only": "Closing-price-only series are a fallback only when no other data is available; the source warns that closes do not preserve the intraperiod high/low action.",
+      "bar_chart_limitation": "A bar chart presents high and low together and does not expose which extreme came first; the sequence is important to wave analysis.",
+      "cash_data_preference": "Use cash data whenever possible. For a thinly traded local cash vehicle, the source discusses following the cash price in a more heavily traded country and the futures contract in that same country.",
+      "continuous_cash_market_methods": [
+        "One figure per day may use the mean of the real high and low.",
+        "Two figures per day may use two equal session-part means, or the actual high and low in their observed order; the latter is identified as preferable.",
+        "For cash indices, the source describes excluding the first 10–15 minutes before computing the daily real high/low to reduce opening distortion."
+      ],
+      "continuous_24_hour_market": "The source recommends following the cash market during the trading hours of one country rather than stitching together multiple countries/time zones; thin local trading may justify a different country-market pair.",
+      "plotting_method": "Place each figure at the center of its covered time slot, keep slots equally spaced for the selected time unit, and connect successive figures with straight lines.",
+      "market_data_provenance": "The source preference for cash data is not an external proof that cash data were available or selected; runtime instrument provenance records instrument class and source declarations separately."
+    },
+    "chart_requirements": {
+      "minimum": "Normally a minimum of three charts per market: daily, weekly and monthly.",
+      "scale": "Rule of Proportion — see Chapter 3",
+      "implementation_boundary": "The six-timeframe CH2 ingress contract includes daily, weekly and monthly series but does not attest that every presentation/runtime path renders all three charts."
+    },
+    "wave_hierarchy": {
+      "monowave": "simplest",
+      "polywave": "3 or 5 monowaves",
+      "multiwave": "3 or 5 polywaves",
+      "macrowave": "3 or 5 multiwaves; any pattern above multiwave"
+    },
+    "wave_definition": {
+      "definition": "The chapter first describes a simple market price movement as a straight line of any length moving in any direction except parallel to the y-axis; the monowave definition follows on the next body page.",
+      "source_page": "2-1",
+      "physical_pdf_page": 38,
+      "figure": "Figure 2-1",
+      "visual_physical_pdf_page": 39,
+      "source_attestation_status": "VERIFIED_PDF_CITED_AND_FIGURE_CROSSWALKED"
+    }
+  },
+  "figures_referenced": [
+    "2-1",
+    "2-2",
+    "2-3a",
+    "2-3b",
+    "2-4a",
+    "2-4b",
+    "2-4c",
+    "2-4d",
+    "2-5",
+    "2-6",
+    "2-7"
+  ],
+  "verification_items": [
+    "ch02-monowave-definition",
+    "ch02-classes-definitions",
+    "ch02-cash-vs-futures"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    38,
+    61
+  ],
+  "verification_source": "PRIMARY_PDF_PAGE_TEXT_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_RECORDS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+  "chapter_opening_or_index_pages": [
+    37
+  ],
+  "page_mapping_status": "VERIFIED_AGAINST_PINNED_PDF_TEXT_LAYER_AND_VISIBLE_FOOTER",
+  "source_attestation": {
+    "authority": "PINNED_PRIMARY_PDF",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "body_chapter_pages": "2-1..2-24",
+    "physical_pdf_body_pages": [
+      38,
+      61
+    ],
+    "opening_or_contents_pages_excluded_from_body": [
+      37
+    ],
+    "visible_footer_folio_range": [
+      "000026",
+      "000049"
+    ],
+    "page_inventory": "neowave-corpus/ch02_source_page_inventory_3_3_124.csv",
+    "page_inventory_records": 24,
+    "contents_index_recorded_separately": true,
+    "page_text_and_coordinate_status": "VERIFIED_PDF_PAGE_TEXT_AND_COORDINATE",
+    "core_rule_attestation_status": "THREE_EXISTING_CORE_RULE_RECORDS_ATTESTED; THIS IS NOT A CLAIM THAT EVERY CHAPTER SENTENCE HAS A RULE-LEVEL ATTESTATION",
+    "figure_inventory": "neowave-corpus/ch02_figure_inventory_3_3_124.csv",
+    "figure_count": 11,
+    "figure_ids": [
+      "2-1",
+      "2-2",
+      "2-3a",
+      "2-3b",
+      "2-4a",
+      "2-4b",
+      "2-4c",
+      "2-4d",
+      "2-5",
+      "2-6",
+      "2-7"
+    ],
+    "figure_source_attestation_status": "11_FIGURE_CAPTIONS_AND_VISUAL_LOCATORS_CROSSWALKED; VISUAL PRESENCE REVIEWED; FULL_DIAGRAM_SEMANTIC_REVIEW_NOT_CLAIMED",
+    "figure_visual_pages": [
+      39,
+      40,
+      41,
+      50,
+      51,
+      52,
+      58
+    ],
+    "visual_render_hashes": "2x PNG render hashes are recorded per visual page; source page images are not redistributed inside this package",
+    "status": "PAGE_COORDINATES_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_ATTESTATIONS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+    "visual_asset_storage": "SEVEN_PINNED_PDF_PAGE_RENDER_ASSETS_STORED_UNDER_neowave-corpus/source_review_assets; each asset SHA-256 is listed in both inventories",
+    "figure_visual_review_scope": "CAPTION_AND_CORRESPONDING_VISUAL_PRESENCE_REVIEWED; NO_CLAIM_OF_FULL_DIAGRAM_SEMANTIC_REVIEW"
+  },
+  "implementation_status": {
+    "overall": "PARTIAL_IMPLEMENTATION_MAPPED",
+    "authority": "IMPLEMENTATION_STATUS_IS_SEPARATE_FROM_SOURCE_ATTESTATION_AND_DOES_NOT_CHANGE_BOOK_AUTHORITY",
+    "ch2_required_ingress": "IMPLEMENTED; SIX_TIMEFRAME_POLICY_AND_RECEIPT_REPLAY_REQUIRED_BEFORE_PRODUCTION_SDE",
+    "native_one_price_sde": "IMPLEMENTED; NATIVE_TIMESTAMP_PRICE_VECTORS; NO_RAW_OHLC_FALLBACK",
+    "raw_ohlc_range_channel": "IMPLEMENTED_AS_SEPARATE_CONTENT_BOUND_CHANNEL",
+    "instrument_provenance": "IMPLEMENTED_CONTENT_BOUND; PROVIDER_AND_EXCHANGE_AUTHENTICATION_NOT_CLAIMED",
+    "cash_data_preference": "DECLARED_POLICY_ONLY; EXTERNAL_CASH_AVAILABILITY_NOT_AUTHENTICATED",
+    "price_construction_methods": "CONFIGURABLE_OPERATIONAL_METHODS; NOT_ATTESTED_AS_VERBATIM_TEXTBOOK_FORMULAE",
+    "chart_presentation": "NOT_CERTIFIED_BY_THE_CH2_INGRESS_CONTRACT",
+    "minimum_three_chart_presentation": "NOT_GUARANTEED_BY_INGRESS_ALONE",
+    "rule_implementation_completeness": "NOT_INFERRED_FROM_SOURCE_ATTESTATION_OR_FIGURE_PRESENCE",
+    "figure_implementation_status": "NOT_ASSESSED_BY_FIGURE_SOURCE_ATTESTATION; SEE_SEPARATE_IMPLEMENTATION_STATUS_FIELDS"
+  },
+  "semantic_regression_coverage": {
+    "suite": "tests/test_neowave_ch2_semantic_regression.py",
+    "suite_scope": "SOURCE_SEMANTIC_REGRESSION_OF_IMPLEMENTED_CH2_BEHAVIOUR; NOT_A_NEW_SOURCE_ATTESTATION; NOT_FULL_CHAPTER_RULE_PARITY",
+    "requirements_matrix": "CH2_SOURCE_TO_TEST_MATRIX.csv; 12_CH2_SEMANTIC_REQUIREMENTS; EVERY_REQUIREMENT_HAS_EXACT_TEST_SELECTOR",
+    "data_construction_alternatives": [
+      "SINGLE_AVAILABLE_CASH_QUOTE_AS_ONE_DIRECT_PRICE_PER_DECLARED_UNIT",
+      "CONTINUOUS_CASH_DAILY_REAL_HIGH_LOW_MIDPOINT_NOT_CLOSE",
+      "TWO_EQUAL_CONTIGUOUS_SUBPERIODS_EACH_EMIT_A_SEPARATE_HIGH_LOW_MIDPOINT_AT_THAT_SUBPERIOD_CENTER",
+      "ACTUAL_DAILY_HIGH_AND_LOW_EMIT_TWO_POINTS_AT_OBSERVED_TIMESTAMPS_IN_CHRONOLOGICAL_ORDER; SOURCE_IDENTIFIES_THIS_AS_THE_BEST_TWO_POINT_APPROACH"
+    ],
+    "opening_window": "CASH_INDEX_FIRST_10_OR_15_MINUTES_EXCLUDED_BEFORE_RECOMPUTING_RETAINED_SESSION_HIGH_LOW; EXACT_10_AND_15_MINUTE_POLICIES_TESTED; SESSION_COVERAGE_AND_BAR_BOUNDARIES_REPLAYED",
+    "timestamp_and_session_integrity": "EACH_POINT_TIME_PLACEMENT_TESTED_AT_COVERED_SLOT_CENTER_WHERE_POLICY_IS_UNIT_MIDPOINT; DUPLICATE_UTC_INSTANTS_REJECTED_AFTER_TIMEZONE_NORMALIZATION_AS_IMPLEMENTATION_INTEGRITY_POLICY_NOT_EXPLICIT_SOURCE_RULE; DECLARED_SESSION_UNITS_REMAIN_DISTINCT; 24H_SERIES_CANNOT_STITCH_MULTIPLE_COUNTRIES",
+    "degree": "RELATIVE_PRICE_TIME_HIERARCHY; ABSOLUTE_DURATION_OR_PRICE_MAGNITUDE_DOES_NOT_INFER_DEGREE; CURRENT_CERTIFIER_REQUIRES_EXPLICIT_CHILD_DEGREE_METADATA",
+    "label_timing": "STRUCTURE_LABELS(:3/:5)_DISTINCT_FROM_PROGRESS_LABELS; IMPULSE_POSITIONS_1_TO_5; CORRECTIVE_POSITION_LETTERS_A_B_C_D_E_X_AS_APPLICABLE; EACH_PROGRESS_LABEL_ATTACHED_TO_TERMINATION_OF_ITS_COMPLETED_SEGMENT; LEFT_TO_RIGHT_SEQUENCE; WAVE_2_CANNOT_BE_MARKED_BEFORE_WAVE_1_COMPLETES; FINAL_GATE_AND_PRIOR_GATES_REQUIRED",
+    "implementation_boundaries": "TWO_POINT_ALTERNATIVES_NOW_EMIT_TWO_POINTS_WITH_INDEPENDENT_TIMESTAMPS_AND_SOURCE_CONTRIBUTORS; CONFIGURABLE_METHODS_ARE_NOT_CLAIMED_AS_VERBATIM_TEXTBOOK_FORMULAE; CASH_SOURCE_AUTHENTICATION_NOT_CLAIMED; 10_AND_15_MINUTES_ARE_EXPLICIT_SUPPORTED_OPENING_WINDOW_OPTIONS; SOURCE_ATTESTATION_STATUS_UNCHANGED; IMPLEMENTATION_STATUS_REMAINS_PARTIAL",
+    "authority": "TESTS_DO_NOT_GRANT_PROVIDER_AUTHENTICATION; CANONICAL_SELECTION_NONE; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE",
+    "case_count": 18
+  }
+}

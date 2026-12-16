@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH3_NEUTRALITY_MEASURED_EVIDENCE_1_0",
+  "type": "object",
+  "required": [
+    "schema",
+    "evidence_kind",
+    "status",
+    "reason",
+    "source_locator",
+    "source_pdf_sha256",
+    "measurement_method",
+    "timeframe",
+    "candidate_id",
+    "candidate_identity_sha256",
+    "start_index",
+    "end_index",
+    "direction",
+    "origin_price",
+    "terminal_price",
+    "price_scale_px_per_unit",
+    "time_scale_px_per_time_unit",
+    "chart_id",
+    "chart_artifact_sha256",
+    "render_receipt_sha256",
+    "chart_calibration_sha256",
+    "ch2_receipt_sha256",
+    "ch2_series_sha256",
+    "ch2_raw_dataset_sha256",
+    "instrument_provenance_sha256",
+    "sde_ledger_sha256",
+    "measured_points",
+    "measurement_sha256",
+    "provider_authenticated",
+    "canonical_selection",
+    "certification_authority",
+    "final_lock_permitted",
+    "structural_mutation_allowed"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH3_NEUTRALITY_MEASURED_EVIDENCE_1_0"
+    },
+    "evidence_kind": {
+      "const": "MEASURED_RULE_OF_NEUTRALITY_CHART_GEOMETRY"
+    },
+    "status": {
+      "enum": [
+        "CONSIDER_NEUTRALITY",
+        "DO_NOT_CONSIDER_NEUTRALITY",
+        "UNKNOWN"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "source_locator": {
+      "type": "string"
+    },
+    "source_pdf_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "measurement_method": {
+      "const": "REPLAYED_CH2_POINT_PATH_WITH_EXPLICIT_CHART_CALIBRATION"
+    },
+    "timeframe": {
+      "enum": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ]
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_identity_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "start_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "end_index": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "direction": {
+      "enum": [
+        "UP",
+        "DOWN",
+        "FLAT"
+      ]
+    },
+    "origin_price": {
+      "type": "number"
+    },
+    "terminal_price": {
+      "type": "number"
+    },
+    "price_scale_px_per_unit": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "time_scale_px_per_time_unit": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "chart_id": {
+      "type": "string"
+    },
+    "chart_artifact_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "render_receipt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "chart_calibration_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "ch2_receipt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "ch2_series_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "ch2_raw_dataset_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "instrument_provenance_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "sde_ledger_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "measured_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "point_index",
+          "point_sha256",
+          "source_contributors",
+          "timestamp",
+          "price",
+          "horizontal_displacement_px",
+          "source_angle_degrees",
+          "source_reference_axis",
+          "relation"
+        ],
+        "properties": {
+          "point_index": {
+            "type": "integer"
+          },
+          "point_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_contributors": {
+            "type": "array"
+          },
+          "timestamp": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "horizontal_displacement_px": {
+            "type": "number"
+          },
+          "source_angle_degrees": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "source_reference_axis": {
+            "enum": [
+              "TIME_AXIS",
+              "PRICE_AXIS"
+            ]
+          },
+          "relation": {
+            "enum": [
+              "CONSIDER",
+              "DO_NOT_CONSIDER",
+              "OUTSIDE_DIRECTIONAL_QUADRANT"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "measurement_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provider_authenticated": {
+      "const": false
+    },
+    "canonical_selection": {
+      "const": null
+    },
+    "certification_authority": {
+      "const": "NONE"
+    },
+    "final_lock_permitted": {
+      "const": false
+    },
+    "structural_mutation_allowed": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

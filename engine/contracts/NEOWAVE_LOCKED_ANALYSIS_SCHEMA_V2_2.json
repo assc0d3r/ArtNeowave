@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.openai.example/neowave/locked-analysis-v2-2.schema.json",
+  "title": "NEoWave Locked Analysis Schema V2.2 — Autonomous Market Data",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engine",
+    "instrument",
+    "analysis_cutoff",
+    "source_manifest",
+    "completed_bar_manifest",
+    "market_snapshot",
+    "scenario_registry",
+    "rule_ledger",
+    "level_state_machine",
+    "next_evidence",
+    "participation_evidence",
+    "confidence_card",
+    "forecast_record",
+    "versioning",
+    "validation",
+    "lock",
+    "data_acquisition",
+    "chart_generation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.2"
+    },
+    "engine": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "rule_profile",
+        "schema_version",
+        "operational_policies"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "rule_profile": {
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "2.2"
+        },
+        "rule_engine_hash": {
+          "type": "string"
+        },
+        "operational_policies": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "instrument": {
+      "type": "object",
+      "required": [
+        "symbol",
+        "company",
+        "exchange",
+        "currency"
+      ]
+    },
+    "analysis_cutoff": {
+      "type": "string"
+    },
+    "source_manifest": {
+      "type": "object",
+      "required": [
+        "canonical_sources",
+        "derived_sources",
+        "visual_sources",
+        "source_bundle_hash"
+      ]
+    },
+    "completed_bar_manifest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "timeframe_id",
+          "last_completed_bar",
+          "developing_bar_excluded"
+        ]
+      }
+    },
+    "market_snapshot": {
+      "type": "object",
+      "required": [
+        "canonical_daily",
+        "canonical_weekly",
+        "intraday_reconciliation"
+      ]
+    },
+    "scenario_registry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rank",
+          "classification",
+          "label",
+          "pattern_family",
+          "lifecycle",
+          "direction",
+          "confidence",
+          "promotion_conditions",
+          "rejection_conditions",
+          "endpoints",
+          "rule_refs"
+        ]
+      }
+    },
+    "rule_ledger": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "rule_id",
+          "family",
+          "status",
+          "result",
+          "scenario_id",
+          "evidence",
+          "consequence"
+        ]
+      }
+    },
+    "level_state_machine": {
+      "type": "object",
+      "required": [
+        "current_state",
+        "levels",
+        "transitions"
+      ]
+    },
+    "next_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "priority",
+          "event",
+          "timeframe",
+          "operator",
+          "threshold",
+          "effect"
+        ]
+      }
+    },
+    "confidence_card": {
+      "type": "object",
+      "required": [
+        "structural_interpretation",
+        "evidence_completeness",
+        "data_confidence",
+        "forecast_confidence",
+        "empirical_accuracy"
+      ]
+    },
+    "forecast_record": {
+      "type": "object",
+      "required": [
+        "frozen_at",
+        "forecast_id",
+        "scenario_id",
+        "projections",
+        "outcome_status"
+      ]
+    },
+    "versioning": {
+      "type": "object",
+      "required": [
+        "previous_lock_id",
+        "change_log",
+        "supersedes"
+      ]
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "analysis_validation",
+        "decision_map_validation",
+        "schema_validation",
+        "warnings"
+      ]
+    },
+    "lock": {
+      "type": "object",
+      "required": [
+        "hash_algorithm",
+        "schema_hash",
+        "source_bundle_hash",
+        "rule_engine_hash",
+        "payload_hash",
+        "current_lock_id"
+      ]
+    },
+    "participation_evidence": {
+      "type": "object",
+      "required": [
+        "status",
+        "role",
+        "structural_mutation_allowed"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "AVAILABLE",
+            "NOT_AVAILABLE",
+            "INSUFFICIENT_DATA"
+          ]
+        },
+        "role": {
+          "const": "SUPPORTING_EVIDENCE_ONLY"
+        },
+        "structural_mutation_allowed": {
+          "const": false
+        },
+        "metrics": {
+          "type": "object"
+        },
+        "classification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "participation_confirmation_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "divergence_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data_quality": {
+          "type": "object"
+        },
+        "delta": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "data_acquisition": {
+      "type": "object",
+      "required": [
+        "engine",
+        "engine_version",
+        "manual_ohlc_upload_required",
+        "manual_chart_upload_required",
+        "cache",
+        "timeframe_coverage",
+        "retention_limited",
+        "source_events"
+      ],
+      "properties": {
+        "engine": {
+          "const": "$NEOWAVE_AUTONOMOUS_INPUT_V10"
+        },
+        "engine_version": {
+          "type": "string"
+        },
+        "manual_ohlc_upload_required": {
+          "type": "boolean"
+        },
+        "manual_chart_upload_required": {
+          "type": "boolean"
+        },
+        "cache": {
+          "type": "object"
+        },
+        "timeframe_coverage": {
+          "type": "object"
+        },
+        "retention_limited": {
+          "type": "boolean"
+        },
+        "source_events": {
+          "type": "array"
+        },
+        "manual_sources_used": {
+          "type": "array"
+        },
+        "warnings": {
+          "type": "array"
+        }
+      },
+      "additionalProperties": true
+    },
+    "chart_generation": {
+      "type": "object",
+      "required": [
+        "source",
+        "manual_chart_required",
+        "generated_charts"
+      ],
+      "properties": {
+        "source": {
+          "const": "CANONICAL_OHLC"
+        },
+        "manual_chart_required": {
+          "type": "boolean"
+        },
+        "generated_charts": {
+          "type": "array"
+        },
+        "visual_reconciliation_sources": {
+          "type": "array"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

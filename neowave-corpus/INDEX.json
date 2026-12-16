@@ -1,0 +1,653 @@
+{
+  "chapter11_authorization": {
+    "ch9_recursive_consumption": "EXCLUDED_FROM_STEP_G_CERTIFICATION_EVIDENCE",
+    "execution": "REQUIRED; PRESERVED_IN_SEQUENCE",
+    "file": "ch11_authorization_decision_1_0.json",
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false,
+    "schema": "CH11_AUTHORIZATION_DECISION_1_0",
+    "status": "DIAGNOSTIC_ONLY"
+  },
+  "chapter11_numeric_page_semantics": {
+    "authorization": "DIAGNOSTIC_ONLY; NON_GATING; AGGREGATE_PASS_FALSE; CERTIFICATION_NONE; FINAL_LOCK_FALSE",
+    "corpus_mirror": "neowave-corpus/ch11_source_numeric_page_semantics_1_1.json",
+    "corpus_schema": "neowave-corpus/CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_1_1.schema.json",
+    "engine_version": "CH11-APL-1.7-RULE-BY-RULE-TEST-CONTRACT-DIAGNOSTIC-ONLY",
+    "footer_folios": [
+      "000362",
+      "000410"
+    ],
+    "inline_decimal_comparison_expressions": 19,
+    "literal_decimal_comparators": {
+      "call_sites": 46,
+      "rule_ids": 43
+    },
+    "locator_scope": "SECTION_PAGE_TEXT_OR_FIGURE_REGION_NOT_RULE_PARAGRAPH_ATTESTATION",
+    "matrix_record_count": 67,
+    "matrix_record_types": {
+      "HELPER_DECIMAL_COMPARATOR": 43,
+      "INLINE_DECIMAL_EXPRESSION": 19,
+      "NONLITERAL_SOURCE_NUMERIC_SEMANTIC": 5
+    },
+    "pdf_page_indices_zero_based": [
+      373,
+      421
+    ],
+    "physical_pdf_pages": [
+      374,
+      422
+    ],
+    "policy": "qualification/CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_1_1_POLICY.json",
+    "policy_sha256": "0f06ef78d7aaf329d6ede4285b2dda777c267d3223216cf6a7192ee6086ab75f",
+    "printed_pages": [
+      "11-1",
+      "11-49"
+    ],
+    "schema": "schemas/CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_1_1.schema.json",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "source_to_test_matrix": "NEOWAVE_CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_SOURCE_TO_TEST_MATRIX_1.1.csv",
+    "timestamp_semantics": "RFC3339_WITH_EXPLICIT_OFFSET; UTC_NORMALIZED; STRICT_CHRONOLOGY; EXACT_DECIMAL_SECONDS"
+  },
+  "chapter11_rule_by_rule_suite": {
+    "actual_ch9_step_g_six_state_exclusion": true,
+    "actual_fullstack_gate_tests": 4,
+    "authorization": "DIAGNOSTIC_ONLY; NO_CERTIFICATION_EVIDENCE; NO_FINAL_LOCK_GRANT_OR_VETO; NO_STRUCTURAL_MUTATION",
+    "coverage_limit": "ONE INDEPENDENT EXPECTED-RESULT AND MODALITY ORACLE PER RULE; NOT EXHAUSTIVE INPUT DOMAIN OR FULL RULE-CONJUNCTION PROOF",
+    "engine_version": "CH11-APL-1.7-RULE-BY-RULE-TEST-CONTRACT-DIAGNOSTIC-ONLY",
+    "family_branches": 56,
+    "fixture_count": 40,
+    "fixtures": "tests/fixtures/NEOWAVE_CH11_RULE_BY_RULE_INDEPENDENT_FIXTURES_1.0.json",
+    "fullstack_matrix": "NEOWAVE_CH11_FULLSTACK_GATE_TEST_MATRIX_1.0.csv",
+    "independent_expected_result_oracles": 9,
+    "mutants_created": 9,
+    "mutants_killed": 9,
+    "mutants_survived": 0,
+    "mutation_matrix": "NEOWAVE_CH11_MUTATION_TEST_MATRIX_1.0.csv",
+    "non_gating_result_classes": [
+      "GUIDANCE_ONLY",
+      "OBSERVATION_ONLY"
+    ],
+    "registered_rule_ids": 200,
+    "rule_fixture_emission_coverage": 200,
+    "rule_matrix": "NEOWAVE_CH11_RULE_BY_RULE_TEST_MATRIX_1.0.csv",
+    "six_outcome_states": [
+      "PASS",
+      "FAIL",
+      "PENDING",
+      "UNTESTABLE",
+      "NOT_APPLICABLE",
+      "BLOCKED"
+    ],
+    "suite": "qualification/CH11_RULE_BY_RULE_TEST_SUITE_1_0.json",
+    "suite_id": "CH11-RULE-BY-RULE-ADVERSARIAL-SUITE-1.0",
+    "test_module": "tests/test_neowave_ch11_independent_predicate_oracles.py",
+    "version": "1.0",
+    "independent_oracles": "qualification/CH11_INDEPENDENT_PREDICATE_ORACLES_1_0.json",
+    "independent_oracle_count": 200,
+    "new_independent_predicate_oracles": 191,
+    "predicate_mutants_created": 200,
+    "predicate_mutants_killed": 200,
+    "predicate_mutants_survived": 0,
+    "comparator_input_or_operator_mutants": 90,
+    "result_or_modality_containment_mutants": 110
+  },
+  "chapter11_source_family_rules": {
+    "authorization": "DIAGNOSTIC_ONLY; NON_GATING; NO_CH9_CERTIFICATION_CONSUMPTION; NO_FINAL_LOCK_GRANT_OR_VETO; NO_CERTIFICATION; NO_STRUCTURAL_MUTATION",
+    "branch_count": 56,
+    "branch_rule_mapping_count": 224,
+    "corpus_mirror": "neowave-corpus/ch11_source_family_rules_1_1.json",
+    "coverage": "PARTIAL_SOURCE_RULE_IMPLEMENTATION; SECTION_PAGE_CROSSWALK_NOT_VERBATIM_RULE_ATTESTATION",
+    "engine": "engine/milestone3/NEOWAVE_CH11_ADVANCED_PROGRESS_LABEL_ENGINE_V1.py",
+    "engine_version": "CH11-APL-1.7-RULE-BY-RULE-TEST-CONTRACT-DIAGNOSTIC-ONLY",
+    "policy": "qualification/CH11_SOURCE_FAMILY_RULES_1_1_POLICY.json",
+    "policy_sha256": "e03964007d44e422e76e657ff0501764348379b09ecc0c9bfe11f23aa5948c1b",
+    "schema": "schemas/CH11_SOURCE_FAMILY_RULES_1_1.schema.json",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "source_to_test_matrix": "NEOWAVE_CH11_SOURCE_FAMILY_RULES_SOURCE_TO_TEST_MATRIX_1.1.csv",
+    "unique_rule_id_count": 200
+  },
+  "chapter3_source_parity_registry": {
+    "file": "ch03_source_parity_registry.json",
+    "known_implementation_parity_incomplete": false,
+    "physical_pdf_pages": [
+      62,
+      169
+    ],
+    "printed_pages": "3-1..3-108",
+    "status": "CH3_SOURCE_PARITY_COMPLETE_WITH_EXPLICIT_SOURCE_VARIANTS_AND_DOWNSTREAM_HANDOFFS"
+  },
+  "chapter6_source_parity": {
+    "chapter_pages": "6-1..6-7",
+    "exact_codeable_test_mappings": 40,
+    "figures_visually_reviewed": [
+      "Figure 6-1",
+      "Figure 6-2",
+      "Figure 6-3"
+    ],
+    "file": "ch06_source_page_inventory_3_3_85.csv",
+    "obligation_count": 44,
+    "physical_pdf_pages": [
+      253,
+      259
+    ],
+    "source_to_test_matrix": "ch06_source_to_test_matrix_3_3_85.csv",
+    "status": "CH6_SOURCE_CLAUSE_PARITY_COMPLETE_WITH_EXPLICIT_CONTEXTUAL_AND_EXTERNAL_EVIDENCE_HOLDS"
+  },
+  "chapter7_compaction_map": {
+    "authority": "MAP_ONLY; NO_COMPACTION_ACTION; NO_CANONICAL_SELECTION; NO_STRUCTURAL_MUTATION",
+    "figure_pages": {
+      "figures": [
+        "Figure 7-1",
+        "Figure 7-2"
+      ],
+      "physical_pdf_page": 263,
+      "printed_page": "7-3"
+    },
+    "file": "ch07_conclusions.json",
+    "map_rules": 6,
+    "physical_pdf_page": 262,
+    "precedence": "X_WAVE_RULE_F_OVERRIDES_A_TO_E",
+    "printed_page": "7-2",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "source_to_test_matrix": "ch07_compaction_map_source_to_test.csv",
+    "status": "SOURCE_DEFINED_A_TO_F_MAP_IMPLEMENTED_AND_TESTED; IDENTITY_BOUND; NON_GATING"
+  },
+  "chapter7_degree_title_symbol_registry": {
+    "compaction_degree_increment": "ONE_RUNG_ABOVE_HIGHEST_PRE_COMPACTION_DEGREE_TITLE_EVERY_COMPACTION",
+    "corrective_symbol_positions": 3,
+    "direct_degree_tests": 58,
+    "human_verified": false,
+    "impulsive_symbol_positions": 5,
+    "position_order_check": "FIVE_IMPULSIVE_1_TO_5; THREE_CORRECTIVE_A_TO_C; UNSUPPORTED_POSITIONS_REMAIN_UNTESTABLE",
+    "same_degree_checks": [
+      "EXPLICIT_SOURCE_BOUND_DEGREE_TITLE",
+      "EVERY_ADJACENT_PAIR_PRICE_OR_TIME_RATIO_GE_1_3",
+      "SAME_OR_ADJACENT_RECURSIVE_COMPLEXITY",
+      "TRIPLE_COMBINATION_CENTER_VS_SURROUNDING_X_EXCEPTION"
+    ],
+    "same_degree_evidence": "EXACT_TITLE_ASSIGNMENT_AND_HASH; CH3_MEASURED_PRICE_TIME; RECURSIVE_COMPLEXITY; TRIPLE_COMBINATION_X_EXCEPTION",
+    "schema": "NEOWAVE_CH7_DEGREE_TITLE_SYMBOL_REGISTRY_V3",
+    "source": "ch07_conclusions.json#elements.more_on_degree; title hierarchy chapter-relative 7-20 physical PDF 280; symbolizing explanation 7-21 physical PDF 281; Figure 7-8 symbol table 7-22 physical PDF 282; Same-Degree review 7-22..7-23 physical PDF 282..283",
+    "source_obligations": 22,
+    "source_page_inventory": "ch07_source_page_inventory_3_3_92.csv",
+    "source_to_test_matrix": "ch07_degree_title_symbol_source_to_test.csv",
+    "status": "SOURCE_TRANSCRIBED_AND_EXECUTABLE_REGISTRY_WITH_SAME_DEGREE_EVIDENCE_CHECKS",
+    "symbol_figure_order": "LARGEST_TO_SMALLEST",
+    "symbol_sequence_count": 22,
+    "title_count": 11,
+    "title_hierarchy_order": "SMALLEST_TO_LARGEST"
+  },
+  "chapter7_source_page_map": {
+    "chapter_relative_pages": "7-1..7-26",
+    "document_footer_folios": [
+      "000249",
+      "000274"
+    ],
+    "file": "ch07_conclusions.json#source_page_map",
+    "human_verified": false,
+    "page_inventory": "ch07_source_page_inventory_3_3_92.csv",
+    "physical_pdf_pages": [
+      261,
+      286
+    ],
+    "status": "PHYSICAL_RELATIVE_AND_FOOTER_COORDINATES_SEPARATED; 26_PAGES_RENDERED; 15_FULL_PAGE_IMAGE_READ; 11_CONTACT_SHEET_SPOT_CHECK",
+    "toc_and_interior_cross_reference_mismatches": "RECORDED_SEPARATELY; DOES_NOT_OVERRIDE_DIRECT_BODY_PAGE_LOCATORS"
+  },
+  "chapter9_rule_level_reporting": {
+    "authority": "PRESENTATION_ONLY; DOES_NOT_AUTHENTICATE_OR_REPAIR_EVIDENCE; FINAL_LOCK_FALSE",
+    "completeness": "EXPECTED_VS_REPORTED_IDS; MISSING_DUPLICATE_AND_MALFORMED_ROWS_EXPLICIT; NO_SYNTHETIC_OUTCOMES",
+    "manifest_binding": "NEOWAVE_PINE_RENDER_MANIFEST.json#chapter9_rule_level_report.sha256",
+    "per_rule_fields": [
+      "rule_class",
+      "source_modality",
+      "applicability",
+      "status",
+      "gate_effect",
+      "reason",
+      "measured_evidence",
+      "evidence_lineage",
+      "source_locator",
+      "source_locator_sha256"
+    ],
+    "policy": "ch09_rule_level_reporting_policy_1_0.json",
+    "registered_rule_count": 61,
+    "report_output": "CH9_RULE_LEVEL_REPORT.json",
+    "schema": "CH9_RULE_LEVEL_REPORT_1_0",
+    "schema_file": "ch09_rule_level_report_schema_1_0.json",
+    "source_to_test_matrix": "ch09_rule_level_report_source_to_test_matrix_3_3_109.csv",
+    "source_to_test_obligation_count": 19,
+    "status_vocabulary": [
+      "PASS",
+      "PENDING",
+      "UNTESTABLE",
+      "NOT_APPLICABLE",
+      "FAIL",
+      "BLOCKED"
+    ]
+  },
+  "chapter9_source_page_crosswalk": {
+    "atomic_rule_count": 61,
+    "chapter_relative_pages": "9-1..9-10",
+    "figure_visual_attestation": false,
+    "footer_folios": [
+      "000323",
+      "000340"
+    ],
+    "page_inventory_count": 18,
+    "page_reviewed_physical_pages": [
+      337,
+      339,
+      341,
+      343,
+      345,
+      350,
+      351
+    ],
+    "physical_pdf_pages": [
+      335,
+      352
+    ],
+    "release": "3.3.107-CH9-SOURCE-PAGE-CROSSWALK",
+    "secondary_figure_source_role": "PARALLEL_TEXT_CROSSCHECK_ONLY",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "source_to_test_matrix": "neowave-corpus/ch09_rule_by_rule_source_to_test_matrix_3_3_107.csv",
+    "text_layer_reviewed_physical_pages": [
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352
+    ]
+  },
+  "chapters": [
+    {
+      "chapter_opening_or_index_pages": [
+        11,
+        12
+      ],
+      "coordinate_note": "Chapter body begins at physical page 13; physical pages 11-12 are opening/index material.",
+      "file": "ch01_introduction.json",
+      "n": 1,
+      "pages": "1-1..1-24",
+      "physical_pdf_pages": [
+        13,
+        36
+      ],
+      "title": "Introduction",
+      "section_inventory_file": "ch01_section_inventory_1_1.json",
+      "section_inventory_entries": 45,
+      "doctrine_decomposition_file": "ch01_doctrine_atomic_records_1_0.json",
+      "atomic_doctrine_claims": 22,
+      "source_attestation_registry_records": 67,
+      "implementation_status": "NOT_ASSESSED"
+    },
+    {
+      "chapter_opening_or_index_pages": [
+        37
+      ],
+      "coordinate_note": "Chapter body begins at physical page 38; physical page 37 is chapter contents/index material.",
+      "file": "ch02_general_concepts.json",
+      "n": 2,
+      "pages": "2-1..2-24",
+      "physical_pdf_pages": [
+        38,
+        61
+      ],
+      "title": "General Concepts",
+      "figure_inventory": "ch02_figure_inventory_3_3_124.csv",
+      "source_page_inventory": "ch02_source_page_inventory_3_3_124.csv",
+      "figure_count": 11,
+      "source_attestation_status": "PAGE_COORDINATES_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_ATTESTATIONS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+      "implementation_status": "PARTIAL_IMPLEMENTATION_MAPPED; CH2_INGRESS_AND_NATIVE_SDE_PATHS_IMPLEMENTED; PER-CLAUSE_COMPLETENESS_NOT_IMPLIED"
+    },
+    {
+      "file": "ch03_preliminary_analysis.json",
+      "n": 3,
+      "pages": "3-1..3-108",
+      "physical_pdf_pages": [
+        62,
+        169
+      ],
+      "title": "Preliminary Analysis"
+    },
+    {
+      "chapter_opening_or_index_pages": [
+        170,
+        171
+      ],
+      "coordinate_note": "Body section 4-1 starts physical PDF page 172; physical pages 170-171 are chapter index/opening material and are not body pages 4-1/4-2.",
+      "file": "ch04_intermediary_observations.json",
+      "n": 4,
+      "pages": "4-1..4-12",
+      "physical_pdf_pages": [
+        172,
+        183
+      ],
+      "title": "Intermediary Observations"
+    },
+    {
+      "file": "ch05_central_considerations.json",
+      "n": 5,
+      "pages": "5-1..5-67",
+      "physical_pdf_pages": [
+        184,
+        250
+      ],
+      "title": "Central Considerations"
+    },
+    {
+      "chapter_opening_or_index_pages": [
+        251,
+        252
+      ],
+      "coordinate_note": "Body section 6-1 starts physical PDF page 253; physical pages 251-252 are chapter opening/index material.",
+      "file": "ch06_post_constructive.json",
+      "n": 6,
+      "pages": "6-1..6-7",
+      "physical_pdf_pages": [
+        253,
+        259
+      ],
+      "title": "Post-Constructive Rules of Logic"
+    },
+    {
+      "file": "ch07_conclusions.json",
+      "n": 7,
+      "pages": "7-1..7-26",
+      "physical_pdf_pages": [
+        261,
+        286
+      ],
+      "title": "Conclusions"
+    },
+    {
+      "document_footer_folios": [
+        "000275",
+        "000322"
+      ],
+      "file": "ch08_complex_polywaves.json",
+      "n": 8,
+      "page_crosswalk": "neowave-corpus/ch08_source_page_inventory_3_3_99.csv; direct internal references only",
+      "page_mapping_status": "NO_COMPLETE_CHAPTER_RELATIVE_CROSSWALK; DIRECT_INTERNAL_REFERENCES_ONLY; 8-15_UNRESOLVED; 8-27_CONFLICT",
+      "pages": null,
+      "physical_pdf_pages": [
+        287,
+        334
+      ],
+      "registry": "59 records; 43 core rule attestations + 14 page-source attestations + 2 page-reference review records",
+      "title": "Construction of Complex Polywaves, Multiwaves, etc."
+    },
+    {
+      "coordinate_policy": "CHAPTER_RELATIVE_PHYSICAL_PDF_AND_FOOTER_COORDINATES_RECORDED_SEPARATELY; NO_LINEAR_CONVERSION",
+      "document_footer_folios": [
+        "000323",
+        "000340"
+      ],
+      "file": "ch09_basic_extensions.json",
+      "n": 9,
+      "pages": "9-1..9-10",
+      "physical_pdf_pages": [
+        335,
+        352
+      ],
+      "title": "Basic Neely Extensions"
+    },
+    {
+      "file": "ch10_advanced_logic.json",
+      "n": 10,
+      "pages": "10-1..10-19",
+      "physical_pdf_pages": [
+        353,
+        371
+      ],
+      "title": "Advanced Logic Rules"
+    },
+    {
+      "chapter_opening_or_index_pages": [
+        372,
+        373
+      ],
+      "coordinate_note": "Chapter body begins at physical PDF page 374; physical pages 372-373 are opening/index contents and are not body pages 11-1/11-2.",
+      "file": "ch11_progress_labels.json",
+      "n": 11,
+      "pages": "11-1..11-49",
+      "physical_pdf_pages": [
+        374,
+        422
+      ],
+      "title": "Advanced Progress Label Application"
+    },
+    {
+      "file": "ch12_advanced_extensions.json",
+      "n": 12,
+      "pages": "12-1..12-76",
+      "physical_pdf_pages": [
+        423,
+        498
+      ],
+      "title": "Advanced Neely Extensions"
+    }
+  ],
+  "human_verified": false,
+  "metadata": {
+    "authors": [
+      "Glenn Neely",
+      "Eric Hall"
+    ],
+    "chapter8_page_source_attestation_count": 9,
+    "chapter8_page_source_attestation_groups": 9,
+    "chapter8_visual_full_page_image_assets": 14,
+    "chapter9_adversarial_test_case_count": 16,
+    "chapter9_atomic_rule_attestation_count": 61,
+    "chapter9_fullstack_gate_test_count": 3,
+    "chapter9_independent_fixture_authority": "TEST_ONLY_SYNTHETIC; PROVIDER_AUTHENTICATION_NOT_PERFORMED; INDEPENDENT_MARKET_ADJUDICATION_NOT_PERFORMED; FINAL_LOCK_FALSE",
+    "chapter9_independent_synthetic_fixture_count": 3,
+    "chapter9_physical_page_inventory_count": 18,
+    "chapter9_validation_release": "3.3.108-CH9-ADVERSARIAL-INDEPENDENT-FULLSTACK",
+    "chapter9_visual_figure_attestation": false,
+    "edition": "Version 2.0 / revised April 1990",
+    "extraction_status": "PDF_TEXT_LAYER_PLUS_VISUAL_SPOT_CHECK",
+    "generated": "2026-10-07",
+    "human_attested_rule_items": 43,
+    "human_verified": false,
+    "isbn": "0-930233-44-1",
+    "page_source_attestation_count": 14,
+    "page_source_reference_review_count": 2,
+    "publisher": "Windsor Books for the Elliott Wave Institute",
+    "rule_attestation_count": 104,
+    "rule_attestation_status": "104_RULE_ATTESTATIONS_INCLUDING_61_CH9_ATOMIC_ROWS; 14_PAGE_SOURCE_ATTESTATIONS; 2_REFERENCE_REVIEW_RECORDS; CH9_18_PAGE_INVENTORY_AND_RULE_MATRIX",
+    "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+    "source_key": "neely_1990_v2",
+    "source_locator_type": "USER_UPLOADED_PDF",
+    "source_page_coordinate_policy": "PHYSICAL_PDF_1_BASED; FOOTER_EXTRACTED_FROM_PINNED_PDF; CHAPTER_RELATIVE_PAGE_ONLY_FROM_DIRECT_INTERNAL_CROSS_REFERENCE; NO_LINEAR_PHYSICAL_PAGE_OFFSET; UNRESOLVED_AND_CONFLICTING_CITATIONS_RETAINED",
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+    "supersedes_sha256": "fbeefbe6070b32bcd896486b583f5a4aa890be12e7cb9b72bbe8c7f449f96eb4",
+    "title": "Mastering Elliott Wave",
+    "verification_registry_count": 131,
+    "verification_registry_status": "COMPLETED_131_RECORDS; 104_RULE_ATTESTATIONS; 14_PAGE_SOURCE_ATTESTATIONS; 2_PAGE_REFERENCE_ISSUES; 11_CH2_FIGURE_VISUAL_ATTESTATIONS; 129_VERIFIED; 1_UNRESOLVED; 1_CONFLICT; IMPLEMENTATION_STATUS_SEPARATE",
+    "verified_figure_image_reads": 12,
+    "verified_image_read_status_records": 16,
+    "verified_pdf_cited": 98,
+    "chapter2_figure_attestation_count": 11,
+    "chapter2_figure_ids": [
+      "2-1",
+      "2-2",
+      "2-3a",
+      "2-3b",
+      "2-4a",
+      "2-4b",
+      "2-4c",
+      "2-4d",
+      "2-5",
+      "2-6",
+      "2-7"
+    ],
+    "chapter2_source_page_inventory_count": 24,
+    "chapter2_visual_page_asset_reference_count": 7,
+    "chapter2_source_attestation_status": "PAGE_COORDINATES_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_ATTESTATIONS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+    "chapter2_implementation_status": "PARTIAL_IMPLEMENTATION_MAPPED; SOURCE_STATUS_AND_IMPLEMENTATION_STATUS_ARE_SEPARATE",
+    "chapter2_visual_page_asset_paths": [
+      "neowave-corpus/source_review_assets/ch02_page_39.png",
+      "neowave-corpus/source_review_assets/ch02_page_40.png",
+      "neowave-corpus/source_review_assets/ch02_page_41.png",
+      "neowave-corpus/source_review_assets/ch02_page_50.png",
+      "neowave-corpus/source_review_assets/ch02_page_51.png",
+      "neowave-corpus/source_review_assets/ch02_page_52.png",
+      "neowave-corpus/source_review_assets/ch02_page_58.png"
+    ]
+  },
+  "source_page_registry_correction": {
+    "ch4_figure4_3": "4-2/PDF173; full-page render reviewed, figure-only semantic scope",
+    "chapter1_body": [
+      13,
+      36
+    ],
+    "chapter2_body": [
+      38,
+      61
+    ],
+    "chapter3_rule_locator_corrections": "R1<38.2%=3-35/PDF96; rule4=3-41/PDF102; rule4 category boundaries=3-42/PDF103",
+    "human_verified": false,
+    "registry": "48 records; 43 core rule attestations + 5 Chapter 7 page attestations",
+    "release": "3.3.92",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+    "status_counts": {
+      "CONFLICT_DETECTED": 0,
+      "OCR_DERIVED_FROM_SCAN": 0,
+      "VERIFIED_FIGURE_IMAGE_READ": 1,
+      "VERIFIED_IMAGE_READ": 7,
+      "VERIFIED_PDF_CITED": 40
+    }
+  },
+  "supporting_files": [
+    "CH11_SOURCE_FAMILY_RULES_1_0.schema.json",
+    "CH11_SOURCE_FAMILY_RULES_1_1.schema.json",
+    "CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_1_1.schema.json",
+    "MASTER_BIBLE_DOCTRINE_V2.json",
+    "MASTER_BIBLE_SOURCE_V2.json",
+    "NEOWAVE_CH11_FULLSTACK_GATE_TEST_MATRIX_1.0.csv",
+    "NEOWAVE_CH11_INDEPENDENT_PREDICATE_ORACLE_MATRIX_1_0.csv",
+    "NEOWAVE_CH11_MUTATION_TEST_MATRIX_1.0.csv",
+    "NEOWAVE_CH11_RULE_BY_RULE_TEST_MATRIX_1.0.csv",
+    "NEOWAVE_CH11_SOURCE_NUMERIC_PAGE_SEMANTICS_SOURCE_TO_TEST_MATRIX_1.1.csv",
+    "ch02_figure_inventory_3_3_124.csv",
+    "ch02_source_page_inventory_3_3_124.csv",
+    "ch03_source_parity_registry.json",
+    "ch03_structure_lists.json",
+    "ch05_source_page_inventory.json",
+    "ch06_source_page_inventory_3_3_85.csv",
+    "ch06_source_to_test_matrix_3_3_85.csv",
+    "ch07_compaction_map_source_to_test.csv",
+    "ch07_degree_title_symbol_source_to_test.csv",
+    "ch11_source_family_rules_1_0.json",
+    "ch11_source_family_rules_1_1.json",
+    "ch11_source_numeric_page_semantics_1_1.json",
+    "neowave-corpus/ch02_figure_inventory_3_3_124.csv",
+    "neowave-corpus/ch02_source_page_inventory_3_3_124.csv",
+    "neowave-corpus/ch07_source_page_inventory_3_3_92.csv",
+    "neowave-corpus/ch08_source_page_inventory_3_3_99.csv",
+    "neowave-corpus/ch09_rule_by_rule_source_to_test_matrix_3_3_107.csv",
+    "neowave-corpus/ch09_rule_source_crosswalk_3_3_107.json",
+    "neowave-corpus/ch09_source_page_inventory_3_3_107.csv",
+    "neowave-corpus/source_review_assets/ch04_figure4_3_page173.png",
+    "neowave-corpus/source_review_assets/ch08_page_287.png",
+    "neowave-corpus/source_review_assets/ch08_page_290.png",
+    "neowave-corpus/source_review_assets/ch08_page_293.png",
+    "neowave-corpus/source_review_assets/ch08_page_294.png",
+    "neowave-corpus/source_review_assets/ch08_page_302.png",
+    "neowave-corpus/source_review_assets/ch08_page_303.png",
+    "neowave-corpus/source_review_assets/ch08_page_319.png",
+    "neowave-corpus/source_review_assets/ch08_page_323.png",
+    "neowave-corpus/source_review_assets/ch08_page_324.png",
+    "neowave-corpus/source_review_assets/ch08_page_328.png",
+    "neowave-corpus/source_review_assets/ch08_page_329.png",
+    "neowave-corpus/source_review_assets/ch08_page_330.png",
+    "neowave-corpus/source_review_assets/ch08_page_331.png",
+    "neowave-corpus/source_review_assets/ch08_page_332.png",
+    "neowave-corpus/verification_registry_page_map_3_3_92.csv",
+    "neowave-corpus/verification_registry_page_map_3_3_99.csv",
+    "qualification/CH11_INDEPENDENT_ORACLE_REFERENCE_1_0.py",
+    "qualification/CH11_INDEPENDENT_PREDICATE_ORACLES_1_0.json",
+    "qualification/CH11_RULE_BY_RULE_TEST_SUITE_1_0.json",
+    "schemas/CH11_RULE_BY_RULE_FIXTURES_1_0.schema.json",
+    "source_review_assets/ch02_page_39.png",
+    "source_review_assets/ch02_page_40.png",
+    "source_review_assets/ch02_page_41.png",
+    "source_review_assets/ch02_page_50.png",
+    "source_review_assets/ch02_page_51.png",
+    "source_review_assets/ch02_page_52.png",
+    "source_review_assets/ch02_page_58.png",
+    "tests/fixtures/NEOWAVE_CH11_RULE_BY_RULE_INDEPENDENT_FIXTURES_1.0.json",
+    "tests/test_neowave_ch11_independent_predicate_oracles.py",
+    "tests/test_neowave_ch11_rule_by_rule_adversarial.py",
+    "verification_registry.json"
+  ],
+  "chapter12_closed_rule_registry": {
+    "registry": "neowave-corpus/ch12_closed_rule_registry_1_0.json",
+    "schema": "neowave-corpus/ch12_closed_rule_registry_1_0.schema.json",
+    "version": "1.0",
+    "sha256": "8f503bbba2ecba4d5ed73e81c30f9fb6ee0cf6044220a1128d77c9c4f23dfb93",
+    "rules": 40,
+    "sections": 8,
+    "locators": 10,
+    "predicates": 30,
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+    "authority": "CLOSED_DIAGNOSTIC_REGISTRY;NO_FINAL_LOCK_OR_CERTIFICATION",
+    "rule_page_locators": "SECTION_SPAN_ONLY_WHERE_ATTESTED;NO_RULE_LEVEL_SUBPAGE_CLAIM"
+  },
+  "chapter1_doctrine_decomposition": {
+    "parents": [
+      "CH1-STRUCTURE-OVER-TIME",
+      "CH1-OPEN-POSSIBILITIES",
+      "CH1-ALL-ACTION-ACCOUNTED"
+    ],
+    "atomic_children": 22,
+    "children_by_parent": {
+      "CH1-STRUCTURE-OVER-TIME": [
+        "CH1-STRUCTURE-OVER-TIME-01-STRUCTURE-PRIORITY",
+        "CH1-STRUCTURE-OVER-TIME-02-ABSOLUTE-ANTICIPATION-LIMIT",
+        "CH1-STRUCTURE-OVER-TIME-03-POST-TERMINATION-PREDICTABILITY",
+        "CH1-STRUCTURE-OVER-TIME-04-NEAR-COMPLETION-TERMINATION-CONFIDENCE",
+        "CH1-STRUCTURE-OVER-TIME-05-MID-PATTERN-AMBIGUITY"
+      ],
+      "CH1-OPEN-POSSIBILITIES": [
+        "CH1-OPEN-POSSIBILITIES-01-ALLOW-ALL-POSSIBILITIES",
+        "CH1-OPEN-POSSIBILITIES-02-NO-PRECONCEIVED-SCENARIO",
+        "CH1-OPEN-POSSIBILITIES-03-NO-COUNT-TO-FIT-OPINION",
+        "CH1-OPEN-POSSIBILITIES-04-CONCLUSIONS-FOLLOW-COUNT",
+        "CH1-OPEN-POSSIBILITIES-05-AVOID-OPTIMISM-PESSIMISM-BIAS",
+        "CH1-OPEN-POSSIBILITIES-06-LET-PATTERN-EVOLVE",
+        "CH1-OPEN-POSSIBILITIES-07-OBJECTIVE-LARGER-SCHEME-INTEGRATION",
+        "CH1-OPEN-POSSIBILITIES-08-ALTERNATIVES-DURING-INDETERMINACY"
+      ],
+      "CH1-ALL-ACTION-ACCOUNTED": [
+        "CH1-ALL-ACTION-ACCOUNTED-01-ACCOUNT-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-02-CLASSIFY-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-03-BUILD-GROUND-UP-MOLECULAR",
+        "CH1-ALL-ACTION-ACCOUNTED-04-DO-NOT-START-LONG-TERM",
+        "CH1-ALL-ACTION-ACCOUNTED-05-LONG-TERM-AS-BYPRODUCT",
+        "CH1-ALL-ACTION-ACCOUNTED-06-KEEP-SHORT-TERM-ACCURATE",
+        "CH1-ALL-ACTION-ACCOUNTED-07-ORGANIZE-MTF-CHARTS",
+        "CH1-ALL-ACTION-ACCOUNTED-08-PATIENT-SHORT-TERM-ANALYSIS",
+        "CH1-ALL-ACTION-ACCOUNTED-09-COMPLETED-PATTERN-CONTEXT"
+      ]
+    },
+    "registry_path": "verification_registry.json",
+    "attestation_only": true,
+    "formal_rule_attestation_count": 0
+  }
+}

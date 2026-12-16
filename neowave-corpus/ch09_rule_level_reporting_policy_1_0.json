@@ -1,0 +1,63 @@
+{
+  "schema": "CH9_RULE_LEVEL_REPORTING_POLICY_1_0",
+  "source_authority": "PINNED_MASTER_BIBLE_V2_0_APRIL_1990",
+  "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "registered_rule_count": 61,
+  "per_rule_required_fields": [
+    "rule_id",
+    "rule_class",
+    "source_modality",
+    "applicability",
+    "applicability_trigger",
+    "status",
+    "gate_effect",
+    "reason_code",
+    "reason_detail",
+    "evidence",
+    "evidence_lineage",
+    "source_locator",
+    "source_locator_sha256"
+  ],
+  "source_locator_required_fields": [
+    "section_id",
+    "chapter_relative_pages",
+    "physical_pdf_pages",
+    "footer_folios",
+    "primary_source_status",
+    "primary_source_evidence",
+    "figure_evidence_status",
+    "source_pdf_sha256",
+    "crosswalk_sha256"
+  ],
+  "status_vocabulary": [
+    "PASS",
+    "PENDING",
+    "UNTESTABLE",
+    "NOT_APPLICABLE",
+    "FAIL",
+    "BLOCKED"
+  ],
+  "integrity_controls": {
+    "missing_rows": "EXPLICIT_MISSING_RULE_IDS",
+    "duplicate_rows": "PRESERVE_AND_REPORT_DUPLICATES",
+    "malformed_rows": "PRESERVE_RAW_SNAPSHOT_AND_INDEX",
+    "synthetic_outcomes": false,
+    "bounded_snapshot": true,
+    "truncation_marked": true,
+    "unordered_containers": "CANONICAL_SORT"
+  },
+  "outputs": [
+    "CH9_RULE_LEVEL_REPORT.json",
+    "LOCAL_NEOWAVE_DETAILED_REPORT.md"
+  ],
+  "manifest_binding": "NEOWAVE_PINE_RENDER_MANIFEST.json.chapter9_rule_level_report.sha256",
+  "authority": {
+    "presentation_only": true,
+    "evidence_authentication": false,
+    "final_lock_permitted": false,
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false,
+    "certification_authority": "NONE",
+    "structural_mutation_allowed": false
+  }
+}

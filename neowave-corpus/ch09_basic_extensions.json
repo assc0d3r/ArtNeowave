@@ -1,0 +1,527 @@
+{
+  "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+  "extraction_status": "DIRECT_PINNED_PDF_TEXT_LAYER_REVIEWED_WITH_FIGURE_RASTER_GAPS",
+  "chapter": 9,
+  "title": "Basic Neely Extensions",
+  "page_range": "9-1..9-10",
+  "elements": {
+    "trendline_touchpoints": {
+      "rule": "In a pattern of five segments (six possible touch points), only a total of four may simultaneously touch the two opposing trendlines",
+      "applies_to": [
+        "Impulsive (Trending and Terminal)",
+        "Triangular"
+      ],
+      "usage": "More than four same-Degree touchpoints indicates Corrective, not Impulsive",
+      "figure": "Figure 9-1",
+      "source_locator": "Chapter 9 pages 9-1..9-3; physical PDF 336..339; footer 000324..000327",
+      "figure_visual_status": "FIGURE_9_1_AND_9_2_GRAPHICS_NOT_PRESENT_IN_PINNED_PDF_RENDERED_PAGES"
+    },
+    "time_rule": {
+      "principle": "No three adjacent waves (of same Degree) can be simultaneously equivalent in time",
+      "patterns": [
+        "If first two equal, third consumes much less or much more (often equals accumulated time)",
+        "If second much longer than first, third equals first or relates by 61.8% or 161.8%",
+        "If none equal, may all relate by Fibonacci ratio"
+      ],
+      "figure": "Figures 9-3, 9-4, 9-5",
+      "source_locator": "Chapter 9 pages 9-4..9-6; physical PDF 340..345; footer 000328..000333",
+      "figure_visual_status": "FIGURE_9_3_TO_9_5_GRAPHICS_NOT_PRESENT_IN_PINNED_PDF_RENDERED_PAGES"
+    },
+    "independent_rule": {
+      "principle": "All Elliott Rules and Neely Extensions should be applied as separate entities",
+      "example": "Extensions and Subdivisions usually co-occur but not always",
+      "source_locator": "Chapter 9 page 9-6; physical PDF 346..347; footer 000334..000335"
+    },
+    "simultaneous_occurrence": {
+      "principle": "All applicable rules must be simultaneously present for reliable interpretation",
+      "procedure": "Apply all rules from Chapter 3 through Chapter 5 for pattern on chart",
+      "source_locator": "Chapter 9 page 9-7; physical PDF 347; footer 000335"
+    },
+    "exception_rule": {
+      "aspect_1": {
+        "principle": "At important market turning points or unusual conditions, one critical rule may not apply",
+        "conditions": [
+          "End of Multiwave or larger pattern",
+          "5th wave or C-wave of Terminal pattern",
+          "Move which is or ends with Contracting or Expanding Triangle"
+        ]
+      },
+      "aspect_2": {
+        "principle": "If more than one important rule is broken, count should be eliminated"
+      },
+      "source_locator": "Aspect 1 Chapter 9 page 9-7; Aspect 2 page 9-8; physical PDF 347..348; footer 000335..000336"
+    },
+    "structure_integrity": {
+      "principle": "Once a Compacted pattern Structure is set, it should not be changed to suit current opinion",
+      "source_locator": "Chapter 9 page 9-8; physical PDF 348..349; footer 000336..000337"
+    },
+    "locking_in_structure": {
+      "principle": "Follow the source-defined A-J procedure after identifying a reliable structure and compaction.",
+      "source_locator": "Chapter 9 pages 9-8..9-9; physical PDF 349..351; footer 000337..000339",
+      "workflow_steps": "A-J; Step J repeats reassessment from Step B after compaction and complexity"
+    },
+    "progress_label_flexibility": {
+      "principle": "Progress Labels are descriptive after structure is established; represent a completed compacted pattern by its base Structure when integrating at larger scale.",
+      "source_locator": "Chapter 9 page 9-10; physical PDF 351..352; footer 000339..000340"
+    }
+  },
+  "ocr_gaps": [],
+  "verification_items": [
+    "ch09-ch9-ex1-01",
+    "ch09-ch9-ex1-02",
+    "ch09-ch9-ex1-03",
+    "ch09-ch9-ex1-04",
+    "ch09-ch9-ex1-05",
+    "ch09-ch9-ex1-06",
+    "ch09-ch9-ex1-07",
+    "ch09-ch9-ex1-08",
+    "ch09-ch9-ex2-01",
+    "ch09-ch9-ex2-02",
+    "ch09-ch9-ex2-03",
+    "ch09-ch9-ind-01",
+    "ch09-ch9-ind-02",
+    "ch09-ch9-ind-03",
+    "ch09-ch9-ind-04",
+    "ch09-ch9-lock-01",
+    "ch09-ch9-lock-02",
+    "ch09-ch9-lock-03",
+    "ch09-ch9-lock-04",
+    "ch09-ch9-lock-05",
+    "ch09-ch9-lock-06",
+    "ch09-ch9-lock-07",
+    "ch09-ch9-lock-08",
+    "ch09-ch9-lock-09",
+    "ch09-ch9-lock-10",
+    "ch09-ch9-lock-11",
+    "ch09-ch9-pl-01",
+    "ch09-ch9-pl-02",
+    "ch09-ch9-pl-03",
+    "ch09-ch9-pl-04",
+    "ch09-ch9-pl-05",
+    "ch09-ch9-pl-06",
+    "ch09-ch9-pl-07",
+    "ch09-ch9-pl-08",
+    "ch09-ch9-si-01",
+    "ch09-ch9-si-02",
+    "ch09-ch9-si-03",
+    "ch09-ch9-si-04",
+    "ch09-ch9-si-05",
+    "ch09-ch9-sim-01",
+    "ch09-ch9-sim-02",
+    "ch09-ch9-sim-03",
+    "ch09-ch9-sim-04",
+    "ch09-ch9-sim-05",
+    "ch09-ch9-sim-06",
+    "ch09-ch9-time-01",
+    "ch09-ch9-time-02",
+    "ch09-ch9-time-03",
+    "ch09-ch9-time-04",
+    "ch09-ch9-time-05",
+    "ch09-ch9-time-06",
+    "ch09-ch9-time-07",
+    "ch09-ch9-time-08",
+    "ch09-ch9-tt-01",
+    "ch09-ch9-tt-02",
+    "ch09-ch9-tt-03",
+    "ch09-ch9-tt-04",
+    "ch09-ch9-tt-05",
+    "ch09-ch9-tt-06",
+    "ch09-ch9-tt-07",
+    "ch09-ch9-tt-08",
+    "ch09-three-adjacent-time-equal",
+    "ch09-trendline-touchpoints-4-of-6"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    335,
+    352
+  ],
+  "verification_source": "PRIMARY_PINNED_PDF_TEXT_LAYER_REVIEWED; 61_ATOMIC_CH9_RULE_SOURCE_ATTESTATIONS; 18_PHYSICAL_PAGE_INVENTORY; SELECTED_PAGE_IMAGE_REVIEWS; FIGURE_RASTER_GAPS_EXPLICIT",
+  "source_authority": "MASTERING_ELLIOTT_WAVE_VERSION_2_0_REVISED_APRIL_1990",
+  "physical_pdf_page_range": [
+    335,
+    352
+  ],
+  "substantive_body_physical_pdf_page_range": [
+    336,
+    352
+  ],
+  "document_footer_folio_range": [
+    "000323",
+    "000340"
+  ],
+  "coordinate_contract": "PHYSICAL_PDF_1_BASED; FOOTER_FOLIO_6_DIGIT; CHAPTER_RELATIVE_PAGE_FROM_SOURCE_TOC_AND_RUNNING_HEADERS; DISTINCT_COORDINATE_SYSTEMS; NO_LINEAR_CONVERSION",
+  "text_layer_review": {
+    "status": "DIRECT_TEXT_LAYER_REVIEW_ALL_18_PAGES; SELECTED_PAGE_IMAGE_REVIEW_COMPLETED",
+    "reviewed_physical_pages": [
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352
+    ],
+    "image_reviewed_physical_pages": [
+      337,
+      339,
+      341,
+      343,
+      345,
+      350,
+      351
+    ],
+    "method": "PINNED_PDF_TEXT_EXTRACTION_ALL_18; RASTER_INSPECTION_OF_FIGURE_PAGES_337_339_341_343_345_AND_LOCKING_WORKFLOW_PAGES_350_351",
+    "visual_page_attestation_for_figures": false,
+    "note": "Selected image reviews establish the figure-graphic gaps and A-J layout; they do not constitute visual attestation of every page or figure."
+  },
+  "source_page_inventory": "neowave-corpus/ch09_source_page_inventory_3_3_107.csv",
+  "rule_source_crosswalk": "neowave-corpus/ch09_rule_source_crosswalk_3_3_107.json",
+  "rule_by_rule_source_to_test_matrix": "neowave-corpus/ch09_rule_by_rule_source_to_test_matrix_3_3_107.csv",
+  "rule_count": 61,
+  "rule_class_counts": {
+    "HARD_RULE": 20,
+    "CONDITIONAL_RULE": 23,
+    "GUIDANCE": 9,
+    "OBSERVATION": 9
+  },
+  "figure_inventory": [
+    {
+      "figure": "9-1",
+      "physical_pdf_page": 337,
+      "footer_folio": "000325",
+      "chapter_relative_section": "9-1",
+      "caption_and_explanatory_text": "Four of six same-Degree points touch the opposing lines; non-limiting triangle may require leeway.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8466,
+        8484
+      ]
+    },
+    {
+      "figure": "9-2",
+      "physical_pdf_page": 339,
+      "footer_folio": "000327",
+      "chapter_relative_section": "9-3",
+      "caption_and_explanatory_text": "Four termination points on parallel Zigzag lines imply larger complex continuation; if Zigzag is not complete, fourth touch may correspond to an internal first-wave extension in C.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8498,
+        8522
+      ]
+    },
+    {
+      "figure": "9-3",
+      "physical_pdf_page": 341,
+      "footer_folio": "000329",
+      "chapter_relative_section": "9-4",
+      "caption_and_explanatory_text": "Three adjacent patterns and the relative time similarity conditions.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8537,
+        8548
+      ]
+    },
+    {
+      "figure": "9-4",
+      "physical_pdf_page": 343,
+      "footer_folio": "000331",
+      "chapter_relative_section": "9-4..9-5",
+      "caption_and_explanatory_text": "Illustrates accumulated A+B time, A+C=B arrangement and possible Fibonacci time relations.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8559,
+        8573
+      ]
+    },
+    {
+      "figure": "9-5",
+      "physical_pdf_page": 345,
+      "footer_folio": "000333",
+      "chapter_relative_section": "9-5..9-6",
+      "caption_and_explanatory_text": "Equal-time three-wave count is rejected; alternatives include lower-Degree third segment, larger structure, running correction or C-wave subdivision.",
+      "pinned_pdf_raster_status": "FIGURE_GRAPHIC_NOT_PRESENT_IN_RENDERED_PAGE_IMAGE",
+      "visual_attestation": false,
+      "secondary_transcription_lines": [
+        8585,
+        8621
+      ]
+    }
+  ],
+  "source_page_inventory_records": [
+    {
+      "physical_pdf_page": 335,
+      "footer_folio": "000323",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Contents/index page; no substantive chapter-body page locator.",
+      "section": "CHAPTER_CONTENTS",
+      "content_summary": "Chapter 9 section list; not the substantive touchpoint or Time Rule text.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 336,
+      "footer_folio": "000324",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Chapter introduction and five-segment/six-point/four-contact rule statement.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 337,
+      "footer_folio": "000325",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Figure 9-1 caption and figure reference; graphic absent from pinned raster.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 338,
+      "footer_folio": "000326",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Use of the touchpoint rule at complex Poly/Multi/Macrowave scale.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 339,
+      "footer_folio": "000327",
+      "chapter_relative_locator": "9-1..9-3",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TRENDLINE_TOUCHPOINTS",
+      "content_summary": "Same-Degree caveat; Standard Correction and Zigzag use; Figure 9-2 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 340,
+      "footer_folio": "000328",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Time Rule section opens; context on time duration of impulse and Zigzag waves.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 341,
+      "footer_folio": "000329",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Explicit no-three-adjacent-same-Degree-equal-time statement; Figure 9-3 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 342,
+      "footer_folio": "000330",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Time observation A begins: first two equal, assess third duration.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 343,
+      "footer_folio": "000331",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Observations A/B/C continuation and Figure 9-4 caption.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 344,
+      "footer_folio": "000332",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Application of Time Rule: three equivalent consecutive durations signal incompletion or Degree mismatch.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 345,
+      "footer_folio": "000333",
+      "chapter_relative_locator": "9-4..9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "TIME_RULE",
+      "content_summary": "Figure 9-5 caption and reference; graphic absent from pinned raster.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": false,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 346,
+      "footer_folio": "000334",
+      "chapter_relative_locator": "9-6",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "INDEPENDENT_RULE",
+      "content_summary": "Independent Rule heading and requirement to apply applicable rules separately.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 347,
+      "footer_folio": "000335",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "INDEPENDENT_SIMULTANEOUS_EXCEPTION",
+      "content_summary": "Independent Rule continuation; Simultaneous Occurrence; Exception Rule Aspect 1 begins.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 348,
+      "footer_folio": "000336",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "EXCEPTION_RULE",
+      "content_summary": "Aspect 1 conditions B/C and one-important-failure limit; Aspect 2 examples begin; Structure Integrity opens.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 349,
+      "footer_folio": "000337",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "STRUCTURE_INTEGRITY_LOCKING",
+      "content_summary": "Structure Integrity continuation; Locking in Structure begins.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 350,
+      "footer_folio": "000338",
+      "chapter_relative_locator": "9-8..9-9",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "LOCKING_IN_STRUCTURE",
+      "content_summary": "Locking-in rationale and A-G workflow steps; compaction and complexity steps H/I are on the same page.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 351,
+      "footer_folio": "000339",
+      "chapter_relative_locator": null,
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "LOCKING_AND_PROGRESS",
+      "content_summary": "Step J reassessment/iteration and transition to Progress Label flexibility.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "physical_pdf_page": 352,
+      "footer_folio": "000340",
+      "chapter_relative_locator": "9-10",
+      "chapter_relative_mapping_note": "Section-span association only; not a unique physical-to-chapter-page conversion.",
+      "section": "PROGRESS_LABEL_FLEXIBILITY",
+      "content_summary": "Progress Labels are descriptive after structural completion; use compacted base Structure for larger integration.",
+      "text_layer_status": "DIRECT_EXTRACTION_REVIEWED",
+      "figure_visual_attestation": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    }
+  ],
+  "legacy_crosswalk_corrections": [
+    {
+      "item_id": "ch09-trendline-touchpoints-4-of-6",
+      "old_chapter_relative_page": "9-1",
+      "old_physical_pdf_page": 335,
+      "old_footer_folio": "000323",
+      "correct_chapter_relative_page": "9-1",
+      "correct_physical_pdf_page": 336,
+      "correct_footer_folio": "000324",
+      "reason": "Physical page 335 is the Chapter 9 contents/index page; substantive 4-of-6 rule begins on physical 336/footer 000324."
+    },
+    {
+      "item_id": "ch09-three-adjacent-time-equal",
+      "old_chapter_relative_page": "9-3",
+      "old_physical_pdf_page": 337,
+      "old_footer_folio": "000325",
+      "correct_chapter_relative_page": "9-4",
+      "correct_physical_pdf_page": 341,
+      "correct_footer_folio": "000329",
+      "reason": "Physical 337/footer 000325 is Figure 9-1. Time Rule heading begins physical 340/footer000328; explicit three-adjacent statement is physical341/footer000329."
+    }
+  ],
+  "source_coverage_boundary": [
+    "All 61 registered semantic rows have a physical-page and footer locator and a source-to-test mapping.",
+    "This matrix is an implementation/test traceability artifact, not a claim that every rule is fully automated.",
+    "Figure graphics 9-1 through 9-5 are absent from the pinned PDF rendered-page regions reviewed; visual attestation remains false.",
+    "Figure explanations in the parallel digital transcription are paraphrase-only secondary aids and cannot replace the pinned source PDF.",
+    "Complete Chapter 3/4 pre-Breaking-Point failure coverage remains unavailable for Exception Rule Aspect 1.",
+    "Several Chapter 9 obligations remain containment-only, guidance-only, qualitative, or untestable; see rule-by-rule matrix."
+  ],
+  "corpus_expansion": {
+    "release": "3.3.107-CH9-SOURCE-PAGE-CROSSWALK",
+    "atomic_source_rule_count": 61,
+    "physical_page_inventory_count": 18,
+    "page_coordinate_systems": [
+      "CHAPTER_RELATIVE_9-1_TO_9-10",
+      "PHYSICAL_PDF_335_TO_352",
+      "DOCUMENT_FOOTER_000323_TO_000340"
+    ],
+    "coordinate_conversion": "NO_LINEAR_CONVERSION; EACH_COORDINATE_DIRECTLY_RECORDED",
+    "registry_atomic_rule_attestation_count": 61,
+    "matrix": "neowave-corpus/ch09_rule_by_rule_source_to_test_matrix_3_3_107.csv",
+    "figure_assets": {
+      "figures": [
+        "9-1",
+        "9-2",
+        "9-3",
+        "9-4",
+        "9-5"
+      ],
+      "pinned_pdf_visual_attestation": false,
+      "secondary_transcription": "PARALLEL_TEXT_CROSSCHECK_ONLY_NOT_PRIMARY_SOURCE"
+    },
+    "unresolved_source_boundaries": [
+      "FIGURE_GRAPHICS_NOT_PRESENT_IN_PINNED_PDF_RENDERED_REGIONS",
+      "CH3_CH4_PRE_BREAKING_POINT_FAILURE_LEDGER_NOT_COMPLETE",
+      "SOME_QUALITATIVE_TIME_AND_STRUCTURE_OBSERVATIONS_ARE_NOT_NUMERICALLY_OPERATIONALIZED"
+    ]
+  }
+}

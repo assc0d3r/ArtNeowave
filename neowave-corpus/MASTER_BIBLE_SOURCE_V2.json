@@ -1,0 +1,268 @@
+{
+  "schema": "MASTER-BIBLE-SOURCE-V2",
+  "authority_id": "MASTER_BIBLE_NEELY_1990_V2",
+  "title": "Mastering Elliott Wave",
+  "author": "Glenn Neely",
+  "additional_editing_production": "Eric Hall",
+  "edition": "Version 2.0 / 1990 revised edition",
+  "copyright_year": 1990,
+  "publisher": "Windsor Books for the Elliott Wave Institute",
+  "isbn": "0-930233-44-1",
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "file_size_bytes": 26073924,
+  "page_count": 513,
+  "pdf_version": "1.4",
+  "page_size": "A4 (595.276 x 841.89 pt)",
+  "encrypted": false,
+  "tagged": false,
+  "optimized": false,
+  "text_extractable": true,
+  "creator": "calibre 3.23.0",
+  "producer": "calibre 3.23.0",
+  "archival_assessment": {
+    "text_rule_source": "HIGH",
+    "searchability": "HIGH",
+    "self_contained": "HIGH",
+    "publisher_master_verified": false,
+    "uniform_high_resolution_figure_master": false,
+    "figure_image_assessment": "MODERATE: embedded figure raster assets include many 96/150 dpi images; rendered pages are clean/readable, but this is not a uniformly high-resolution archival figure master.",
+    "recommendation": "PRIMARY_SOURCE_FOR_NEELY_1990_TEXT_AND_RULE_RECONCILIATION"
+  },
+  "verification_state": "PRIMARY_PDF_SOURCE_RULE_ATTESTATION_COMPLETE",
+  "scope_boundary": {
+    "authoritative_for": "Glenn Neely 1990 Mastering Elliott Wave method, terminology, rules, procedures and source-derived logic",
+    "not_authoritative_for": [
+      "modern exchange/session conventions",
+      "market-data provider APIs",
+      "current market data",
+      "MFE-MTF statistical calibration",
+      "TradingView/Pine language constraints",
+      "NEOWAVE runtime governance introduced after 1990"
+    ]
+  },
+  "chapter_map": {
+    "1": {
+      "title": "Introduction",
+      "physical_pdf_pages": [
+        13,
+        36
+      ],
+      "printed_pages": "1-1..1-24",
+      "chapter_opening_or_index_pages": [
+        11,
+        12
+      ]
+    },
+    "2": {
+      "title": "General Concepts",
+      "physical_pdf_pages": [
+        38,
+        61
+      ],
+      "printed_pages": "2-1..2-24",
+      "chapter_opening_or_index_pages": [
+        37
+      ],
+      "source_page_inventory": "neowave-corpus/ch02_source_page_inventory_3_3_124.csv",
+      "figure_inventory": "neowave-corpus/ch02_figure_inventory_3_3_124.csv",
+      "figure_count": 11,
+      "source_attestation_status": "PAGE_COORDINATES_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_ATTESTATIONS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+      "implementation_status": "PARTIAL_IMPLEMENTATION_MAPPED; SEE CH02_GENERAL_CONCEPTS.JSON",
+      "visual_page_assets": [
+        "neowave-corpus/source_review_assets/ch02_page_39.png",
+        "neowave-corpus/source_review_assets/ch02_page_40.png",
+        "neowave-corpus/source_review_assets/ch02_page_41.png",
+        "neowave-corpus/source_review_assets/ch02_page_50.png",
+        "neowave-corpus/source_review_assets/ch02_page_51.png",
+        "neowave-corpus/source_review_assets/ch02_page_52.png",
+        "neowave-corpus/source_review_assets/ch02_page_58.png"
+      ]
+    },
+    "3": {
+      "title": "Preliminary Analysis",
+      "physical_pdf_pages": [
+        62,
+        169
+      ],
+      "printed_pages": "3-1..3-108",
+      "coordinate_note": "Retained from the source-bound Chapter 3 text-hash index: physical page 62 is chapter-relative 3-1; no blind opening-page offset applied."
+    },
+    "4": {
+      "title": "Intermediary Observations",
+      "physical_pdf_pages": [
+        172,
+        183
+      ],
+      "printed_pages": "4-1..4-12",
+      "chapter_opening_or_index_pages": [
+        170,
+        171
+      ]
+    },
+    "5": {
+      "title": "Central Considerations",
+      "physical_pdf_pages": [
+        184,
+        250
+      ],
+      "printed_pages": "5-1..5-67"
+    },
+    "6": {
+      "title": "Post-Constructive Rules of Logic",
+      "physical_pdf_pages": [
+        253,
+        259
+      ],
+      "printed_pages": "6-1..6-7",
+      "chapter_opening_or_index_pages": [
+        251,
+        252
+      ]
+    },
+    "7": {
+      "title": "Conclusions",
+      "physical_pdf_pages": [
+        261,
+        286
+      ],
+      "printed_pages": "7-1..7-26"
+    },
+    "8": {
+      "title": "Construction of Complex Polywaves, Multiwaves, etc.",
+      "physical_pdf_pages": [
+        287,
+        334
+      ],
+      "printed_pages": "8-1..8-48"
+    },
+    "9": {
+      "title": "Basic Neely Extensions",
+      "physical_pdf_pages": [
+        335,
+        352
+      ],
+      "printed_pages": "9-1..9-18"
+    },
+    "10": {
+      "title": "Advanced Logic Rules",
+      "physical_pdf_pages": [
+        353,
+        371
+      ],
+      "printed_pages": "10-1..10-19"
+    },
+    "11": {
+      "title": "Advanced Progress Label Application",
+      "physical_pdf_pages": [
+        372,
+        422
+      ],
+      "printed_pages": "11-1..11-51"
+    },
+    "12": {
+      "title": "Advanced Neely Extensions",
+      "physical_pdf_pages": [
+        423,
+        498
+      ],
+      "printed_pages": "12-1..12-76"
+    }
+  },
+  "supersedes": {
+    "source_sha256": "fbeefbe6070b32bcd896486b583f5a4aa890be12e7cb9b72bbe8c7f449f96eb4",
+    "status": "SUPERSEDED_OLD_169_PAGE_SCAN_PROVENANCE"
+  },
+  "generated": "2026-10-07",
+  "rule_attestation": {
+    "total_items": 43,
+    "attested_items": 43,
+    "verified_pdf_cited": 40,
+    "conflicts": 0,
+    "status": "COMPLETE_43_CORE_RULE_ATTESTATIONS",
+    "registry": "neowave-corpus/verification_registry.json",
+    "implementation_mapping": "COMPLETE_43_CORE_RULE_SOURCE_TO_ENGINE_MAPPING",
+    "verified_image_read": 2,
+    "verified_figure_image_read": 1
+  },
+  "chapter3_source_parity_registry": {
+    "path": "neowave-corpus/ch03_source_parity_registry.json",
+    "status": "INVENTORY_COMPLETE_IMPLEMENTATION_PARITY_INCOMPLETE",
+    "chapter_page_count": 108,
+    "known_implementation_parity_incomplete": true
+  },
+  "chapter5_source_page_inventory": {
+    "file": "neowave-corpus/ch05_source_page_inventory.json",
+    "status": "67_PAGE_INVENTORY_COMPLETE_FIGURE_VISUAL_REVIEW_PENDING",
+    "physical_pdf_pages": [
+      184,
+      250
+    ],
+    "chapter_index_page_range": "5-1..5-67"
+  },
+  "supporting_files": [
+    "ch05_source_page_inventory.json",
+    "ch07_source_page_inventory_3_3_92.csv",
+    "neowave-corpus/verification_registry_page_map_3_3_92.csv",
+    "neowave-corpus/source_review_assets/ch04_figure4_3_page173.png"
+  ],
+  "chapter7_source_page_map": {
+    "file": "neowave-corpus/ch07_conclusions.json#source_page_map",
+    "page_inventory": "neowave-corpus/ch07_source_page_inventory_3_3_92.csv",
+    "physical_pdf_pages": [
+      261,
+      286
+    ],
+    "chapter_relative_pages": "7-1..7-26",
+    "document_footer_folios": [
+      "000249",
+      "000274"
+    ],
+    "full_page_image_read_pages": 15,
+    "contact_sheet_spot_check_pages": 11,
+    "full_diagram_semantic_attestation": false
+  },
+  "page_source_verification": {
+    "total_items": 5,
+    "status": "COMPLETE_5_CHAPTER7_SECTION_PAGE_ATTESTATIONS",
+    "verification_registry": "neowave-corpus/verification_registry.json",
+    "verified_image_read": 5,
+    "verified_pdf_cited": 0,
+    "conflicts": 0,
+    "scope": "FIVE_CHAPTER7_PAGE_SOURCE_ATTESTATIONS; FULL_PAGE_IMAGE_READ_SCOPE_IS_EXPLICIT; DOES_NOT_ASSERT_FULL_DIAGRAM_SEMANTIC_REVIEW"
+  },
+  "source_page_verification_registry": {
+    "registry": "neowave-corpus/verification_registry.json",
+    "page_map_csv": "neowave-corpus/verification_registry_page_map_3_3_92.csv",
+    "record_count": 48,
+    "core_rule_attestations": 43,
+    "ch7_page_attestations": 5,
+    "status_counts": {
+      "VERIFIED_IMAGE_READ": 7,
+      "VERIFIED_FIGURE_IMAGE_READ": 1,
+      "VERIFIED_PDF_CITED": 40,
+      "OCR_DERIVED_FROM_SCAN": 0,
+      "CONFLICT_DETECTED": 0
+    },
+    "coordinate_contract": "CHAPTER_RELATIVE_BODY_PAGE; ONE_BASED_PHYSICAL_PDF_PAGE; VISIBLE_FOOTER_FOLIO; OPENING_INDEX_PAGES_EXPLICIT; WHOLE_DOCUMENT_SEARCH_NOT_MAPPED_TO_SINGLE_PAGE"
+  },
+  "chapter2_source_attestation": {
+    "page_inventory": "neowave-corpus/ch02_source_page_inventory_3_3_124.csv",
+    "figure_inventory": "neowave-corpus/ch02_figure_inventory_3_3_124.csv",
+    "figure_count": 11,
+    "core_rule_record_count": 3,
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "attestation_status": "PAGE_COORDINATES_AND_FIGURE_CROSSWALK_ATTESTED; THREE_CORE_RULE_ATTESTATIONS; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+    "implementation_status": "PARTIAL_IMPLEMENTATION_MAPPED; THREE_CORE_RULE_RECORDS_ONLY; FIGURE_ATTESTATIONS_DO_NOT_IMPLY_IMPLEMENTATION; FULL_CHAPTER_RULE_PARITY_NOT_CLAIMED",
+    "visual_page_asset_paths": [
+      "neowave-corpus/source_review_assets/ch02_page_39.png",
+      "neowave-corpus/source_review_assets/ch02_page_40.png",
+      "neowave-corpus/source_review_assets/ch02_page_41.png",
+      "neowave-corpus/source_review_assets/ch02_page_50.png",
+      "neowave-corpus/source_review_assets/ch02_page_51.png",
+      "neowave-corpus/source_review_assets/ch02_page_52.png",
+      "neowave-corpus/source_review_assets/ch02_page_58.png"
+    ],
+    "figure_visual_review_scope": "CAPTION_AND_CORRESPONDING_VISUAL_PRESENCE_ONLY; NO_FULL_DIAGRAM_SEMANTIC_REVIEW; IMPLEMENTATION_STATUS_SEPARATE"
+  }
+}

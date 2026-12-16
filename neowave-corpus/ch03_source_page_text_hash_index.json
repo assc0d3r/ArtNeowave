@@ -1,0 +1,1821 @@
+{
+  "schema": "NEOWAVE-CH3-SOURCE-PAGE-TEXT-HASH-INDEX-1.0",
+  "source_document": "Mastering Elliott Wave: Presenting",
+  "source_author": "Glenn Neely",
+  "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_pdf_total_pages": 513,
+  "chapter_physical_pdf_pages": [
+    62,
+    169
+  ],
+  "chapter_relative_pages": [
+    1,
+    108
+  ],
+  "mapping": "chapter_page_index = physical_pdf_page - 61; printed_footer_counter = physical_pdf_page - 12",
+  "extraction": "pdftotext -layout, physical pages 62-169; source text is not redistributed in this hash index",
+  "pages": [
+    {
+      "chapter_page_label": "3-1",
+      "chapter_page_index": 1,
+      "physical_pdf_page": 62,
+      "printed_footer_counter": 50,
+      "section_tags": [
+        "CHAPTER_INTRODUCTION_AND_SYNOPSIS"
+      ],
+      "prior_implementation_status": "SOURCE_INVENTORY_COMPLETE_IMPLEMENTATION_NOT_APPLICABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "485d4835fcf459218ff64c5b1d7b50c7d2731c16ecbd042b973b22dcfb104bd1",
+      "extracted_text_characters": 636,
+      "extracted_text_lines": 23,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-2",
+      "chapter_page_index": 2,
+      "physical_pdf_page": 63,
+      "printed_footer_counter": 51,
+      "section_tags": [
+        "CHAPTER_INTRODUCTION_AND_SYNOPSIS"
+      ],
+      "prior_implementation_status": "SOURCE_INVENTORY_COMPLETE_IMPLEMENTATION_NOT_APPLICABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "5bac32878a38aa5104b2228e0ed9e4700b1157b42dbb30e9d76b6e64eaccb881",
+      "extracted_text_characters": 730,
+      "extracted_text_lines": 15,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-3",
+      "chapter_page_index": 3,
+      "physical_pdf_page": 64,
+      "printed_footer_counter": 52,
+      "section_tags": [
+        "CHART_PREPARATION_AND_DATA_MANAGEMENT"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "700d03cbe275dd0dfad4b7cbf6646d293224d05cad4b1f7ac0e48e2710f60f9a",
+      "extracted_text_characters": 2126,
+      "extracted_text_lines": 39,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-4",
+      "chapter_page_index": 4,
+      "physical_pdf_page": 65,
+      "printed_footer_counter": 53,
+      "section_tags": [
+        "MONOWAVE_IDENTIFICATION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "4a6c5796004f236609372e3d7556500fcb33f79bb631b9a0bec7c68aed963130",
+      "extracted_text_characters": 1135,
+      "extracted_text_lines": 25,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-5",
+      "chapter_page_index": 5,
+      "physical_pdf_page": 66,
+      "printed_footer_counter": 54,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e5334625ad3e70e722725560404f2eaadba61a21123a95c2fc39d2ec12f7fc2d",
+      "extracted_text_characters": 106,
+      "extracted_text_lines": 9,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-6",
+      "chapter_page_index": 6,
+      "physical_pdf_page": 67,
+      "printed_footer_counter": 55,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d6c282b9140e2beb05ef2706680be8e3bcebac5375fd3021ffa538812816d07a",
+      "extracted_text_characters": 2722,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-7",
+      "chapter_page_index": 7,
+      "physical_pdf_page": 68,
+      "printed_footer_counter": 56,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e6a87045b7f66fb9d4cff5b104d0c108e3a7d069c1472ac6e5dd2612c162fdcb",
+      "extracted_text_characters": 521,
+      "extracted_text_lines": 20,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-8",
+      "chapter_page_index": 8,
+      "physical_pdf_page": 69,
+      "printed_footer_counter": 57,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "1bbec52a787c8574eede4e2f4d453b69bca49c7725ba65a90c014cd3e6a549dd",
+      "extracted_text_characters": 1085,
+      "extracted_text_lines": 23,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-9",
+      "chapter_page_index": 9,
+      "physical_pdf_page": 70,
+      "printed_footer_counter": 58,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e7796c8df77c27f89e4112b24a6a48b635497372f8a99a7793fe956500abceaa",
+      "extracted_text_characters": 802,
+      "extracted_text_lines": 20,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-10",
+      "chapter_page_index": 10,
+      "physical_pdf_page": 71,
+      "printed_footer_counter": 59,
+      "section_tags": [
+        "RULE_OF_PROPORTION",
+        "DIRECTIONAL_ACTION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f947115b7e02224a21d8f30089ab08bdc5464809d85ee73bde331f55c88b62de",
+      "extracted_text_characters": 49,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-11",
+      "chapter_page_index": 11,
+      "physical_pdf_page": 72,
+      "printed_footer_counter": 60,
+      "section_tags": [
+        "NON_DIRECTIONAL_ACTION",
+        "RULE_OF_NEUTRALITY"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_NEUTRALITY_RULES_PATCHED_NONCERTIFYING",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "4810f06996c05199606867b5add092d8b2289208bc1189e7045ecfeee15e8769",
+      "extracted_text_characters": 469,
+      "extracted_text_lines": 14,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-12",
+      "chapter_page_index": 12,
+      "physical_pdf_page": 73,
+      "printed_footer_counter": 61,
+      "section_tags": [
+        "NON_DIRECTIONAL_ACTION",
+        "RULE_OF_NEUTRALITY"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_NEUTRALITY_RULES_PATCHED_NONCERTIFYING",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f0e7e67af06255e7aa3dec73a8fbe01b67b57051443e745e0ad2f600bf70ff71",
+      "extracted_text_characters": 36,
+      "extracted_text_lines": 6,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-13",
+      "chapter_page_index": 13,
+      "physical_pdf_page": 74,
+      "printed_footer_counter": 62,
+      "section_tags": [
+        "NON_DIRECTIONAL_ACTION",
+        "RULE_OF_NEUTRALITY"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_NEUTRALITY_RULES_PATCHED_NONCERTIFYING",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "c0e349a0646bdcd0d9613e943633803526a17ec13826402185a809ed6e4fe198",
+      "extracted_text_characters": 200,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-14",
+      "chapter_page_index": 14,
+      "physical_pdf_page": 75,
+      "printed_footer_counter": 63,
+      "section_tags": [
+        "NON_DIRECTIONAL_ACTION",
+        "RULE_OF_NEUTRALITY"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_NEUTRALITY_RULES_PATCHED_NONCERTIFYING",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f040c464ecc7f88a633fbff15d57633de423bdebd89d1d709160e0e29bb5ea68",
+      "extracted_text_characters": 1954,
+      "extracted_text_lines": 37,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-15",
+      "chapter_page_index": 15,
+      "physical_pdf_page": 76,
+      "printed_footer_counter": 64,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8c83848ba7ec2d19e1992bf9c39951a2cbbf15c5e55ee82002437a6019e087f9",
+      "extracted_text_characters": 763,
+      "extracted_text_lines": 18,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-16",
+      "chapter_page_index": 16,
+      "physical_pdf_page": 77,
+      "printed_footer_counter": 65,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "b0f0eb081bed82ac691448af887eb2e51324a8ac2708eb9c8aacdcbe9eccb274",
+      "extracted_text_characters": 1286,
+      "extracted_text_lines": 30,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-17",
+      "chapter_page_index": 17,
+      "physical_pdf_page": 78,
+      "printed_footer_counter": 66,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f3ce2946e5c5df6d1a683618e94e944ae3f148dd09300646e6343ca690ef1967",
+      "extracted_text_characters": 38,
+      "extracted_text_lines": 6,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-18",
+      "chapter_page_index": 18,
+      "physical_pdf_page": 79,
+      "printed_footer_counter": 67,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f869b9d14743051f3e84f542b68844812f9f000ca514c02e9e58d038cd3832dc",
+      "extracted_text_characters": 1015,
+      "extracted_text_lines": 19,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-19",
+      "chapter_page_index": 19,
+      "physical_pdf_page": 80,
+      "printed_footer_counter": 68,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8c79da1ad2cc559e2600136356f1f252cd89eb832c3d42f26ac24366ab9be11b",
+      "extracted_text_characters": 958,
+      "extracted_text_lines": 26,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-20",
+      "chapter_page_index": 20,
+      "physical_pdf_page": 81,
+      "printed_footer_counter": 69,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "4b5a90ad02d44cd4ae3aaf6f8489d809316e4f9f78e7a99773aef4d73819e266",
+      "extracted_text_characters": 36,
+      "extracted_text_lines": 6,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-21",
+      "chapter_page_index": 21,
+      "physical_pdf_page": 82,
+      "printed_footer_counter": 70,
+      "section_tags": [
+        "RULE_OF_NEUTRALITY_ASPECTS_AND_EXCEPTIONS"
+      ],
+      "prior_implementation_status": "PARTIAL_WITH_ASPECT_1_EXCEPTIONS_AND_ASPECT_2_DRIFT_GATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d3b5149ef4decd78ed6400b916b2683291b7535d6efa502afb0f063d1cac247c",
+      "extracted_text_characters": 1519,
+      "extracted_text_lines": 26,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-22",
+      "chapter_page_index": 22,
+      "physical_pdf_page": 83,
+      "printed_footer_counter": 71,
+      "section_tags": [
+        "CHRONOLOGY",
+        "STRUCTURE_LABEL_NOTATION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "2c3de3ac1886772089a44df315c26afd2b8cefa927b3249b0c4616bce9c33812",
+      "extracted_text_characters": 1247,
+      "extracted_text_lines": 30,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-23",
+      "chapter_page_index": 23,
+      "physical_pdf_page": 84,
+      "printed_footer_counter": 72,
+      "section_tags": [
+        "CHRONOLOGY",
+        "STRUCTURE_LABEL_NOTATION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "815f036ea352137605e2dfdd91e90d893bff7c7c0e2125af6f88c19fc4968fb4",
+      "extracted_text_characters": 980,
+      "extracted_text_lines": 26,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-24",
+      "chapter_page_index": 24,
+      "physical_pdf_page": 85,
+      "printed_footer_counter": 73,
+      "section_tags": [
+        "CHRONOLOGY",
+        "STRUCTURE_LABEL_NOTATION"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "879f40696aabb86783824e597323545664d0d89d546837e1b045e41a38d15acf",
+      "extracted_text_characters": 1860,
+      "extracted_text_lines": 35,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-25",
+      "chapter_page_index": 25,
+      "physical_pdf_page": 86,
+      "printed_footer_counter": 74,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "40aa6cdbdb4ccb208823acf04bc302e4b9833bb31a4279ce47205bb611038e66",
+      "extracted_text_characters": 1218,
+      "extracted_text_lines": 25,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-26",
+      "chapter_page_index": 26,
+      "physical_pdf_page": 87,
+      "printed_footer_counter": 75,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "ad609158eb9e9db2b251db7554dd6060c0d1d1c406df76c50e04b704c938afe0",
+      "extracted_text_characters": 38,
+      "extracted_text_lines": 6,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-27",
+      "chapter_page_index": 27,
+      "physical_pdf_page": 88,
+      "printed_footer_counter": 76,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e31fdd114f997281ad141d3eca0231be84639e13fa68ba11bab140a0424af17a",
+      "extracted_text_characters": 38,
+      "extracted_text_lines": 6,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-28",
+      "chapter_page_index": 28,
+      "physical_pdf_page": 89,
+      "printed_footer_counter": 77,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "3a58d4f8329db58f472c5fbde5fdab31191c569a3e5a4db9ebdb9ab086625a5c",
+      "extracted_text_characters": 458,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-29",
+      "chapter_page_index": 29,
+      "physical_pdf_page": 90,
+      "printed_footer_counter": 78,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f78ee304708dbbb0890e4872fa5002c739e5c6069b040b4291b08b2b06508e31",
+      "extracted_text_characters": 129,
+      "extracted_text_lines": 12,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-30",
+      "chapter_page_index": 30,
+      "physical_pdf_page": 91,
+      "printed_footer_counter": 79,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "c2ce391e0b45775cc546823db633fa43fa363fb56a75be97fb0f2ab0a9098aae",
+      "extracted_text_characters": 452,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-31",
+      "chapter_page_index": 31,
+      "physical_pdf_page": 92,
+      "printed_footer_counter": 80,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "b3781d2e259afd6fc2640091cdbc48dd153a01678438260535d4d1ea42e4f53e",
+      "extracted_text_characters": 208,
+      "extracted_text_lines": 14,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-32",
+      "chapter_page_index": 32,
+      "physical_pdf_page": 93,
+      "printed_footer_counter": 81,
+      "section_tags": [
+        "RULES_OF_OBSERVATION",
+        "M0_M1_M2_MONOWAVE_GROUPS",
+        "BOUNDARY_BREAK_EVENT_PROVENANCE"
+      ],
+      "prior_implementation_status": "OBSERVATION_M0_M1_M2_TRI_STATE_GROUP_FORM_AND_EVENT_LINKAGE; AUTO_OHLC_BACKTRACKING_NOT_IMPLEMENTED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "9968d7a3c2ae6cbfc417516732e374da34e07f8680cc65f4d964ca7590d1ccf8",
+      "extracted_text_characters": 1387,
+      "extracted_text_lines": 25,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-33",
+      "chapter_page_index": 33,
+      "physical_pdf_page": 94,
+      "printed_footer_counter": 82,
+      "section_tags": [
+        "RETRACEMENT_RULES_OVERVIEW",
+        "RULE_IDENTIFIER_MEASUREMENT"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "ba47b5b8eabf5f1106637c432e633b4a16ce9da33ffdad32d7e356cc6e094685",
+      "extracted_text_characters": 2306,
+      "extracted_text_lines": 40,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-34",
+      "chapter_page_index": 34,
+      "physical_pdf_page": 95,
+      "printed_footer_counter": 83,
+      "section_tags": [
+        "RETRACEMENT_RULES_OVERVIEW",
+        "RULE_IDENTIFIER_MEASUREMENT"
+      ],
+      "prior_implementation_status": "PARTIAL_SOURCE_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "1d2c55de0f0129467b4e6038765399c22025fea44783cf6e34bb9c5317ad7993",
+      "extracted_text_characters": 1772,
+      "extracted_text_lines": 32,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-35",
+      "chapter_page_index": 35,
+      "physical_pdf_page": 96,
+      "printed_footer_counter": 84,
+      "section_tags": [
+        "R1_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_CONDITION_D_CONFLICT_RECORDED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "650581e8afc1a895095ebdc09ab9d2ef3dc97aeeb23d242637905302fa753d97",
+      "extracted_text_characters": 1277,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-36",
+      "chapter_page_index": 36,
+      "physical_pdf_page": 97,
+      "printed_footer_counter": 85,
+      "section_tags": [
+        "R1_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_CONDITION_D_CONFLICT_RECORDED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f7b27521da54aa33831f02bd5fc801fef21c2b5956afdac3e94c60a8125627f8",
+      "extracted_text_characters": 115,
+      "extracted_text_lines": 7,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-37",
+      "chapter_page_index": 37,
+      "physical_pdf_page": 98,
+      "printed_footer_counter": 86,
+      "section_tags": [
+        "R2_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "ab93ebb85fe517e1e54fe483476d43dfccffcf86d652212515215ed661d28b79",
+      "extracted_text_characters": 1250,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-38",
+      "chapter_page_index": 38,
+      "physical_pdf_page": 99,
+      "printed_footer_counter": 87,
+      "section_tags": [
+        "R2_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "dffd22e8af21037a67cc34a661f36342321c659ad5519c2bfb9edd419ec3b0cb",
+      "extracted_text_characters": 320,
+      "extracted_text_lines": 10,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-39",
+      "chapter_page_index": 39,
+      "physical_pdf_page": 100,
+      "printed_footer_counter": 88,
+      "section_tags": [
+        "R3_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e1c82cc7326fba8e248eeafab52286945fc15a38962eda29d4b2d549867afab1",
+      "extracted_text_characters": 1328,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-40",
+      "chapter_page_index": 40,
+      "physical_pdf_page": 101,
+      "printed_footer_counter": 89,
+      "section_tags": [
+        "R3_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "0c1c3644376f01a3ccaf1b8da22afd08c5a20c79dc71ddaa131f8d48895c9279",
+      "extracted_text_characters": 730,
+      "extracted_text_lines": 17,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-41",
+      "chapter_page_index": 41,
+      "physical_pdf_page": 102,
+      "printed_footer_counter": 90,
+      "section_tags": [
+        "R4_RULE_CONDITIONS_AND_CATEGORIES"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_AND_CATEGORY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "a76b15097a6cfe9e1cfe96ab05df7a29c97d0473eb8d95b0935e44840e3b2464",
+      "extracted_text_characters": 1361,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-42",
+      "chapter_page_index": 42,
+      "physical_pdf_page": 103,
+      "printed_footer_counter": 91,
+      "section_tags": [
+        "R4_RULE_CONDITIONS_AND_CATEGORIES"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_AND_CATEGORY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "db227e1dedc4aa4c09cbdc003dc1f1114b40aa47075f469b5875eede35fb4572",
+      "extracted_text_characters": 969,
+      "extracted_text_lines": 24,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-43",
+      "chapter_page_index": 43,
+      "physical_pdf_page": 104,
+      "printed_footer_counter": 92,
+      "section_tags": [
+        "R4_RULE_CONDITIONS_AND_CATEGORIES"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_AND_CATEGORY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "1e7f3a718b23f40d92695127d5fb7a978b1381db43fd02cb164c34203611ae9a",
+      "extracted_text_characters": 6,
+      "extracted_text_lines": 1,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-44",
+      "chapter_page_index": 44,
+      "physical_pdf_page": 105,
+      "printed_footer_counter": 93,
+      "section_tags": [
+        "R5_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "71dadbe891e8820365e1d9033d44bddee0c7bcd62fcf70f445748960bf92ad36",
+      "extracted_text_characters": 870,
+      "extracted_text_lines": 25,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-45",
+      "chapter_page_index": 45,
+      "physical_pdf_page": 106,
+      "printed_footer_counter": 94,
+      "section_tags": [
+        "R5_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "c3c4197aa03ac3e93aa04245405625f17ab90b377fdb776f5be6ccd1a82746ef",
+      "extracted_text_characters": 1188,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-46",
+      "chapter_page_index": 46,
+      "physical_pdf_page": 107,
+      "printed_footer_counter": 95,
+      "section_tags": [
+        "R6_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_RULE6_PARAGRAPH_PREDICATES_PARTIAL",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "91bb5a210c0eb9523157c56def88ded7cd2da24fd696e3eb957f36d983cd5104",
+      "extracted_text_characters": 1250,
+      "extracted_text_lines": 34,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-47",
+      "chapter_page_index": 47,
+      "physical_pdf_page": 108,
+      "printed_footer_counter": 96,
+      "section_tags": [
+        "R6_RULE_AND_CONDITIONS"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_RULE6_PARAGRAPH_PREDICATES_PARTIAL",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "0711ecf2066825ebd6b32bdd58f89ecdfffb3a82a58c28d6860a982924102893",
+      "extracted_text_characters": 2282,
+      "extracted_text_lines": 42,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-48",
+      "chapter_page_index": 48,
+      "physical_pdf_page": 109,
+      "printed_footer_counter": 97,
+      "section_tags": [
+        "R7_RULE_AND_CONDITIONS",
+        "GRAPHICAL_RULE_SUMMARY"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_RULE7_PARAGRAPH_PREDICATES_PARTIAL",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "625ea5d0294608cd17046a51f2eec51b5481415038f9a308b35fc63d0b87d84e",
+      "extracted_text_characters": 343,
+      "extracted_text_lines": 20,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-49",
+      "chapter_page_index": 49,
+      "physical_pdf_page": 110,
+      "printed_footer_counter": 98,
+      "section_tags": [
+        "R7_RULE_AND_CONDITIONS",
+        "GRAPHICAL_RULE_SUMMARY"
+      ],
+      "prior_implementation_status": "RULE_BOUNDARY_EXECUTABLE_RULE7_PARAGRAPH_PREDICATES_PARTIAL",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "23a8ac8927a0931e436fd3744698aabc5fba16c63df87aa563dec50cb478066c",
+      "extracted_text_characters": 133,
+      "extracted_text_lines": 12,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-50",
+      "chapter_page_index": 50,
+      "physical_pdf_page": 111,
+      "printed_footer_counter": 99,
+      "section_tags": [
+        "PRE_CONSTRUCTIVE_RULES_INTRODUCTION_AND_METHOD"
+      ],
+      "prior_implementation_status": "SOURCE_TEXT_INVENTORY_PARTIAL_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8e8c7de996fd0e657a6aba24ab4a65cdfee365c25cdc21dd240035d0b4c858c8",
+      "extracted_text_characters": 2492,
+      "extracted_text_lines": 40,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-51",
+      "chapter_page_index": 51,
+      "physical_pdf_page": 112,
+      "printed_footer_counter": 100,
+      "section_tags": [
+        "PRE_CONSTRUCTIVE_RULES_INTRODUCTION_AND_METHOD"
+      ],
+      "prior_implementation_status": "SOURCE_TEXT_INVENTORY_PARTIAL_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "042e5e2711442e62009c9f09e08ce36bf3162242af1ac51b7138dbeb979ca283",
+      "extracted_text_characters": 2512,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-52",
+      "chapter_page_index": 52,
+      "physical_pdf_page": 113,
+      "printed_footer_counter": 101,
+      "section_tags": [
+        "PRE_CONSTRUCTIVE_RULES_INTRODUCTION_AND_METHOD"
+      ],
+      "prior_implementation_status": "SOURCE_TEXT_INVENTORY_PARTIAL_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "2889d41f68b0cce729e6e03ade683cbbeb23c79bb66701cd0f2563234a08a103",
+      "extracted_text_characters": 2655,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-53",
+      "chapter_page_index": 53,
+      "physical_pdf_page": 114,
+      "printed_footer_counter": 102,
+      "section_tags": [
+        "PRE_CONSTRUCTIVE_RULES_INTRODUCTION_AND_METHOD"
+      ],
+      "prior_implementation_status": "SOURCE_TEXT_INVENTORY_PARTIAL_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "567f99a94392a6798cb91614fefa1b8c63061d13903f596bfb9389626283cca8",
+      "extracted_text_characters": 2710,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-54",
+      "chapter_page_index": 54,
+      "physical_pdf_page": 115,
+      "printed_footer_counter": 103,
+      "section_tags": [
+        "PRE_CONSTRUCTIVE_RULES_INTRODUCTION_AND_METHOD"
+      ],
+      "prior_implementation_status": "SOURCE_TEXT_INVENTORY_PARTIAL_EXECUTION",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e59323c41291cd93b16d2a7bb327e23197286d8cbd34386038f5396f269534c5",
+      "extracted_text_characters": 176,
+      "extracted_text_lines": 7,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-55",
+      "chapter_page_index": 55,
+      "physical_pdf_page": 116,
+      "printed_footer_counter": 104,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "92adfa1de536c0688cce46d6d733963a7a3cb046e2f03976859df0e8ecd84b38",
+      "extracted_text_characters": 2542,
+      "extracted_text_lines": 41,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-56",
+      "chapter_page_index": 56,
+      "physical_pdf_page": 117,
+      "printed_footer_counter": 105,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "a7e8121e4afd8427fd30807d998372ff4adf440de3b581d20e72cf478542248f",
+      "extracted_text_characters": 2642,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-57",
+      "chapter_page_index": 57,
+      "physical_pdf_page": 118,
+      "printed_footer_counter": 106,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "fb66da01a28699425ce538e06a9330845c6e1abef179219054d9c834a049ccb0",
+      "extracted_text_characters": 2391,
+      "extracted_text_lines": 40,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-58",
+      "chapter_page_index": 58,
+      "physical_pdf_page": 119,
+      "printed_footer_counter": 107,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "a2652ceae04e87dbd204991127ed0e197231d2e2982eb30315a1bd1df48fb5d4",
+      "extracted_text_characters": 6,
+      "extracted_text_lines": 1,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-59",
+      "chapter_page_index": 59,
+      "physical_pdf_page": 120,
+      "printed_footer_counter": 108,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "13ebd1ff28992acb741c4dcb2f24a73ea74e791cb24b651c0ad817474655c64f",
+      "extracted_text_characters": 2489,
+      "extracted_text_lines": 41,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-60",
+      "chapter_page_index": 60,
+      "physical_pdf_page": 121,
+      "printed_footer_counter": 109,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "28402ac9d22a82a4ac74b20142f7bdf8e9accf78355418dfa01390c396495527",
+      "extracted_text_characters": 2598,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-61",
+      "chapter_page_index": 61,
+      "physical_pdf_page": 122,
+      "printed_footer_counter": 110,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e5b61ec623efc0f0cd5e44361171e652b96860fe10b397ca53315ce42236f05e",
+      "extracted_text_characters": 2640,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-62",
+      "chapter_page_index": 62,
+      "physical_pdf_page": 123,
+      "printed_footer_counter": 111,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "9016b4935d97f75834470e772d02a53a4d41d354a733c619180a76f5cbdda133",
+      "extracted_text_characters": 2575,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-63",
+      "chapter_page_index": 63,
+      "physical_pdf_page": 124,
+      "printed_footer_counter": 112,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d3f3f31e40efd424d11fc86c8a797b91271fccf85fb1705ce4a15ad6a0345fd2",
+      "extracted_text_characters": 483,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-64",
+      "chapter_page_index": 64,
+      "physical_pdf_page": 125,
+      "printed_footer_counter": 113,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f3b3e302aa284c14fba5daad284302990a7893dda18a421b07533e9e557d18f4",
+      "extracted_text_characters": 2586,
+      "extracted_text_lines": 41,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-65",
+      "chapter_page_index": 65,
+      "physical_pdf_page": 126,
+      "printed_footer_counter": 114,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "13650c8c56848f163ff5fb5e5b14d945191206c591511a3b14b0e17b3b8630f9",
+      "extracted_text_characters": 2593,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-66",
+      "chapter_page_index": 66,
+      "physical_pdf_page": 127,
+      "printed_footer_counter": 115,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "1eaa4b729cf43f368e34cd706a4ba542c0e9d3f662a60559db13867852d51878",
+      "extracted_text_characters": 2590,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-67",
+      "chapter_page_index": 67,
+      "physical_pdf_page": 128,
+      "printed_footer_counter": 116,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "6b8b90f1759c07eaee60f6f798f6125c30140ee757033e3f02bec356d1531f12",
+      "extracted_text_characters": 2687,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-68",
+      "chapter_page_index": 68,
+      "physical_pdf_page": 129,
+      "printed_footer_counter": 117,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "cc00a036fd14811d96376c54632ebf6aecb0819ac2fa902f1fe8e958fcd607b8",
+      "extracted_text_characters": 2510,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-69",
+      "chapter_page_index": 69,
+      "physical_pdf_page": 130,
+      "printed_footer_counter": 118,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f2709a136d81885c773f8d3f960de5f4a0d3fb3d72d2863998a5ca960f48ac53",
+      "extracted_text_characters": 1909,
+      "extracted_text_lines": 39,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-70",
+      "chapter_page_index": 70,
+      "physical_pdf_page": 131,
+      "printed_footer_counter": 119,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "3e340393951fac3690a2d898d623fa5b1f390c50f40178709990c2d4f41da1aa",
+      "extracted_text_characters": 2540,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-71",
+      "chapter_page_index": 71,
+      "physical_pdf_page": 132,
+      "printed_footer_counter": 120,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "35f5ab2dd76e571d0d6729c60200d04a6e3d16cd70894cefc0515845378e36e9",
+      "extracted_text_characters": 1972,
+      "extracted_text_lines": 39,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-72",
+      "chapter_page_index": 72,
+      "physical_pdf_page": 133,
+      "printed_footer_counter": 121,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "fe6a82c9f73dadf88210cc7fa63bd2351ab62baeb62871abef07b6db59b22db2",
+      "extracted_text_characters": 2715,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-73",
+      "chapter_page_index": 73,
+      "physical_pdf_page": 134,
+      "printed_footer_counter": 122,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "fcbecc02ace1e341c8b1303fe057c18e2ac1d953d21de194aee1041e05645c2b",
+      "extracted_text_characters": 2607,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-74",
+      "chapter_page_index": 74,
+      "physical_pdf_page": 135,
+      "printed_footer_counter": 123,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "0fb8a5ead1f05c75e22baa0f904c5b3d91104ea94cbd68f42e23902695aba050",
+      "extracted_text_characters": 2630,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-75",
+      "chapter_page_index": 75,
+      "physical_pdf_page": 136,
+      "printed_footer_counter": 124,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "a840670c71dd97e9c68b5137f1a692301a5c23d0a501f4393a0f00cf2956141a",
+      "extracted_text_characters": 1820,
+      "extracted_text_lines": 36,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-76",
+      "chapter_page_index": 76,
+      "physical_pdf_page": 137,
+      "printed_footer_counter": 125,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8937039aa20025d6d88e84965c2a25790b9b93007a808d78c09421c6ea0bd8b0",
+      "extracted_text_characters": 1884,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-77",
+      "chapter_page_index": 77,
+      "physical_pdf_page": 138,
+      "printed_footer_counter": 126,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "7028005f3c72571838ce36eeeffd15c4263454402026cb5f85906d5032541f4c",
+      "extracted_text_characters": 1801,
+      "extracted_text_lines": 37,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-78",
+      "chapter_page_index": 78,
+      "physical_pdf_page": 139,
+      "printed_footer_counter": 127,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d1b9356c33f09a43c07f5db420112be798b57c5c5886899eaaf22d48e17d9260",
+      "extracted_text_characters": 1803,
+      "extracted_text_lines": 32,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-79",
+      "chapter_page_index": 79,
+      "physical_pdf_page": 140,
+      "printed_footer_counter": 128,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8748a606e985f2cebd8b4e73469b25b44b626a552bae4f9a13b637ae7e94d3f8",
+      "extracted_text_characters": 2500,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-80",
+      "chapter_page_index": 80,
+      "physical_pdf_page": 141,
+      "printed_footer_counter": 129,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8fead420d86fa96d7df63af5b40566ec28aafb4ac2730d9c6f48474ed238f973",
+      "extracted_text_characters": 2641,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-81",
+      "chapter_page_index": 81,
+      "physical_pdf_page": 142,
+      "printed_footer_counter": 130,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "c6a07f7c4044fa84bb05c29d63f0752964ced869ac8c8075d8f5be9df18dd5ce",
+      "extracted_text_characters": 2425,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-82",
+      "chapter_page_index": 82,
+      "physical_pdf_page": 143,
+      "printed_footer_counter": 131,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f98fba4e00642cba4005442426178fb54fba4c3e1fe79b015e7d15e8267a0036",
+      "extracted_text_characters": 2617,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-83",
+      "chapter_page_index": 83,
+      "physical_pdf_page": 144,
+      "printed_footer_counter": 132,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "1243e47046f5a62b212a5a4c7128d5a51ebfd80b4edd6863963a347263ff4515",
+      "extracted_text_characters": 2559,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-84",
+      "chapter_page_index": 84,
+      "physical_pdf_page": 145,
+      "printed_footer_counter": 133,
+      "section_tags": [
+        "R1_TO_R5_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "PARAGRAPH_METADATA_ONLY_FULL_PREDICATES_NOT_EXECUTABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "db165b6cbc52899c13df6b6966a844f91dc657faddda635fd38ba8ccaf377097",
+      "extracted_text_characters": 1790,
+      "extracted_text_lines": 33,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "HIGH_RES_RENDER_AVAILABLE"
+    },
+    {
+      "chapter_page_label": "3-85",
+      "chapter_page_index": 85,
+      "physical_pdf_page": 146,
+      "printed_footer_counter": 134,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R6A_MISSING_XWAVE_LABEL_DESTINATIONS_ROUTED_LEFT_RIGHT_OF_M1_CENTER_NONSTRUCTURAL",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "495680045c085d78b35ad2f46fc310c06f9f825065f1060807d3879eddd4c7c7",
+      "extracted_text_characters": 1559,
+      "extracted_text_lines": 29,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-86",
+      "chapter_page_index": 86,
+      "physical_pdf_page": 147,
+      "printed_footer_counter": 135,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R6B_M2_MISSING_WAVE_LABEL_DESTINATIONS_AND_POST_M2_XC3_ROUTING_SOURCE_GATED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "f432f7faeb0f8b0b8a03b932093c2129ff79d7493f287261f25268248b4e7cab",
+      "extracted_text_characters": 2571,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-87",
+      "chapter_page_index": 87,
+      "physical_pdf_page": 148,
+      "printed_footer_counter": 136,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R6B_M2_MISSING_WAVE_LABEL_DESTINATIONS_AND_POST_M2_XC3_ROUTING_SOURCE_GATED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "db1d73161fad612c598bf9e9dbe22aa5560b2487382cd27de6c7fa435c70ea29",
+      "extracted_text_characters": 2448,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-88",
+      "chapter_page_index": 88,
+      "physical_pdf_page": 149,
+      "printed_footer_counter": 137,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R6D_SOURCE_LABEL_ROUTING_CONTEXT; SOURCE_HOLDS_RETAINED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "97b2b195b8ca1d97bb8564504e6f43cbb96e2a250b20403f4c01ee815c66f018",
+      "extracted_text_characters": 2529,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-89",
+      "chapter_page_index": 89,
+      "physical_pdf_page": 150,
+      "printed_footer_counter": 138,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R7A_01_SOURCE_SCAN_VISUALLY_VERIFIED_DO_NOT_QUALIFIER; EXECUTABLE_TRI_STATE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "5fbc917baad6e9376ef93972e5d97bb3d007b7b4eda46276487c80b80834bb32",
+      "extracted_text_characters": 1676,
+      "extracted_text_lines": 31,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "RENDERED_SCAN_VISUAL_REVIEW_CONFIRMED_DO_NOT_ON_PRINTED_3_57"
+    },
+    {
+      "chapter_page_label": "3-90",
+      "chapter_page_index": 90,
+      "physical_pdf_page": 151,
+      "printed_footer_counter": 139,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R7B_MISSING_BWAVE_M2_CENTER_AND_POST_M2_ROUTING_SOURCE_GATED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "4be2ebe8a8314254afec150fa8c710c80b2e9a3b19d10508d60ef4cf9e1ae048",
+      "extracted_text_characters": 2483,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-91",
+      "chapter_page_index": 91,
+      "physical_pdf_page": 152,
+      "printed_footer_counter": 140,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "R7D_CONDITION_D_HEADER_START",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R7C_R7D_SOURCE_HOLDS_RETAINED; DIAGNOSTIC_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "832e5daa2db63f777a05af960a3d4834c053a3840d969008da852d6d24c367be",
+      "extracted_text_characters": 2538,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-92",
+      "chapter_page_index": 92,
+      "physical_pdf_page": 153,
+      "printed_footer_counter": 141,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "R7D_CONDITION_D_BODY",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R7C_R7D_SOURCE_HOLDS_RETAINED; DIAGNOSTIC_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "e7503e1a33f430ef30234dbb3d6b0ffb9bd352b4e18932167de1b45773873449",
+      "extracted_text_characters": 2705,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-93",
+      "chapter_page_index": 93,
+      "physical_pdf_page": 154,
+      "printed_footer_counter": 142,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS",
+        "R7D_CONDITION_D_BODY",
+        "MISSING_WAVE_LABEL_DESTINATION_ROUTING"
+      ],
+      "prior_implementation_status": "R7D_SOURCE_HOLDS_RETAINED; DIAGNOSTIC_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "47cf7d553fad4baa93f285c7c8ddefde5e23b24e0db8e5e7995a4c71cc0c64e4",
+      "extracted_text_characters": 2481,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-94",
+      "chapter_page_index": 94,
+      "physical_pdf_page": 155,
+      "printed_footer_counter": 143,
+      "section_tags": [
+        "R6_R7_PRECONSTRUCTIVE_PARAGRAPHS"
+      ],
+      "prior_implementation_status": "SECTION_INVENTORIED_PARAGRAPH_LEVEL_PREDICATES_NOT_ENCODED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "c726aa3cc50f91b06735cb1ecf7904a286ef981498e7531262ed17a0204f4e79",
+      "extracted_text_characters": 2549,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-95",
+      "chapter_page_index": 95,
+      "physical_pdf_page": 156,
+      "printed_footer_counter": 144,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES",
+        "PI_CONNECTOR_GRAMMAR",
+        "RELATIVE_SIZE_AND_PATTERN_ISOLATION"
+      ],
+      "prior_implementation_status": "PI_CONNECTOR_GRAMMAR_ONLY_DASH_AND_DOUBLE_PLUS; SINGLE_PLUS_UNRESOLVED",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "bdfd759c33b04420557de8eea449972e78ce8c3c5c91b86064afa8f06d8c339d",
+      "extracted_text_characters": 2683,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-96",
+      "chapter_page_index": 96,
+      "physical_pdf_page": 157,
+      "printed_footer_counter": 145,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES",
+        "PI_CONNECTOR_GRAMMAR",
+        "RELATIVE_SIZE_AND_PATTERN_ISOLATION"
+      ],
+      "prior_implementation_status": "49_PI_SOURCE_TEMPLATES_INDEXED; ONE_F3_EXAMPLE_7_OCR_LAYOUT_HOLD; CONNECTOR_GRAMMAR_DASH_AND_DOUBLE_PLUS",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "4408de9276c246f0631184ec338de7eef7ada0fa051e394613776a7a4050e5d7",
+      "extracted_text_characters": 2131,
+      "extracted_text_lines": 43,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-97",
+      "chapter_page_index": 97,
+      "physical_pdf_page": 158,
+      "printed_footer_counter": 146,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES",
+        "PI_CONNECTOR_GRAMMAR",
+        "RELATIVE_SIZE_AND_PATTERN_ISOLATION"
+      ],
+      "prior_implementation_status": "PI_COMPOUND_RELATIVE_SIZE_SUBSET_EXECUTABLE; L3_S-L3_RELATIONS_AND_TRAILING_PLACEHOLDER_HANDLING_ADDED_IN_3_3_71",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "3db971189bdcb205177b8ecda3821a8b51395416fc0bf929d9ff5e411316a5ff",
+      "extracted_text_characters": 2661,
+      "extracted_text_lines": 46,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-98",
+      "chapter_page_index": 98,
+      "physical_pdf_page": 159,
+      "printed_footer_counter": 147,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES",
+        "PI_CONNECTOR_GRAMMAR",
+        "RELATIVE_SIZE_AND_PATTERN_ISOLATION"
+      ],
+      "prior_implementation_status": "PI_XC3_CROSS_CONNECTOR_RELATIVE_SIZE_SUBSET_EXECUTABLE; WHOLE_TEMPLATE_EVALUATION_ACROSS_DOUBLE_PLUS",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d71edc3c57f9f46ff328868d3179d460a2c952b6e919aeee391e09c4c1b2dc9a",
+      "extracted_text_characters": 2187,
+      "extracted_text_lines": 44,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-99",
+      "chapter_page_index": 99,
+      "physical_pdf_page": 160,
+      "printed_footer_counter": 148,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES",
+        "PI_CONNECTOR_GRAMMAR",
+        "RELATIVE_SIZE_AND_PATTERN_ISOLATION"
+      ],
+      "prior_implementation_status": "PI_L3_S-L3_FIVE_LEG_RELATIVE_SIZE_SUBSET_EXECUTABLE; VIOLENT_RETRACE_REMAINS_QUALITATIVE_EVIDENCE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "ee1c027d527d48f20cf1721f3f442b49076d77cf99f6621603010a772c0cc855",
+      "extracted_text_characters": 2290,
+      "extracted_text_lines": 44,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-100",
+      "chapter_page_index": 100,
+      "physical_pdf_page": 161,
+      "printed_footer_counter": 149,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES"
+      ],
+      "prior_implementation_status": "PI_S5_L5_WHOLE_TEMPLATE_RELATIVE_SIZE_SUBSET_EXECUTABLE; QUALITATIVE_PREFERENCES_ANNOTATION_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "59d26a9c9f3230473b3839df2c2bd6b5fa1656f570df0f2d063c61530ab2e328",
+      "extracted_text_characters": 2613,
+      "extracted_text_lines": 45,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-101",
+      "chapter_page_index": 101,
+      "physical_pdf_page": 162,
+      "printed_footer_counter": 150,
+      "section_tags": [
+        "POSITION_INDICATORS_AND_SEQUENCE_TEMPLATES"
+      ],
+      "prior_implementation_status": "PI_S5_L5_WHOLE_TEMPLATE_RELATIVE_SIZE_SUBSET_EXECUTABLE; QUALITATIVE_PREFERENCES_ANNOTATION_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d08289a05cd23b704cc25a4024b932cafa9273ea3b2dac8e9e9c59f02411ce99",
+      "extracted_text_characters": 2470,
+      "extracted_text_lines": 44,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-102",
+      "chapter_page_index": 102,
+      "physical_pdf_page": 163,
+      "printed_footer_counter": 151,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW",
+        "SOURCE_ISOLATION_PROCEDURE_EXECUTED_CANDIDATE_ONLY"
+      ],
+      "prior_implementation_status": "PATTERN_ISOLATION_FORWARD_TERMINAL_BACKSTEP_SINGLE_START_ODD_COUNT_CANDIDATE_ONLY",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "9ba0f7e7185b494111b5d4f3b17d628ebb78bbb4e658a055f7423fd1b8bc364c",
+      "extracted_text_characters": 2300,
+      "extracted_text_lines": 39,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-103",
+      "chapter_page_index": 103,
+      "physical_pdf_page": 164,
+      "printed_footer_counter": 152,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW"
+      ],
+      "prior_implementation_status": "PARTIAL_CANDIDATE_ONLY_CHAPTER4_DEGREE_RULES_OUT_OF_CHAPTER_SCOPE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "ea6bc951a79fad68e81e1f12b3d826169ab57d0e05dd435da74dc07b5fa2b119",
+      "extracted_text_characters": 52,
+      "extracted_text_lines": 11,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-104",
+      "chapter_page_index": 104,
+      "physical_pdf_page": 165,
+      "printed_footer_counter": 153,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW"
+      ],
+      "prior_implementation_status": "PARTIAL_CANDIDATE_ONLY_CHAPTER4_DEGREE_RULES_OUT_OF_CHAPTER_SCOPE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "8d95073685dc3b6c619da0677332f796c9e4a3189d7d934d803c0925c371bd01",
+      "extracted_text_characters": 754,
+      "extracted_text_lines": 19,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-105",
+      "chapter_page_index": 105,
+      "physical_pdf_page": 166,
+      "printed_footer_counter": 154,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW"
+      ],
+      "prior_implementation_status": "PARTIAL_CANDIDATE_ONLY_CHAPTER4_DEGREE_RULES_OUT_OF_CHAPTER_SCOPE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "d9034793b6ac1a5e06cf678365157fba0563fe137dede14d60fe75ef97f7ba88",
+      "extracted_text_characters": 1445,
+      "extracted_text_lines": 32,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-106",
+      "chapter_page_index": 106,
+      "physical_pdf_page": 167,
+      "printed_footer_counter": 155,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW"
+      ],
+      "prior_implementation_status": "PARTIAL_CANDIDATE_ONLY_CHAPTER4_DEGREE_RULES_OUT_OF_CHAPTER_SCOPE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "5b6aa4d1ec7a746c4d01bb32d68362e7f44198543066800b24f62687a2dbeef5",
+      "extracted_text_characters": 1674,
+      "extracted_text_lines": 35,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-107",
+      "chapter_page_index": 107,
+      "physical_pdf_page": 168,
+      "printed_footer_counter": 156,
+      "section_tags": [
+        "PATTERN_ISOLATION",
+        "SPECIAL_COMPACTION",
+        "COMPLEXITY_LEVEL_REVIEW"
+      ],
+      "prior_implementation_status": "PARTIAL_CANDIDATE_ONLY_CHAPTER4_DEGREE_RULES_OUT_OF_CHAPTER_SCOPE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "7bf46af75813d663d9cdb7a8a38fe4f91ae483cf4aac5d93cce0c5ed772bf08a",
+      "extracted_text_characters": 118,
+      "extracted_text_lines": 7,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    },
+    {
+      "chapter_page_label": "3-108",
+      "chapter_page_index": 108,
+      "physical_pdf_page": 169,
+      "printed_footer_counter": 157,
+      "section_tags": [
+        "CHAPTER_SYNOPSIS"
+      ],
+      "prior_implementation_status": "SOURCE_INVENTORY_COMPLETE_IMPLEMENTATION_NOT_APPLICABLE",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "extracted_text_sha256": "7a460d4016815e6f0ca429ac047f952ea375b25ad5409dd83d83a68dfef58a6e",
+      "extracted_text_characters": 1730,
+      "extracted_text_lines": 32,
+      "text_extraction_status": "EXTRACTED_NONEMPTY",
+      "rendered_visual_review": "CONTACT_SHEET_OR_PRIOR_RENDER_REFERENCE"
+    }
+  ],
+  "counts": {
+    "pages": 108,
+    "nonempty_text_pages": 108,
+    "high_res_rendered_pages": 30
+  },
+  "visual_review_scope": "HIGH_RES_RENDERED_PDF_PHYSICAL_PAGES_66_TO_75_FOR_RULE_OF_PROPORTION; PI_DEFINITION_AND_SEQUENCE_PAGES_157_TO_162_REVIEWED; PATTERN_ISOLATION_AND_FIGURE_3_36_PAGES_163_TO_167_REVIEWED; SELECTED_OBSERVATION_AND_R6_R7_PAGES_REVIEWED; NOT_AN_EXHAUSTIVE_MANUAL_REVIEW_OF_ALL_108_CHAPTER_PAGES"
+}

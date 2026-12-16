@@ -1,0 +1,1056 @@
+{
+  "schema": "MASTER-BIBLE-DOCTRINE-V2",
+  "authority": "MASTER_BIBLE_NEELY_1990_V2",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "status": "SOURCE_DERIVED_GOVERNANCE_DOCTRINE",
+  "certification_authority": "NONE",
+  "structural_mutation_allowed": false,
+  "rules": [
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME",
+      "chapter": 1,
+      "record_role": "AGGREGATE_PARENT_ONLY",
+      "statement": "Aggregate doctrine family: structural priority over time observations; limits on absolute anticipation; predictability after termination; instruction to wait for pattern completion before acting; near-completion termination confidence; and the growth of alternative interpretations through the middle of a developing move. This parent is a compatibility/grouping record, not a separately attested atomic predicate.",
+      "runtime_class": "DOCTRINE",
+      "decomposed_into": [
+        "CH1-STRUCTURE-OVER-TIME-01-STRUCTURE-PRIORITY",
+        "CH1-STRUCTURE-OVER-TIME-02-ABSOLUTE-ANTICIPATION-LIMIT",
+        "CH1-STRUCTURE-OVER-TIME-03-POST-TERMINATION-PREDICTABILITY",
+        "CH1-STRUCTURE-OVER-TIME-04-NEAR-COMPLETION-TERMINATION-CONFIDENCE",
+        "CH1-STRUCTURE-OVER-TIME-05-MID-PATTERN-AMBIGUITY",
+        "CH1-STRUCTURE-OVER-TIME-06-COMPLETION-BEFORE-ACTION"
+      ],
+      "source_attestation_status": "AGGREGATE_SCOPE_ONLY_CHILDREN_ATTESTED_INDEPENDENTLY",
+      "source_attestation_registry_ids": [
+        "ch01-doctrine-structure-over-time-01-structure-priority",
+        "ch01-doctrine-structure-over-time-02-absolute-anticipation-limit",
+        "ch01-doctrine-structure-over-time-03-post-termination-predictability",
+        "ch01-doctrine-structure-over-time-04-near-completion-termination-confidence",
+        "ch01-doctrine-structure-over-time-05-mid-pattern-ambiguity",
+        "ch01-doctrine-structure-over-time-06-completion-before-action"
+      ],
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "authority": "GROUPING_AND_BACKWARD_COMPATIBILITY_ONLY; NOT_AN_ATOMIC_PREDICATE; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE",
+      "legacy_statement": "Structure generally supersedes isolated time observations; forecasting certainty increases as patterns approach completion.",
+      "legacy_statement_status": "RETAINED_FOR_AUDIT_ONLY; EXPANDED_CHILDREN_REPLACE_AS_ACTIVE_CLAIM_SET"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES",
+      "chapter": 1,
+      "record_role": "AGGREGATE_PARENT_ONLY",
+      "statement": "Aggregate doctrine family: open-minded analysis, no preconceived scenario, no opinion-fitting count, conclusions following the count, bias restraint, pattern evolution, objective larger-structure integration, and alternatives during indeterminacy. This parent is a compatibility/grouping record, not a separately attested atomic predicate.",
+      "runtime_class": "GOVERNANCE",
+      "decomposed_into": [
+        "CH1-OPEN-POSSIBILITIES-01-ALLOW-ALL-POSSIBILITIES",
+        "CH1-OPEN-POSSIBILITIES-02-NO-PRECONCEIVED-SCENARIO",
+        "CH1-OPEN-POSSIBILITIES-03-NO-COUNT-TO-FIT-OPINION",
+        "CH1-OPEN-POSSIBILITIES-04-CONCLUSIONS-FOLLOW-COUNT",
+        "CH1-OPEN-POSSIBILITIES-05-AVOID-OPTIMISM-PESSIMISM-BIAS",
+        "CH1-OPEN-POSSIBILITIES-06-LET-PATTERN-EVOLVE",
+        "CH1-OPEN-POSSIBILITIES-07-OBJECTIVE-LARGER-SCHEME-INTEGRATION",
+        "CH1-OPEN-POSSIBILITIES-08-ALTERNATIVES-DURING-INDETERMINACY"
+      ],
+      "source_attestation_status": "AGGREGATE_SCOPE_ONLY_CHILDREN_ATTESTED_INDEPENDENTLY",
+      "source_attestation_registry_ids": [
+        "ch01-doctrine-open-possibilities-01-allow-all-possibilities",
+        "ch01-doctrine-open-possibilities-02-no-preconceived-scenario",
+        "ch01-doctrine-open-possibilities-03-no-count-to-fit-opinion",
+        "ch01-doctrine-open-possibilities-04-conclusions-follow-count",
+        "ch01-doctrine-open-possibilities-05-avoid-optimism-pessimism-bias",
+        "ch01-doctrine-open-possibilities-06-let-pattern-evolve",
+        "ch01-doctrine-open-possibilities-07-objective-larger-scheme-integration",
+        "ch01-doctrine-open-possibilities-08-alternatives-during-indeterminacy"
+      ],
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "authority": "GROUPING_AND_BACKWARD_COMPATIBILITY_ONLY; NOT_AN_ATOMIC_PREDICATE; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE",
+      "legacy_statement": "Do not begin with a preconceived count; maintain alternative possibilities when evidence has not narrowed them.",
+      "legacy_statement_status": "RETAINED_FOR_AUDIT_ONLY; EXPANDED_CHILDREN_REPLACE_AS_ACTIVE_CLAIM_SET"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED",
+      "chapter": 1,
+      "record_role": "AGGREGATE_PARENT_ONLY",
+      "statement": "Aggregate doctrine family: complete accounting and classification, ground-up analysis, short-term-first construction, multi-timeframe chart organization, and placement of completed patterns in larger context. This parent is a compatibility/grouping record, not a separately attested atomic predicate.",
+      "runtime_class": "GOVERNANCE",
+      "decomposed_into": [
+        "CH1-ALL-ACTION-ACCOUNTED-01-ACCOUNT-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-02-CLASSIFY-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-03-BUILD-GROUND-UP-MOLECULAR",
+        "CH1-ALL-ACTION-ACCOUNTED-04-DO-NOT-START-LONG-TERM",
+        "CH1-ALL-ACTION-ACCOUNTED-05-LONG-TERM-AS-BYPRODUCT",
+        "CH1-ALL-ACTION-ACCOUNTED-06-KEEP-SHORT-TERM-ACCURATE",
+        "CH1-ALL-ACTION-ACCOUNTED-07-ORGANIZE-MTF-CHARTS",
+        "CH1-ALL-ACTION-ACCOUNTED-08-PATIENT-SHORT-TERM-ANALYSIS",
+        "CH1-ALL-ACTION-ACCOUNTED-09-COMPLETED-PATTERN-CONTEXT"
+      ],
+      "source_attestation_status": "AGGREGATE_SCOPE_ONLY_CHILDREN_ATTESTED_INDEPENDENTLY",
+      "source_attestation_registry_ids": [
+        "ch01-doctrine-all-action-accounted-01-account-all-market-action",
+        "ch01-doctrine-all-action-accounted-02-classify-all-market-action",
+        "ch01-doctrine-all-action-accounted-03-build-ground-up-molecular",
+        "ch01-doctrine-all-action-accounted-04-do-not-start-long-term",
+        "ch01-doctrine-all-action-accounted-05-long-term-as-byproduct",
+        "ch01-doctrine-all-action-accounted-06-keep-short-term-accurate",
+        "ch01-doctrine-all-action-accounted-07-organize-mtf-charts",
+        "ch01-doctrine-all-action-accounted-08-patient-short-term-analysis",
+        "ch01-doctrine-all-action-accounted-09-completed-pattern-context"
+      ],
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "authority": "GROUPING_AND_BACKWARD_COMPATIBILITY_ONLY; NOT_AN_ATOMIC_PREDICATE; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE",
+      "legacy_statement": "All material market action should be accounted for and classified before a bankable interpretation is accepted.",
+      "legacy_statement_status": "RETAINED_FOR_AUDIT_ONLY; EXPANDED_CHILDREN_REPLACE_AS_ACTIVE_CLAIM_SET"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-01-STRUCTURE-PRIORITY",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source states that market-movement structure should almost always take precedence over time observations.",
+      "claim_label": "Structure priority over isolated time observations",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-01-structure-priority",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-2"
+      ],
+      "physical_pdf_pages": [
+        14
+      ],
+      "document_footer_folios": [
+        "000002"
+      ],
+      "source_page_text_sha256": [
+        "8d9043592b3bd69361d3229f59d13d775f35670149d607065f2497bb2d7faa43"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-2;physical_pdf=14;footer=000002",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-02-ABSOLUTE-ANTICIPATION-LIMIT",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source rejects absolute anticipation of market movement as possible.",
+      "claim_label": "Limit on absolute anticipation",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-02-absolute-anticipation-limit",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-2"
+      ],
+      "physical_pdf_pages": [
+        14
+      ],
+      "document_footer_folios": [
+        "000002"
+      ],
+      "source_page_text_sha256": [
+        "8d9043592b3bd69361d3229f59d13d775f35670149d607065f2497bb2d7faa43"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-2;physical_pdf=14;footer=000002",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-03-POST-TERMINATION-PREDICTABILITY",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source identifies the greatest predictability as occurring immediately after a move has terminated.",
+      "claim_label": "Predictability after a move terminates",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-03-post-termination-predictability",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-2"
+      ],
+      "physical_pdf_pages": [
+        14
+      ],
+      "document_footer_folios": [
+        "000002"
+      ],
+      "source_page_text_sha256": [
+        "8d9043592b3bd69361d3229f59d13d775f35670149d607065f2497bb2d7faa43"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-2;physical_pdf=14;footer=000002",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-04-NEAR-COMPLETION-TERMINATION-CONFIDENCE",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source says high-confidence price/time termination estimates usually become available only when a pattern is near completion, and sometimes only after completion.",
+      "claim_label": "Termination confidence near pattern completion",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-04-near-completion-termination-confidence",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-10"
+      ],
+      "physical_pdf_pages": [
+        22
+      ],
+      "document_footer_folios": [
+        "000010"
+      ],
+      "source_page_text_sha256": [
+        "c4e51ddb0c712fb5902db870e92163cd4a951658894f339012e7ca425f7cbe02"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-10;physical_pdf=22;footer=000010",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-05-MID-PATTERN-AMBIGUITY",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source describes the number of possible in-progress patterns increasing again as price moves from an identified prior turning point toward the middle of a new pattern.",
+      "claim_label": "Increasing alternatives through the middle of a new pattern",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-05-mid-pattern-ambiguity",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-10"
+      ],
+      "physical_pdf_pages": [
+        22
+      ],
+      "document_footer_folios": [
+        "000010"
+      ],
+      "source_page_text_sha256": [
+        "c4e51ddb0c712fb5902db870e92163cd4a951658894f339012e7ca425f7cbe02"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-10;physical_pdf=22;footer=000010",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-STRUCTURE-OVER-TIME-06-COMPLETION-BEFORE-ACTION",
+      "chapter": 1,
+      "parent_id": "CH1-STRUCTURE-OVER-TIME",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source directs the analyst to wait for a pattern to complete before taking action.",
+      "claim_label": "Pattern completion precedes action",
+      "runtime_class": "DOCTRINE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-structure-over-time-06-completion-before-action",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-2"
+      ],
+      "physical_pdf_pages": [
+        14
+      ],
+      "document_footer_folios": [
+        "000002"
+      ],
+      "source_page_text_sha256": [
+        "8d9043592b3bd69361d3229f59d13d775f35670149d607065f2497bb2d7faa43"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-2;physical_pdf=14;footer=000002",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATOR_ONLY; SOURCE_TEXT_SEQUENCE_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_TRADING_AUTHORIZATION; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-01-ALLOW-ALL-POSSIBILITIES",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source calls for an open mind to all possibilities when applying the Theory.",
+      "claim_label": "Maintain an open mind to possibilities",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-01-allow-all-possibilities",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-23"
+      ],
+      "physical_pdf_pages": [
+        35
+      ],
+      "document_footer_folios": [
+        "000023"
+      ],
+      "source_page_text_sha256": [
+        "75d996df861a5bd586c356532002870bfa6cfebe6552a778b05b57ec649ec5c3"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-23;physical_pdf=35;footer=000023",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-02-NO-PRECONCEIVED-SCENARIO",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source says not to begin market analysis with a preconceived scenario.",
+      "claim_label": "Do not begin from a preconceived scenario",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-02-no-preconceived-scenario",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-23"
+      ],
+      "physical_pdf_pages": [
+        35
+      ],
+      "document_footer_folios": [
+        "000023"
+      ],
+      "source_page_text_sha256": [
+        "75d996df861a5bd586c356532002870bfa6cfebe6552a778b05b57ec649ec5c3"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-23;physical_pdf=35;footer=000023",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-03-NO-COUNT-TO-FIT-OPINION",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source rejects forcing an Elliott count to validate the analyst's existing opinion.",
+      "claim_label": "Do not mold a count to verify an opinion",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-03-no-count-to-fit-opinion",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22",
+        "1-23"
+      ],
+      "physical_pdf_pages": [
+        34,
+        35
+      ],
+      "document_footer_folios": [
+        "000022",
+        "000023"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd",
+        "75d996df861a5bd586c356532002870bfa6cfebe6552a778b05b57ec649ec5c3"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022,chapter=1-23;physical_pdf=35;footer=000023",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-04-CONCLUSIONS-FOLLOW-COUNT",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source frames conclusions as an outcome of a carefully constructed wave count, rather than as its starting premise.",
+      "claim_label": "Conclusions follow a carefully constructed count",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-04-conclusions-follow-count",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-23"
+      ],
+      "physical_pdf_pages": [
+        35
+      ],
+      "document_footer_folios": [
+        "000023"
+      ],
+      "source_page_text_sha256": [
+        "75d996df861a5bd586c356532002870bfa6cfebe6552a778b05b57ec649ec5c3"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-23;physical_pdf=35;footer=000023",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-05-AVOID-OPTIMISM-PESSIMISM-BIAS",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source advises analysts to avoid optimistic and pessimistic impulses while interpreting the market.",
+      "claim_label": "Avoid optimistic or pessimistic impulses",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-05-avoid-optimism-pessimism-bias",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-23"
+      ],
+      "physical_pdf_pages": [
+        35
+      ],
+      "document_footer_folios": [
+        "000023"
+      ],
+      "source_page_text_sha256": [
+        "75d996df861a5bd586c356532002870bfa6cfebe6552a778b05b57ec649ec5c3"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-23;physical_pdf=35;footer=000023",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-06-LET-PATTERN-EVOLVE",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source says not to force a market into a preferred pattern and to allow each pattern to evolve.",
+      "claim_label": "Allow each pattern to evolve",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-06-let-pattern-evolve",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-07-OBJECTIVE-LARGER-SCHEME-INTEGRATION",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source says to deduce objectively how an evolving pattern fits the broader structure, using the highest probabilities.",
+      "claim_label": "Objectively integrate a pattern into the larger structure",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-07-objective-larger-scheme-integration",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-OPEN-POSSIBILITIES-08-ALTERNATIVES-DURING-INDETERMINACY",
+      "chapter": 1,
+      "parent_id": "CH1-OPEN-POSSIBILITIES",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source explains that several interpretations may remain possible during parts of a developing pattern and that analysts may select different plausible scenarios.",
+      "claim_label": "Preserve alternatives during indeterminate phases",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-open-possibilities-08-alternatives-during-indeterminacy",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-10"
+      ],
+      "physical_pdf_pages": [
+        22
+      ],
+      "document_footer_folios": [
+        "000010"
+      ],
+      "source_page_text_sha256": [
+        "c4e51ddb0c712fb5902db870e92163cd4a951658894f339012e7ca425f7cbe02"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-10;physical_pdf=22;footer=000010",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-01-ACCOUNT-ALL-MARKET-ACTION",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source requires all market action to be accounted for before a bankable interpretation is produced.",
+      "claim_label": "Account for all market action",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-01-account-all-market-action",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-02-CLASSIFY-ALL-MARKET-ACTION",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source pairs accounting with classification of market action.",
+      "claim_label": "Classify all market action",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-02-classify-all-market-action",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-03-BUILD-GROUND-UP-MOLECULAR",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source describes constructing counts from the ground up on a fine-grained, molecular basis.",
+      "claim_label": "Build counts from the ground up",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-03-build-ground-up-molecular",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-04-DO-NOT-START-LONG-TERM",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source expressly cautions against beginning analysis by first interpreting a long-term price chart.",
+      "claim_label": "Do not start analysis from the long-term chart",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-04-do-not-start-long-term",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-05-LONG-TERM-AS-BYPRODUCT",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source describes a long-term count as the by-product of the short-term studies.",
+      "claim_label": "Treat the long-term count as a by-product of short-term studies",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-05-long-term-as-byproduct",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-06-KEEP-SHORT-TERM-ACCURATE",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source instructs analysts to keep short-term analysis accurate so longer-term possibilities can become evident as they unfold.",
+      "claim_label": "Preserve accuracy in short-term analysis",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-06-keep-short-term-accurate",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-07-ORGANIZE-MTF-CHARTS",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source describes organizing daily, weekly and monthly charts as the context for systematic analysis.",
+      "claim_label": "Organize daily, weekly and monthly charts",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-07-organize-mtf-charts",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-08-PATIENT-SHORT-TERM-ANALYSIS",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source says to work patiently with short-term data until a clearly definable pattern appears.",
+      "claim_label": "Work patiently with short-term data",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-08-patient-short-term-analysis",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH1-ALL-ACTION-ACCOUNTED-09-COMPLETED-PATTERN-CONTEXT",
+      "chapter": 1,
+      "parent_id": "CH1-ALL-ACTION-ACCOUNTED",
+      "record_role": "ATOMIC_DOCTRINE_CLAIM",
+      "statement": "The source distinguishes identifying a completed pattern from determining what part it becomes within the larger structure.",
+      "claim_label": "Place a completed pattern in the context of the whole",
+      "runtime_class": "GOVERNANCE",
+      "source_attestation_status": "VERIFIED_PDF_CITED",
+      "source_attestation_registry_id": "ch01-doctrine-all-action-accounted-09-completed-pattern-context",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_url": "https://djvu.online/file/XJkXvTT1bIJyE",
+      "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+      "source_locator_type": "USER_UPLOADED_PINNED_PRIMARY_PDF",
+      "chapter_relative_pages": [
+        "1-22"
+      ],
+      "physical_pdf_pages": [
+        34
+      ],
+      "document_footer_folios": [
+        "000022"
+      ],
+      "source_page_text_sha256": [
+        "04083185d9e86c455c02fb3a5b5bdb5e79c67215853a5f06a66284c1ab69ffbd"
+      ],
+      "source_locator": "USER_UPLOADED_PDF#chapter=1-22;physical_pdf=34;footer=000022",
+      "attestation_scope": "THIS_ATOMIC_INTRODUCTORY_DOCTRINE_CLAIM_AND_THE_LISTED_TEXT_LOCATORS_ONLY; NOT_A_FORMAL_NUMBERED_RULE; NOT_FULL_CHAPTER_SEMANTIC_PARITY; NOT_IMPLEMENTATION_EVIDENCE",
+      "implementation_status": "NOT_ASSESSED",
+      "implementation_refs": [],
+      "implementation_completeness": "NOT_IMPLIED_BY_SOURCE_ATTESTATION",
+      "enforcement_mode": "NON_EXECUTABLE_SOURCE_DOCTRINE; NO_RUNTIME_GATE_OR_CERTIFICATION_EFFECT",
+      "authority": "SOURCE_TRACEABILITY_ONLY; CERTIFICATION_NONE; FINAL_LOCK_FALSE; STRUCTURAL_MUTATION_FALSE"
+    },
+    {
+      "id": "CH2-MONOWAVE-BUILDING-BLOCK",
+      "chapter": 2,
+      "statement": "Monowaves are the atomic building blocks of larger wave patterns.",
+      "runtime_class": "DOCTRINE",
+      "source_locator": {
+        "chapter_pages": [
+          "2-2"
+        ],
+        "physical_pdf_pages": [
+          39
+        ],
+        "verification_registry_ids": [
+          "ch02-monowave-definition",
+          "ch02-figure-2-2"
+        ]
+      },
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_attestation_status": "VERIFIED_PDF_CITED; RULE_RECORD=ch02-monowave-definition; FIGURE_2_2_REFERENCE_IS_VISUAL_CROSSWALK_ONLY",
+      "source_attestation_scope": "PHYSICAL_PDF_39; CHAPTER_2_2; TEXT_LOCATOR_AND_VISIBLE_FOOTER; NO_CLAIM_OF_FULL_CHAPTER_RULE_PARITY",
+      "implementation_status": "PARTIAL_IMPLEMENTATION_MAPPED; SDE_1_1_ADAPTIVE_MONOWAVE_DISCOVERY_IS_NONCERTIFYING_AND_NOT_NEELY_SOURCE_CERTIFIED"
+    },
+    {
+      "id": "CH2-OHLC-HIGH-LOW-PRIMARY",
+      "chapter": 2,
+      "statement": "Actual high/low price action is required when available; closing-price-only series is an inferior fallback for wave analysis.",
+      "runtime_class": "DATA_GATE",
+      "source_locator": {
+        "chapter_pages": [
+          "2-12",
+          "2-13",
+          "2-14",
+          "2-15",
+          "2-16",
+          "2-17"
+        ],
+        "physical_pdf_pages": [
+          49,
+          54
+        ],
+        "verification_registry_ids": [
+          "ch02-cash-vs-futures",
+          "ch02-figure-2-4a",
+          "ch02-figure-2-4b",
+          "ch02-figure-2-4c",
+          "ch02-figure-2-4d",
+          "ch02-figure-2-5"
+        ]
+      },
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_attestation_status": "VERIFIED_PDF_CITED; RULE_RECORD=ch02-cash-vs-futures; FIGURE_REFERENCES_ATTEST_VISUAL_PRESENCE_ONLY",
+      "source_attestation_scope": "PHYSICAL_PDF_49_TO_54; CHAPTER_2_12_TO_2_17; DATA_CHOICE_AND_HIGH_LOW_ORDER_DISCUSSION",
+      "implementation_status": "IMPLEMENTED_RAW_OHLC_RANGE_CHANNEL_AND_CONTRIBUTOR_LINEAGE; EXTERNAL_CASH_SOURCE_AVAILABILITY_NOT_AUTHENTICATED"
+    },
+    {
+      "id": "CH2-ONE-FIGURE-PER-TIME-UNIT",
+      "chapter": 2,
+      "statement": "Use one analytical figure per time unit so each time step has a determinate place in chronology.",
+      "runtime_class": "DATA_GATE",
+      "source_locator": {
+        "chapter_pages": [
+          "2-13",
+          "2-14",
+          "2-15",
+          "2-21"
+        ],
+        "physical_pdf_pages": [
+          50,
+          58
+        ],
+        "verification_registry_ids": [
+          "ch02-cash-vs-futures",
+          "ch02-figure-2-4a",
+          "ch02-figure-2-4b",
+          "ch02-figure-2-6",
+          "ch02-figure-2-7"
+        ]
+      },
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_attestation_status": "VERIFIED_PDF_PAGE_TEXT_LOCATOR_ONLY; NO_ADDITIONAL_RULE_LEVEL_REGISTRY_RECORD",
+      "source_attestation_scope": "PHYSICAL_PDF_52_AND_58; CHAPTER_2_15_AND_2_21; PAGE_TEXT_HASHED; NOT_COUNTED_AS_AN_ADDITIONAL_RULE_ATTESTATION",
+      "implementation_status": "IMPLEMENTED_NATIVE_ONE_PRICE_PER_DECLARED_TIME_UNIT_CONTRACT; CONFIGURABLE_METHOD_POLICIES_ARE_NOT_VERBATIM_TEXTBOOK_FORMULA_PARITY"
+    },
+    {
+      "id": "CH2-MTF-SIMULTANEOUS",
+      "chapter": 2,
+      "statement": "The source recommends a minimum of three charts per market: daily, weekly and monthly.",
+      "runtime_class": "MTF_DOCTRINE",
+      "source_locator": {
+        "chapter_pages": [
+          "2-22"
+        ],
+        "physical_pdf_pages": [
+          59
+        ],
+        "verification_registry_ids": []
+      },
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "source_attestation_status": "VERIFIED_PDF_PAGE_TEXT_LOCATOR_ONLY; NO_RULE_LEVEL_REGISTRY_RECORD",
+      "source_attestation_scope": "PHYSICAL_PDF_59; CHAPTER_2_22; RECOMMENDATION_FOR_MINIMUM_DAILY_WEEKLY_MONTHLY_CHARTS_ONLY",
+      "implementation_status": "PARTIAL_PRESENTATION_MAPPING; CH2_INGRESS_HAS_DAILY_WEEKLY_MONTHLY_SERIES_BUT_DOES_NOT_GUARANTEE_THREE_CHART_RENDERING"
+    },
+    {
+      "id": "CH3-OBSERVATION-WINDOW",
+      "chapter": 3,
+      "statement": "The detailed retracement/Pre-Constructive process is intended to operate on a limited recent monowave window rather than an unbounded sequence.",
+      "runtime_class": "ANALYSIS_WINDOW"
+    },
+    {
+      "id": "CH3-RATIO-LEEWAY",
+      "chapter": 3,
+      "statement": "Specific Fibonacci relationships receive approximately four percent leeway; “almost/close to” is approximately ten percent.",
+      "runtime_class": "NUMERIC_TOLERANCE"
+    },
+    {
+      "id": "CH3-UNKNOWN-NOT-GUESSED",
+      "chapter": 3,
+      "statement": "When required evidence is unavailable, preserve the unresolved state rather than inventing a structural label.",
+      "runtime_class": "FAIL_CLOSED"
+    }
+  ],
+  "chapter1_doctrine_decomposition": {
+    "schema": "CH1_DOCTRINE_DECOMPOSITION_1_0",
+    "parent_record_count": 3,
+    "atomic_child_count": 23,
+    "children_by_parent": {
+      "CH1-STRUCTURE-OVER-TIME": [
+        "CH1-STRUCTURE-OVER-TIME-01-STRUCTURE-PRIORITY",
+        "CH1-STRUCTURE-OVER-TIME-02-ABSOLUTE-ANTICIPATION-LIMIT",
+        "CH1-STRUCTURE-OVER-TIME-03-POST-TERMINATION-PREDICTABILITY",
+        "CH1-STRUCTURE-OVER-TIME-06-COMPLETION-BEFORE-ACTION",
+        "CH1-STRUCTURE-OVER-TIME-04-NEAR-COMPLETION-TERMINATION-CONFIDENCE",
+        "CH1-STRUCTURE-OVER-TIME-05-MID-PATTERN-AMBIGUITY"
+      ],
+      "CH1-OPEN-POSSIBILITIES": [
+        "CH1-OPEN-POSSIBILITIES-01-ALLOW-ALL-POSSIBILITIES",
+        "CH1-OPEN-POSSIBILITIES-02-NO-PRECONCEIVED-SCENARIO",
+        "CH1-OPEN-POSSIBILITIES-03-NO-COUNT-TO-FIT-OPINION",
+        "CH1-OPEN-POSSIBILITIES-04-CONCLUSIONS-FOLLOW-COUNT",
+        "CH1-OPEN-POSSIBILITIES-05-AVOID-OPTIMISM-PESSIMISM-BIAS",
+        "CH1-OPEN-POSSIBILITIES-06-LET-PATTERN-EVOLVE",
+        "CH1-OPEN-POSSIBILITIES-07-OBJECTIVE-LARGER-SCHEME-INTEGRATION",
+        "CH1-OPEN-POSSIBILITIES-08-ALTERNATIVES-DURING-INDETERMINACY"
+      ],
+      "CH1-ALL-ACTION-ACCOUNTED": [
+        "CH1-ALL-ACTION-ACCOUNTED-01-ACCOUNT-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-02-CLASSIFY-ALL-MARKET-ACTION",
+        "CH1-ALL-ACTION-ACCOUNTED-03-BUILD-GROUND-UP-MOLECULAR",
+        "CH1-ALL-ACTION-ACCOUNTED-04-DO-NOT-START-LONG-TERM",
+        "CH1-ALL-ACTION-ACCOUNTED-05-LONG-TERM-AS-BYPRODUCT",
+        "CH1-ALL-ACTION-ACCOUNTED-06-KEEP-SHORT-TERM-ACCURATE",
+        "CH1-ALL-ACTION-ACCOUNTED-07-ORGANIZE-MTF-CHARTS",
+        "CH1-ALL-ACTION-ACCOUNTED-08-PATIENT-SHORT-TERM-ANALYSIS",
+        "CH1-ALL-ACTION-ACCOUNTED-09-COMPLETED-PATTERN-CONTEXT"
+      ]
+    },
+    "source_registry_child_record_count": 22,
+    "formal_numbered_rule_attestations_added": 0,
+    "implementation_status": "NOT_ASSESSED",
+    "authority": "NON_EXECUTABLE_INTRODUCTORY_DOCTRINE; SOURCE_ATTESTATION_ONLY; NO_CERTIFICATION_OR_FINAL_LOCK_EFFECT"
+  }
+}

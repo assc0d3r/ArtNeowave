@@ -1,0 +1,403 @@
+{
+  "$id": "CH12_CLOSED_RULE_REGISTRY_1_6",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "applicability_predicates": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "alleged_patterns": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "branch": {
+            "type": "string"
+          },
+          "case": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "endpoints": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "extensions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "families": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "family": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "ALWAYS",
+              "EMULATION_BRANCH",
+              "EMULATION_CASE",
+              "EMULATION_SCOPE",
+              "ENDPOINTS_WITH_FAMILY",
+              "EXTENSION_AND_FAMILY",
+              "EXTENSION_IN",
+              "FAMILY_IN",
+              "MW_EXTENSION",
+              "MW_IDENTITY",
+              "MW_MEASUREMENT",
+              "MW_SEALED_CLASSIFICATION",
+              "NONEMPTY_FAMILY",
+              "REVERSE_LOGIC",
+              "RUNNING_DOUBLE_THREE",
+              "TRIANGULAR_BOOLEAN_TRUE",
+              "TRIANGULAR_POSITIVE_INTEGER"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "description"
+        ],
+        "type": "object"
+      },
+      "minProperties": 39,
+      "type": "object"
+    },
+    "authority": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_authority": {
+          "const": "ENGINE_RECOMPUTED_FROM_AUTHENTICATED_CH9_CH4_CH7_CONTEXT_ONLY"
+        },
+        "caller_market_context_authority": {
+          "const": false
+        },
+        "caller_not_applicable_authority": {
+          "const": false
+        },
+        "caller_source_reference_authority": {
+          "const": false
+        },
+        "certification_authority": {
+          "const": "NONE"
+        },
+        "duplicate_rule_id": {
+          "const": "BLOCK"
+        },
+        "final_lock_grant": {
+          "const": false
+        },
+        "measurement_evidence_must_be_authenticated": {
+          "const": true
+        },
+        "registry_is_closed": {
+          "const": true
+        },
+        "result_alphabet": {
+          "const": "PER_RULE_CLOSED_ENUM"
+        },
+        "source_locator_validation": {
+          "const": "EXACT_REGISTRY_OBJECT_AND_LOCATOR_HASH"
+        },
+        "structural_mutation_allowed": {
+          "const": false
+        },
+        "unknown_applicability_predicate": {
+          "const": "BLOCK"
+        },
+        "unknown_rule_id": {
+          "const": "BLOCK"
+        }
+      },
+      "required": [
+        "registry_is_closed",
+        "unknown_rule_id",
+        "duplicate_rule_id",
+        "caller_source_reference_authority",
+        "caller_not_applicable_authority",
+        "source_locator_validation",
+        "final_lock_grant",
+        "certification_authority",
+        "structural_mutation_allowed",
+        "applicability_authority",
+        "unknown_applicability_predicate",
+        "result_alphabet",
+        "caller_market_context_authority",
+        "measurement_evidence_must_be_authenticated"
+      ],
+      "type": "object"
+    },
+    "chapter": {
+      "const": 12
+    },
+    "registry_id": {
+      "const": "NEOWAVE_MASTER_BIBLE_V2_CHAPTER_12_CLOSED_RULE_REGISTRY"
+    },
+    "registry_version": {
+      "const": "1.6"
+    },
+    "rules": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "allowed_results": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "allowed_severities": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "applicability_id": {
+            "type": "string"
+          },
+          "applicability_predicate_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "implementation_status": {
+            "type": "string"
+          },
+          "not_applicable_permitted": {
+            "type": "boolean"
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string"
+          },
+          "source_locator_id": {
+            "type": "string"
+          },
+          "source_locator_scope": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule_id",
+          "section",
+          "source_locator_id",
+          "applicability_id",
+          "applicability_predicate_id",
+          "severity",
+          "allowed_severities",
+          "allowed_results",
+          "not_applicable_permitted",
+          "implementation_status",
+          "description"
+        ],
+        "type": "object"
+      },
+      "minProperties": 50,
+      "type": "object"
+    },
+    "schema": {
+      "const": "CH12_CLOSED_RULE_REGISTRY_1_6"
+    },
+    "sections": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "completeness_effect": {
+            "type": "string"
+          },
+          "implementation_status": {
+            "type": "string"
+          },
+          "source_locator_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_locator_id",
+          "implementation_status",
+          "completeness_effect"
+        ],
+        "type": "object"
+      },
+      "minProperties": 8,
+      "type": "object"
+    },
+    "source": {
+      "additionalProperties": false,
+      "properties": {
+        "coordinate_system": {
+          "type": "string"
+        },
+        "page_count": {
+          "const": 513
+        },
+        "source_attestation_basis": {
+          "type": "string"
+        },
+        "source_id": {
+          "const": "MASTER_BIBLE_NEELY_1990_V2"
+        },
+        "source_pdf_reacquisition_status": {
+          "type": "string"
+        },
+        "source_pdf_sha256": {
+          "const": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585"
+        },
+        "title": {
+          "const": "Mastering Elliott Wave"
+        }
+      },
+      "required": [
+        "title",
+        "source_id",
+        "source_pdf_sha256",
+        "page_count",
+        "coordinate_system",
+        "source_attestation_basis",
+        "source_pdf_reacquisition_status"
+      ],
+      "type": "object"
+    },
+    "source_locators": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "attestation": {
+            "type": "string"
+          },
+          "chapter": {
+            "const": 12
+          },
+          "locator_id": {
+            "type": "string"
+          },
+          "locator_scope": {
+            "type": "string"
+          },
+          "locator_sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "physical_pdf_pages": {
+            "items": {
+              "maximum": 513,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "type": "array"
+          },
+          "printed_pages": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_pdf_sha256": {
+            "const": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585"
+          },
+          "source_title": {
+            "const": "Mastering Elliott Wave"
+          },
+          "status": {
+            "enum": [
+              "VERIFIED_SECTION_SPAN",
+              "UNRESOLVED"
+            ]
+          }
+        },
+        "required": [
+          "locator_id",
+          "chapter",
+          "source_title",
+          "source_pdf_sha256",
+          "name",
+          "printed_pages",
+          "physical_pdf_pages",
+          "status",
+          "attestation",
+          "locator_scope",
+          "locator_sha256"
+        ],
+        "type": "object"
+      },
+      "minProperties": 10,
+      "type": "object"
+    },
+    "special_obligations": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "applicability": {
+            "type": "string"
+          },
+          "implementation_status": {
+            "type": "string"
+          },
+          "obligation_id": {
+            "type": "string"
+          },
+          "required_fields": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "source_locator_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "obligation_id",
+          "source_locator_id",
+          "implementation_status",
+          "applicability",
+          "required_fields"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "registry_id",
+    "registry_version",
+    "chapter",
+    "source",
+    "authority",
+    "sections",
+    "source_locators",
+    "rules",
+    "special_obligations",
+    "applicability_predicates"
+  ],
+  "title": "Chapter 12 Closed Rule Registry 1.6",
+  "type": "object"
+}

@@ -1,0 +1,400 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neowave.local/schemas/CH9_EVIDENCE_INPUT_1_0.schema.json",
+  "title": "NEOWAVE Chapter 9 Evidence Input Contract 1.0",
+  "description": "Strict, candidate-specific binding of CH3-CH5 identity, CH6 receipt, CH7 complexity/Degree, CH8 identity, OHLC/MDA evidence, pivot lineage, timeframe and immutable cutoff. Content binding alone is not authentication; final-lock permission is never granted by this contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_version",
+    "candidate_id",
+    "timeframe",
+    "immutable_cutoff",
+    "upstream_candidate_sha256",
+    "ch3_ch4_ch5_candidate_identity",
+    "ch3_ch4_ch5_candidate_identity_sha256",
+    "chapter5_immutable_identity",
+    "chapter5_immutable_identity_sha256",
+    "ch6_receipt",
+    "ch6_receipt_validation",
+    "ch7_evidence",
+    "ch7_evidence_sha256",
+    "ch7_proof_tree",
+    "ch7_degree_evidence",
+    "ch8_identity",
+    "ch8_identity_sha256",
+    "ohlc_evidence",
+    "pivot_lineage",
+    "identity_validation",
+    "content_binding_status",
+    "authentication_status",
+    "provider_authentication",
+    "authority",
+    "contract_sha256",
+    "status",
+    "evidence_status",
+    "errors",
+    "missing",
+    "eligible_for_ch9_rule_evaluation",
+    "final_lock_permitted",
+    "certification_authority",
+    "structural_mutation_allowed",
+    "diagnostic_evaluation_preserved",
+    "interpretation_eligibility_scope"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH9_EVIDENCE_INPUT_1_0"
+    },
+    "contract_version": {
+      "const": "1.0"
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timeframe": {
+      "enum": [
+        "5M",
+        "15M",
+        "30M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ]
+    },
+    "immutable_cutoff": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "upstream_candidate_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "ch3_ch4_ch5_candidate_identity": {
+      "type": "object",
+      "required": [
+        "schema",
+        "candidate_id",
+        "timeframe",
+        "ch3",
+        "ch4",
+        "ch5"
+      ]
+    },
+    "ch3_ch4_ch5_candidate_identity_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "chapter5_immutable_identity": {
+      "type": "object"
+    },
+    "chapter5_immutable_identity_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "ch6_receipt": {
+      "type": "object",
+      "required": [
+        "schema",
+        "candidate_id",
+        "ch3_ch4_ch5_candidate_identity_sha256",
+        "receipt_sha256"
+      ]
+    },
+    "ch6_receipt_validation": {
+      "type": "object",
+      "required": [
+        "valid"
+      ]
+    },
+    "ch7_evidence": {
+      "type": "object",
+      "required": [
+        "candidate_id",
+        "identity_sha256",
+        "complexity_derivation",
+        "proof_tree_sha256",
+        "degree_assessment",
+        "compacted_degree_derivation"
+      ]
+    },
+    "ch7_evidence_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "ch7_proof_tree": {
+      "type": "object",
+      "required": [
+        "schema",
+        "root_candidate_id",
+        "root_identity_sha256"
+      ]
+    },
+    "ch7_degree_evidence": {
+      "type": "object",
+      "required": [
+        "same_degree_assessment",
+        "compacted_degree_derivation"
+      ]
+    },
+    "ch8_identity": {
+      "type": "object",
+      "required": [
+        "candidate_id",
+        "ch3_ch4_ch5_candidate_identity_sha256",
+        "ch8_input_record_sha256",
+        "ch8_candidate_audit_hash",
+        "ch8_aggregate_audit_hash"
+      ]
+    },
+    "ch8_identity_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "ohlc_evidence": {
+      "type": "object",
+      "required": [
+        "source_file_sha256",
+        "instrument",
+        "exchange",
+        "normalized_bars_sha256",
+        "normalized_bars",
+        "observed_path_sha256",
+        "bar_count",
+        "first_bar_timestamp_utc",
+        "last_bar_timestamp_utc",
+        "ch6_local_binding",
+        "mda_2_1_receipt",
+        "mda_ledger_sha256",
+        "mda_2_1_validation"
+      ],
+      "properties": {
+        "source_file_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "instrument": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exchange": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized_bars_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "normalized_bars": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/bar"
+          }
+        },
+        "observed_path_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bar_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "first_bar_timestamp_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "last_bar_timestamp_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ch6_local_binding": {
+          "type": "object"
+        },
+        "mda_2_1_receipt": {
+          "$ref": "#/$defs/mdaReceipt"
+        },
+        "mda_ledger_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "mda_2_1_validation": {
+          "type": "object",
+          "required": [
+            "verified",
+            "provider_key_id",
+            "adjudicator_key_id"
+          ]
+        }
+      }
+    },
+    "pivot_lineage": {
+      "type": "object",
+      "required": [
+        "status",
+        "pivot_count",
+        "endpoint_count",
+        "aligned_endpoint_count",
+        "pivot_ledger_sha256",
+        "pivot_ledger",
+        "endpoints",
+        "ch3_source_pivot_ledger_sha256",
+        "ch4_selected_pivot_ledger_sha256",
+        "ch5_selected_pivot_ledger_sha256"
+      ]
+    },
+    "identity_validation": {
+      "type": "object",
+      "required": [
+        "valid"
+      ]
+    },
+    "content_binding_status": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "authentication_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ]
+    },
+    "provider_authentication": {
+      "enum": [
+        "VERIFIED_TWO_AUTHORITY_MDA_2_1",
+        "NOT_VERIFIED"
+      ]
+    },
+    "authority": {
+      "const": "EVIDENCE_INPUT_ONLY_NO_FINAL_LOCK_GRANT"
+    },
+    "contract_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "status": {
+      "enum": [
+        "EVIDENCE_VERIFIED",
+        "FAILED_VALIDATION",
+        "UNTESTABLE"
+      ]
+    },
+    "evidence_status": {
+      "enum": [
+        "EVIDENCE_VERIFIED",
+        "FAILED_VALIDATION",
+        "UNTESTABLE"
+      ]
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "eligible_for_ch9_rule_evaluation": {
+      "type": "boolean"
+    },
+    "final_lock_permitted": {
+      "const": false
+    },
+    "certification_authority": {
+      "const": "NONE"
+    },
+    "structural_mutation_allowed": {
+      "const": false
+    },
+    "diagnostic_evaluation_preserved": {
+      "const": true
+    },
+    "interpretation_eligibility_scope": {
+      "const": "AUTHORITATIVE_SOURCE_LINKED_INTERPRETATION_ONLY"
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "bar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bar_index",
+        "timestamp_utc",
+        "open",
+        "high",
+        "low",
+        "close"
+      ],
+      "properties": {
+        "bar_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "open": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "low": {
+          "type": "number"
+        },
+        "close": {
+          "type": "number"
+        }
+      }
+    },
+    "signedEnvelope": {
+      "type": "object",
+      "required": [
+        "key_id",
+        "payload",
+        "signature_base64"
+      ],
+      "properties": {
+        "key_id": {
+          "type": "string"
+        },
+        "payload": {
+          "type": "object"
+        },
+        "signature_base64": {
+          "type": "string"
+        }
+      }
+    },
+    "mdaReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "candidate",
+        "market_data_receipt",
+        "reference_label_receipt"
+      ],
+      "properties": {
+        "schema": {
+          "const": "CH6_INDEPENDENT_REPLAY_FIXTURE_V1"
+        },
+        "candidate": {
+          "type": "object"
+        },
+        "market_data_receipt": {
+          "$ref": "#/$defs/signedEnvelope"
+        },
+        "reference_label_receipt": {
+          "$ref": "#/$defs/signedEnvelope"
+        }
+      }
+    }
+  }
+}

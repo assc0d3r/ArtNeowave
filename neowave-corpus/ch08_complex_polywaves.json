@@ -1,0 +1,201 @@
+{
+  "source_url": "",
+  "extraction_status": "PDF_TEXT_LAYER_EXTRACTED_WITH_SCOPED_VISUAL_PAGE_READS",
+  "chapter": 8,
+  "title": "Construction of Complex Polywaves, Multiwaves, etc.",
+  "page_range": null,
+  "elements": {
+    "complex_polywaves": {
+      "standard_type": "Impulsive or Corrective where the most subdivided wave is a Corrective polywave only",
+      "non_standard_type": "Requires x-waves between Standard Elliott Corrections"
+    },
+    "x_wave": {
+      "definition": "Corrective pattern separating two Standard Elliott Corrections",
+      "behavior": "Recognizable when two compacted Corrections are separated by intervening Corrective wave of lower Complexity"
+    },
+    "small_x_wave_patterns": {
+      "1_double_zigzag": "(5-3-5) + (x-wave) + (5-3-5) = 3",
+      "2_double_combination": "(5-3-5) + (x-wave) + (3-3-3-3-3, c.t.) = 3",
+      "3_double_flat": "(3-3-5) + (x-wave) + (3-3-5) = 3",
+      "4_triple_zigzag": "(5-3-5) + x + (5-3-5) + x + (5-3-5) = 3",
+      "5_triple_combination": "(3-3-5) + x + (3-3-5) + x + (3-3-3-3-3, c.t.) = 3",
+      "conditions": [
+        "Second wave of compacted patterns retraces 161.8%+ of first OR less than 61.8%",
+        "If more than 161.8% retrace, second should be considered Standard",
+        "Structure of x-wave not revealed — any Corrective pattern"
+      ]
+    },
+    "large_x_wave_patterns": {
+      "1_double_three_combination": "(3-3-5) + x + (3-3-3-3-3, c.t.) = 3",
+      "2_double_three": "(3-3-5) + x + (3-3-5) = 3",
+      "3_triple_three_combination": "(3-3-5) + x + (3-3-5) + x + (3-3-3-3-3, c.t.) = 3",
+      "4_triple_three": "(3-3-5) + x + (3-3-5) + x + (3-3-5) = 3",
+      "conditions": [
+        "X-wave larger than previous Correction",
+        "Triple Threes should be considered rare"
+      ]
+    },
+    "multiwave_construction": {
+      "impulsive": [
+        "Exactly one of waves 1,3,5 must be a polywave; other two monowaves",
+        "At least one of waves 2,4 must be a polywave",
+        "Largest Corrective occurs before or after Extended wave"
+      ],
+      "corrective": [
+        "One or two '5's subdivide into polywaves",
+        "If only one subdivided '5', must be wave 4 of Flat or Zigzag",
+        "Strong probability b-wave is a Corrective polywave"
+      ]
+    },
+    "complex_multiwaves": "Multiwaves combined with x-waves",
+    "macrowaves": {
+      "impulsive_minimum": "One 5 is a Multiwave and one other 5 is a Polywave",
+      "corrective_minimum": "One wave is a Multiwave and one is a Polywave"
+    },
+    "more_on_alternation": {
+      "intricacy": "Adjacent waves should differ in number of subdivisions; if both subdivide, other Alternation forms preferred",
+      "construction": "If one pattern is a Zigzag, next pattern should be anything but a Zigzag"
+    },
+    "extensions_vs_subdivisions": {
+      "principle": "Extension (longest Trending wave) and Subdivision (most complex wave) are separate phenomena",
+      "exception": "Usually both present in same wave (~90%), but not always",
+      "independent_rule": "See Rule 9-7 (Basic Neely Extensions)"
+    }
+  },
+  "figures_referenced": [
+    "8-1",
+    "8-2a",
+    "8-2b",
+    "8-3",
+    "8-4",
+    "8-5",
+    "8-6",
+    "8-7",
+    "8-8",
+    "8-9",
+    "8-10",
+    "8-11",
+    "8-12",
+    "8-13a",
+    "8-13b",
+    "8-14",
+    "8-15",
+    "8-16a",
+    "8-16b",
+    "8-17",
+    "8-18",
+    "8-19",
+    "8-20",
+    "8-21a",
+    "8-21b",
+    "8-24a",
+    "8-24b"
+  ],
+  "verification_items": [
+    "ch08-small-x-wave-patterns",
+    "ch08-large-x-wave-patterns",
+    "ch08-multiwave-requirements",
+    "ch08-extension-90-percent-coincidence",
+    "ch08-outline-page",
+    "ch08-standard-type-page",
+    "ch08-table-a-page",
+    "ch08-figure-8-1-page",
+    "ch08-table-b-large-x-spread",
+    "ch08-extension-subdivision-page",
+    "ch08-extension-variant-figures",
+    "ch08-count-origin-figures",
+    "ch08-termination-figures",
+    "ch08-page-8-15-unresolved-reference",
+    "ch08-figure-8-21b-cross-reference-conflict"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    287,
+    334
+  ],
+  "verification_source": "PINNED_513_PAGE_USER_UPLOADED_PDF_TEXT_LAYER_AND_SCOPED_144_DPI_PAGE_IMAGE_READS",
+  "page_range_status": "NO_COMPLETE_CHAPTER_RELATIVE_PAGE_CROSSWALK; DIRECT_INTERNAL_REFERENCES_ONLY",
+  "document_footer_folios": [
+    "000275",
+    "000322"
+  ],
+  "source_page_crosswalk": {
+    "policy": "NO_LINEAR_PHYSICAL_TO_CHAPTER_PAGE_OFFSET; DIRECT_INTERNAL_CROSS_REFERENCE_ONLY",
+    "confirmed_references": {
+      "8-1": {
+        "target_physical_pdf_pages": [
+          290
+        ],
+        "occurrence_physical_pdf_pages": [
+          291
+        ],
+        "status": "DIRECT_INTERNAL_CROSS_REFERENCE_CONFIRMED",
+        "evidence": "Physical page 291 directs reader to the Standard heading on page 8-1."
+      },
+      "8-4": {
+        "target_physical_pdf_pages": [
+          294
+        ],
+        "occurrence_physical_pdf_pages": [
+          290
+        ],
+        "status": "DIRECT_INTERNAL_CROSS_REFERENCE_CONFIRMED",
+        "evidence": "Physical page 290 states Figure 8-1 is on page 8-4."
+      },
+      "8-11": {
+        "target_physical_pdf_pages": [
+          302,
+          303
+        ],
+        "occurrence_physical_pdf_pages": [
+          292,
+          293
+        ],
+        "status": "DIRECT_INTERNAL_CROSS_REFERENCE_CONFIRMED",
+        "evidence": "Physical page 292 directs to the large-X heading on page 8-11; page 293 directs to Table B on page 8-11. The referenced section spans physical pages 302-303."
+      },
+      "8-21": {
+        "target_physical_pdf_pages": [
+          319
+        ],
+        "occurrence_physical_pdf_pages": [
+          308
+        ],
+        "status": "DIRECT_INTERNAL_CROSS_REFERENCE_CONFIRMED",
+        "evidence": "Physical page 308 identifies Extensions vs. Subdivisions on page 8-21; target heading begins physical page 319."
+      }
+    },
+    "unresolved_references": {
+      "8-15": {
+        "target_physical_pdf_pages": [],
+        "candidate_physical_pdf_pages": [
+          304,
+          305,
+          306,
+          307
+        ],
+        "occurrence_physical_pdf_pages": [
+          303
+        ],
+        "status": "UNRESOLVED_TARGET_NOT_SILENTLY_INFERRED",
+        "evidence": "Physical page 303 refers to two variations on page 8-15; candidate figure pages are not asserted as the target without direct locator evidence."
+      }
+    },
+    "conflicts": {
+      "8-27": {
+        "target_physical_pdf_pages": [],
+        "occurrence_physical_pdf_pages": [
+          331
+        ],
+        "status": "CONFLICT_DETECTED_FIGURE_ID_MISMATCH",
+        "evidence": "Physical page 331 cites Figure 8-21b at the bottom of page 8-27, while its own visually inspected figure is Figure 8-24b. Target not silently repaired."
+      }
+    },
+    "full_physical_page_inventory": "ch08_source_page_inventory_3_3_99.csv"
+  },
+  "figure_reference_status": {
+    "8-21b": "CITED_IN_SOURCE_BUT_NOT_FOUND_AS_A_FIGURE_ON_THE_CITED_PHYSICAL_PAGE; p331_SHOWS_8-24b; CONFLICT_RETAINED"
+  }
+}

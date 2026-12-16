@@ -1,0 +1,150 @@
+{
+  "schema": "CH9_ACTUAL_AJ_WORKFLOW_1_0",
+  "source": {
+    "title": "Mastering Elliott Wave, Glenn Neely and Eric Hall, Version 2.0 / revised April 1990",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "printed_pages": [
+      "9-15",
+      "9-16"
+    ],
+    "physical_pdf_pages": [
+      350,
+      351
+    ],
+    "printed_footer_folios": [
+      "000338",
+      "000339"
+    ],
+    "source_scope": "LOCKING_IN_STRUCTURE A-J AND REASSESSMENT FOOTNOTE TO CHAPTER 7 PAGE 7-3"
+  },
+  "workflow": {
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "repeat": "J_REPEATS_B_TO_J_ON_SURROUNDING_COMPACTED_STRUCTURE_UNTIL_LOCAL_FIXED_POINT_AT_IMMUTABLE_CUTOFF",
+    "A": {
+      "source_step": "MARK_EVERY_MONOWAVE_TERMINATION",
+      "implementation": "VALIDATE_SEALED_CH3_WAVE_AND_PIVOT_LEDGERS; RECOMPUTE_HASHES; MATCH_EACH_START_END_TO_SOURCE_BOUND_PIVOT; CHECK_CHRONOLOGY"
+    },
+    "B": {
+      "source_step": "RETRACEMENT_RULES_AND_PRECONSTRUCTIVE_LOGIC; PLACE_STRUCTURE_LABELS_AT_TURNING_POINTS",
+      "implementation": "CONSUME_CH3_SOURCE_PREDICATE_CONTEXTS_AND_PATTERN_ISOLATION_AUDIT; EXPLICIT_CONTRADICTION_FAILS; MISSING_OR_UNRESOLVED_PREDICATES_REMAIN_UNTESTABLE"
+    },
+    "C": {
+      "source_step": "GROUP_STRUCTURE_COMBINATIONS_AMONG_ADJACENT_MONOWAVES_IN_ACCEPTABLE_STANDARD_OR_NONSTANDARD_SERIES",
+      "implementation": "VERIFY_EXACT_CH4_SOURCE_CANDIDATE; ORDERED_WAVE_IDS_AND_LABELS; SERIES_MATCH; PIVOT_CHRONOLOGY; EVIDENCE_COMPLETENESS; REQUIRES_B_PASS"
+    },
+    "D": {
+      "source_step": "MOVE_TO_CHAPTER_5_IMPULSION_OR_CORRECTION_CLASSIFICATION",
+      "implementation": "BIND_IMPULSIVE_OR_CORRECTIVE_CLASS_TO_THE_EXACT_CH4_STRUCTURE_SERIES"
+    },
+    "E": {
+      "source_step": "PROCEED_THROUGH_ALL_ESSENTIAL_RULES_APPLICABLE_TO_FORMATION_CATEGORY",
+      "implementation": "REQUIRE_ALL_THREE_CH5_SPECIALIST_ENGINES; EXACT_CH6_CANDIDATE_PASS; RECOMPUTABLE_IDENTITY_BOUND_CH6_RECEIPT; NO_PARENT_RECEIPT_REUSE_FOR_CHILD"
+    },
+    "F": {
+      "source_step": "PLACE_PROGRESS_LABELS_AND_CONTINUE_THROUGH_CONDITIONAL_RULES",
+      "implementation": "REQUIRE_CH7_SAME_DEGREE_EVIDENCE_AND_CH5_CONDITIONAL_RULE_AUDIT; EVIDENCE_EMITTED_IS_NOT_A_PASS"
+    },
+    "G": {
+      "source_step": "CHECK_APPLICABLE_ADVANCED_PROGRESS_LABEL_AND_ADVANCED_LOGIC_RULES_INDEPENDENTLY",
+      "implementation": "REQUIRE_EXACT_IDENTITY_BOUND_CH10_AND_CH12_ACTIVE_RESULTS; RETAIN_EXACT_CH11_DIAGNOSTIC_SIDECAR; CH11_STATUS_AND_DIAGNOSTIC_BLOCKERS_NOT_CONSUMED_AS_CERTIFICATION_EVIDENCE"
+    },
+    "H": {
+      "source_step": "COMPACT_PATTERN_TO_BASE_STRUCTURE :3 OR :5 USING_CHAPTER_7",
+      "implementation": "CALL_ACTUAL_CH7_SOURCE_COMPACTION_MAP_AND_REASSESSMENT_ADAPTER; CREATE_DERIVED_WORKING_LEDGER; RUN_FRESH_CH3; VERIFY_COMPACTION_RECEIPT; PARENT_LEDGER_CH4_RESULT_AND_CH6_RECEIPT_IMMUTABLE"
+    },
+    "I": {
+      "source_step": "ASSIGN_COMPLEXITY_FROM_MONOWAVE_LEVEL_1_OR_VERIFIED_CHAPTER_7_COMPLEXITY_METHOD",
+      "implementation": "REQUIRE_CH7_RECURSIVE_COMPLEXITY_PASS; VERIFY_ROOT_CANDIDATE_AND_COMPOSITE_IDENTITY; RECOMPUTE_RETAINED_PROOF_TREE_HASH; VERIFY_NODE_LEDGER; BIND_TO_ACTUAL_COMPACTION_RECEIPT; CALLER_SCALARS_IGNORED"
+    },
+    "J": {
+      "source_step": "AFTER_COMPACTION_AND_COMPLEXITY_RETURN_TO_STEP_B_AND_REPEAT_STEP_B_TO_J_ON_SURROUNDING_STRUCTURE",
+      "implementation": "REVALIDATE_DERIVED_CH3_A; RERUN_DERIVED_CH3_B; VERIFY_COMPLETE_HASHED_CH4_SOURCE_SCAN_AT_SAME_CUTOFF; REENTER_CH4_ONLY_FOR_NEW_SOURCE_BOUND_DERIVED_BASE_PLUS_TERMINAL_L3_OR_L5; RECURSE_ONLY_WITH_FRESH_CHILD_CH3_CH4_CH5_CH6_CH7_CH10_AND_CH12_CERTIFICATION_INPUTS; FRESH_CH11_DIAGNOSTICS_RETAINED_SEPARATELY"
+    }
+  },
+  "compaction_control": {
+    "source_map": "CH7_SOURCE_DEFINED_COMPACTION_MAP_A_TO_F; X_WAVE_RULE_F_PRECEDENCE",
+    "parent_immutable": true,
+    "pre_and_post_ledger_hashes_required": true,
+    "compaction_receipt_hash_recomputed": true,
+    "fresh_ch3_execution_required": true,
+    "fresh_ch4_reentry": "ONLY_NEW_SOURCE_BOUND_DERIVED_BASE_PLUS_NEW_TERMINAL_L3_OR_L5; ALL_OTHER_BRANCHES_RETAINED",
+    "parent_ch6_receipt_reusable_for_child": false,
+    "child_fresh_receipts_required": [
+      "CH3",
+      "CH4",
+      "CH5",
+      "CH6",
+      "CH7",
+      "CH10",
+      "CH12"
+    ],
+    "child_diagnostic_outputs_required": [
+      "CH11"
+    ]
+  },
+  "recursive_reassessment": {
+    "max_iterations": 8,
+    "max_children": 128,
+    "cycle_detection": "HASHED_PARENT_IDENTITY_COMPACTION_RECEIPT_DERIVED_CH3_AND_CHILD_IDENTITY_SET",
+    "child_identity": "RECOMPUTE_HASH; VERIFY_EXACT_CH4_INPUT_INDEX_ID_AND_RAW_CANDIDATE_HASH; NO_ID_ONLY_LOOKUP",
+    "step_b_repeat": "FRESH_CH3_STEP_A_AND_STEP_B_ON_EACH_DERIVED_CHILD_LEDGER",
+    "queue_advance": "ONLY_AFTER_STEP_H_AND_STEP_I_PASS_AND_FRESH_CH4_CANDIDATE_EVIDENCE_GATE_PASS",
+    "source_scan_leaf": "ONLY_WHEN_COMPLETE_HASHED_CH4_SCAN_PROVES_ZERO_ELIGIBLE_NEW_L3_L5_CANDIDATES_AND_NO_CHILD_IDENTITIES",
+    "convergence": "INTERNALLY_COMPUTED_RECEIPT_FROM_ROOT_IDENTITY_IMMUTABLE_CUTOFF_COMPACTION_RECEIPTS_DERIVED_CH3_AND_COMPLETE_SOURCE_SCAN_HASHES; CALLER_CONVERGENCE_RECEIPT_IGNORED",
+    "stable_scope": "IMMUTABLE_CUTOFF_ONLY_NOT_FINAL_PATTERN_CERTIFICATION",
+    "failure_conditions": [
+      "CYCLE",
+      "ITERATION_BUDGET_EXCEEDED",
+      "CHILD_BUDGET_EXCEEDED",
+      "IDENTITY_HASH_MISMATCH",
+      "COMPACTION_RECEIPT_MISMATCH",
+      "SOURCE_SCAN_HASH_MISMATCH",
+      "PARENT_MUTATION",
+      "PARENT_RECEIPT_REUSE"
+    ],
+    "open_branch_status": "PENDING_OR_UNTESTABLE_OR_BLOCKED_OR_FAIL_PRESERVED; NEVER_ASSUMED_STABLE"
+  },
+  "status_vocabulary": [
+    "PASS",
+    "PENDING",
+    "UNTESTABLE",
+    "NOT_APPLICABLE",
+    "FAIL",
+    "BLOCKED",
+    "DIAGNOSTIC_ONLY"
+  ],
+  "authority": {
+    "ch11": "DIAGNOSTIC_ONLY",
+    "ch11_execution_required": true,
+    "ch11_step_g_consumption": false,
+    "ch11_recursive_child_certification_evidence": false,
+    "ch11_final_lock_grant_authority": false,
+    "ch11_final_lock_veto_authority": false,
+    "ch11_can_block_finalization": false,
+    "ch11_raw_diagnostic_status_preserved": true,
+    "active_step_g_certification_inputs": [
+      "CH10",
+      "CH12"
+    ],
+    "certification_authority": "NONE",
+    "final_lock_permitted": false,
+    "structural_mutation_allowed": false
+  },
+  "limitations": [
+    "CH7_COMPLEXITY_PROOF_TREE_MUST_BE_PRESENT_AND_RECOMPUTABLE_OR_STEP_I_IS_UNTESTABLE",
+    "CH3_POST_COMPACTION_STEP_B_NEEDS_SOURCE_PREDICATE_CONTEXTS; EMPTY_CONTEXTS_REMAIN_UNTESTABLE",
+    "CONTENT_HASHES_ARE_NOT_PROVIDER_SIGNATURES",
+    "PRODUCTION_EXTERNAL_TRUST_ROOTS_NOT_ACTIVE"
+  ]
+}

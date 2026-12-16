@@ -1,0 +1,59 @@
+{
+  "analysis_cutoff": null,
+  "candidate": {
+    "alternative_set_id": null,
+    "candidate_id": null,
+    "degree": null,
+    "immutable_ch3_ch4_ch5_identity_sha256": null,
+    "ordered_pivot_ids": [],
+    "pattern_family": null
+  },
+  "canonical_selection": "NONE",
+  "degree": null,
+  "exchange": null,
+  "expected_rule_outcomes_example": [
+    {
+      "evidence_reference": null,
+      "result": "PASS|FAIL|PENDING|UNTESTABLE",
+      "rule_id": null
+    }
+  ],
+  "fixture_class": "REAL_MARKET_DATA_REQUIRES_EXTERNAL_AUTHORITY",
+  "instrument": null,
+  "market_certification_granted": false,
+  "ohlc": {
+    "bar_count": null,
+    "path": null,
+    "session_calendar_sha256": null,
+    "sha256": null,
+    "timezone_policy": null
+  },
+  "provider_receipt": {
+    "key_id": null,
+    "payload": {
+      "instrument": null,
+      "license_or_entitlement_id": null,
+      "mda_ledger_sha256": null,
+      "raw_ohlc_sha256": null,
+      "retrieval_timestamp": null,
+      "source_endpoint_or_file_id": null,
+      "timeframe": null
+    },
+    "signature_base64": null
+  },
+  "reference_adjudication": {
+    "adjudicator_key_id": null,
+    "payload": {
+      "adjudication_methodology": null,
+      "alternative_branches_preserved": true,
+      "candidate_sha256": null,
+      "ohlc_sha256": null,
+      "rule_outcomes": [],
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    "signature_base64": null
+  },
+  "schema": "CH6_REAL_MARKET_REPLAY_INTAKE_V1",
+  "structural_mutation_allowed": false,
+  "timeframe": null
+}

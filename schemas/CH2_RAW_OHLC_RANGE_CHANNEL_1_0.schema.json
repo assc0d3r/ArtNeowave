@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH2_RAW_OHLC_RANGE_CHANNEL_1_0",
+  "title": "NEOWAVE Chapter 2 Raw OHLC Range Channel 1.0",
+  "type": "object",
+  "required": [
+    "schema",
+    "engine",
+    "exchange",
+    "symbol",
+    "analysis_cutoff_utc",
+    "ch2_receipt_sha256",
+    "source_manifest_sha256",
+    "timezone",
+    "naive_timestamp_policy",
+    "source_frame_count",
+    "range_engine_timeframes",
+    "source_frames",
+    "channel_sha256",
+    "provider_authenticated",
+    "authority",
+    "canonical_selection",
+    "certification_authority",
+    "final_lock_permitted",
+    "structural_mutation_allowed",
+    "instrument_provenance",
+    "instrument_provenance_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH2_RAW_OHLC_RANGE_CHANNEL_1_0"
+    },
+    "engine": {
+      "const": "CH2-RAW-OHLC-RANGE-CHANNEL-1.0"
+    },
+    "exchange": {
+      "type": "string",
+      "minLength": 1
+    },
+    "symbol": {
+      "type": "string",
+      "minLength": 1
+    },
+    "analysis_cutoff_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ch2_receipt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "naive_timestamp_policy": {
+      "enum": [
+        "REJECT",
+        "LOCALIZE_SOURCE_TIMEZONE"
+      ]
+    },
+    "source_frame_count": {
+      "type": "integer",
+      "minimum": 6
+    },
+    "range_engine_timeframes": {
+      "const": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ]
+    },
+    "source_frames": {
+      "type": "object",
+      "minProperties": 6,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "timeframe",
+          "source_columns",
+          "semantic_columns",
+          "source_row_count",
+          "source_frame_sha256",
+          "rows",
+          "range_engine_admitted_row_count",
+          "range_engine_frame_sha256",
+          "range_engine_row_bindings"
+        ],
+        "properties": {
+          "timeframe": {
+            "type": "string"
+          },
+          "source_columns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "semantic_columns": {
+            "type": "object"
+          },
+          "source_row_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source_frame_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_timeframe",
+                "source_index",
+                "original_index",
+                "original_row",
+                "timestamp_utc",
+                "open",
+                "high",
+                "low",
+                "close",
+                "partial_flag_column",
+                "partial_flag_value",
+                "source_row_id",
+                "row_sha256",
+                "disposition"
+              ],
+              "properties": {
+                "source_timeframe": {
+                  "type": "string"
+                },
+                "source_index": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "original_row": {
+                  "type": "object"
+                },
+                "timestamp_utc": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "open": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "high": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "low": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "close": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "partial_flag_column": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "partial_flag_value": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "source_row_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "row_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "disposition": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "range_engine_admitted_row_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "range_engine_frame_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "range_engine_row_bindings": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "channel_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provider_authenticated": {
+      "const": false
+    },
+    "authority": {
+      "const": "CONTENT_BOUND_ONLY_NOT_PROVIDER_AUTHENTICATED"
+    },
+    "canonical_selection": {
+      "type": "null"
+    },
+    "certification_authority": {
+      "const": "NONE"
+    },
+    "final_lock_permitted": {
+      "const": false
+    },
+    "structural_mutation_allowed": {
+      "const": false
+    },
+    "instrument_provenance": {
+      "$ref": "urn:neowave:schemas:NEOWAVE_INSTRUMENT_PROVENANCE_1_0"
+    },
+    "instrument_provenance_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": true
+}

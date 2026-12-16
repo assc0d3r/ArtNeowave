@@ -1,0 +1,4091 @@
+{
+  "$schema": "../schemas/CH11_SOURCE_FAMILY_RULES_1_0.schema.json",
+  "policy_id": "CH11_SOURCE_FAMILY_RULES_1_0",
+  "version": "1.0",
+  "engine": "CH11-APL-1.4-SOURCE-FAMILY-RULES-DIAGNOSTIC-ONLY",
+  "source": {
+    "title": "Mastering Elliott Wave, Version 2.0 (1990)",
+    "author": "Glenn Neely / Eric Hall",
+    "authority": "MASTER_BIBLE_CH11",
+    "sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "pdf_page_count": 513,
+    "chapter_body_physical_pdf_pages": [
+      374,
+      422
+    ],
+    "chapter_body_printed_pages": [
+      "11-1",
+      "11-49"
+    ],
+    "footer_folios": [
+      "000362",
+      "000410"
+    ],
+    "crosswalk_status": "SECTION_LEVEL_PAGE_MAPPING_FROM_3.3.115_SOURCE_AUDIT; PARAPHRASE_ONLY; NOT_VERBATIM_RULE_ATTESTATION",
+    "contents_pages_excluded": [
+      372,
+      373
+    ]
+  },
+  "family_registry": {
+    "TRENDING_IMPULSE": {
+      "subtypes": [
+        "W1_EXTENDED",
+        "W1_NON_EXTENDED",
+        "W2",
+        "W3_EXTENDED",
+        "W3_NON_EXTENDED",
+        "W4",
+        "W5_EXTENDED",
+        "W5_NON_EXTENDED",
+        "W5_FAILURE"
+      ],
+      "branches": [
+        "IMPULSE_TRENDING_W1_EXTENDED",
+        "IMPULSE_TRENDING_W1_NON_EXTENDED",
+        "IMPULSE_TRENDING_W2",
+        "IMPULSE_TRENDING_W3_EXTENDED",
+        "IMPULSE_TRENDING_W3_NON_EXTENDED",
+        "IMPULSE_TRENDING_W4",
+        "IMPULSE_TRENDING_W5_EXTENDED",
+        "IMPULSE_TRENDING_W5_NON_EXTENDED",
+        "IMPULSE_TRENDING_W5_FAILURE"
+      ]
+    },
+    "TERMINAL": {
+      "subtypes": [
+        "W1_EXTENDED",
+        "W1_NON_EXTENDED",
+        "W2",
+        "W3_EXTENDED",
+        "W3_NON_EXTENDED",
+        "W4",
+        "W5_EXTENDED",
+        "W5_NON_EXTENDED"
+      ],
+      "branches": [
+        "TERMINAL_W1_EXTENDED",
+        "TERMINAL_W1_NON_EXTENDED",
+        "TERMINAL_W2",
+        "TERMINAL_W3_EXTENDED",
+        "TERMINAL_W3_NON_EXTENDED",
+        "TERMINAL_W4",
+        "TERMINAL_W5_EXTENDED",
+        "TERMINAL_W5_NON_EXTENDED"
+      ]
+    },
+    "FLAT": {
+      "subtypes": [
+        "B_FAILURE",
+        "C_FAILURE",
+        "COMMON",
+        "DOUBLE_FAILURE",
+        "ELONGATED",
+        "IRREGULAR",
+        "IRREGULAR_FAILURE",
+        "RUNNING"
+      ],
+      "branches": [
+        "FLAT_B_FAILURE",
+        "FLAT_C_FAILURE",
+        "FLAT_COMMON",
+        "FLAT_DOUBLE_FAILURE",
+        "FLAT_ELONGATED",
+        "FLAT_IRREGULAR",
+        "FLAT_IRREGULAR_FAILURE",
+        "FLAT_RUNNING"
+      ]
+    },
+    "ZIGZAG": {
+      "subtypes": [
+        "WAVE_A",
+        "WAVE_B",
+        "WAVE_C"
+      ],
+      "branches": [
+        "ZIGZAG_WAVE_A",
+        "ZIGZAG_WAVE_B",
+        "ZIGZAG_WAVE_C"
+      ]
+    },
+    "TRIANGLE_CONTRACTING": {
+      "modes": [
+        "LIMITING",
+        "NON_LIMITING"
+      ],
+      "subtypes": [
+        "HORIZONTAL",
+        "IRREGULAR",
+        "RUNNING"
+      ],
+      "branches": [
+        "CONTRACTING_LIMITING_GENERAL",
+        "CONTRACTING_LIMITING_HORIZONTAL_WA",
+        "CONTRACTING_LIMITING_HORIZONTAL_WB",
+        "CONTRACTING_LIMITING_HORIZONTAL_WC",
+        "CONTRACTING_LIMITING_HORIZONTAL_WD",
+        "CONTRACTING_LIMITING_HORIZONTAL_WE",
+        "CONTRACTING_LIMITING_IRREGULAR_WA",
+        "CONTRACTING_LIMITING_IRREGULAR_WB",
+        "CONTRACTING_LIMITING_IRREGULAR_WC",
+        "CONTRACTING_LIMITING_IRREGULAR_WD",
+        "CONTRACTING_LIMITING_IRREGULAR_WE",
+        "CONTRACTING_LIMITING_RUNNING_WA",
+        "CONTRACTING_LIMITING_RUNNING_WB",
+        "CONTRACTING_LIMITING_RUNNING_WC",
+        "CONTRACTING_LIMITING_RUNNING_WD",
+        "CONTRACTING_LIMITING_RUNNING_WE",
+        "CONTRACTING_NON_LIMITING_GENERAL",
+        "CONTRACTING_NON_LIMITING_WA",
+        "CONTRACTING_NON_LIMITING_WE",
+        "CONTRACTING_NON_LIMITING_OCCURRENCES"
+      ]
+    },
+    "TRIANGLE_EXPANDING": {
+      "modes": [
+        "LIMITING",
+        "NON_LIMITING"
+      ],
+      "subtypes": [
+        "HORIZONTAL",
+        "IRREGULAR",
+        "RUNNING"
+      ],
+      "branches": [
+        "EXPANDING_GENERAL",
+        "EXPANDING_LIMITING_GENERAL",
+        "EXPANDING_LIMITING_HORIZONTAL",
+        "EXPANDING_LIMITING_IRREGULAR",
+        "EXPANDING_LIMITING_RUNNING",
+        "EXPANDING_NON_LIMITING"
+      ]
+    }
+  },
+  "branch_count": 56,
+  "unique_rule_id_count": 200,
+  "branch_rule_mapping_count": 224,
+  "observed_rule_modality_counts": {
+    "CONDITIONAL_MANDATORY": 2,
+    "MANDATORY": 135,
+    "MANDATORY_UNRESOLVED_OPERAND": 36,
+    "OBSERVATIONAL_GUIDANCE": 4,
+    "PROBABILISTIC_EXPECTATION": 40
+  },
+  "branches": [
+    {
+      "section_id": "GENERAL_PROGRESS_LABEL_APPLICATION",
+      "source_family": "Intro / prerequisites",
+      "source_physical_pdf_pages": [
+        374,
+        375
+      ],
+      "source_footer_folios": [
+        "000362",
+        "000363"
+      ],
+      "source_printed_pages": [
+        "11-1",
+        "11-2"
+      ],
+      "source_obligation_summary": "Progress Labels are a final pattern check after structure, retracement, channeling, alternation and Fibonacci analysis; labels imply price, time, structure, complexity, volume, velocity and momentum characteristics.",
+      "engine_rule_ids": [
+        "APL-CORRECTIVE-POSITION-EXCLUSIONS",
+        "APL-IMPULSE-POSITION-EXCLUSIONS",
+        "CH11-CANDIDATE-RECORD-WELL-FORMED",
+        "CH11-FAMILY-CLOSED-REGISTRY",
+        "CH11-FAMILY-SOURCE-COVERAGE",
+        "TRI-EXTENSION-CLASSIFICATION"
+      ],
+      "engine_rule_count": 6,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W1_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        376,
+        377
+      ],
+      "source_footer_folios": [
+        "000364",
+        "000365"
+      ],
+      "source_printed_pages": [
+        "11-3",
+        "11-4"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W1X-IF-ABOVE-POLY-W1-IS-POLY",
+        "TRI-W1X-W1-MOST-SUBDIVIDED-ABOVE-POLY",
+        "TRI-W1X-W2-COMPLEXER-SLOWER",
+        "TRI-W1X-W2-NOT-RUNNING",
+        "TRI-W1X-W2-RETRACE-QUALITATIVE",
+        "TRI-W1X-W5-SHORTEST"
+      ],
+      "engine_rule_count": 6,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W1_NON_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        377,
+        377
+      ],
+      "source_footer_folios": [
+        "000365",
+        "000365"
+      ],
+      "source_printed_pages": [
+        "11-4",
+        "11-4"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W1NX-W2-MAX99",
+        "TRI-W1NX-W3-GT-W1"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W2",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        377,
+        377
+      ],
+      "source_footer_folios": [
+        "000365",
+        "000365"
+      ],
+      "source_printed_pages": [
+        "11-4",
+        "11-4"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W2-A-GT618-FAILURE-REASSESSMENT",
+        "TRI-W2-CONTEXTUAL-RETRACE",
+        "TRI-W2-NOT-RUNNING",
+        "TRI-W2-SUBDIVISION-MATCH"
+      ],
+      "engine_rule_count": 4,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W3_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        377,
+        377
+      ],
+      "source_footer_folios": [
+        "000365",
+        "000365"
+      ],
+      "source_printed_pages": [
+        "11-4",
+        "11-4"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W3X-IMMEDIATE-W2-POWER-GE1",
+        "TRI-W3X-NESTED-W2-DECREASING",
+        "TRI-W3X-PARENT-02-LINE"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W3_NON_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        377,
+        377
+      ],
+      "source_footer_folios": [
+        "000365",
+        "000365"
+      ],
+      "source_printed_pages": [
+        "11-4",
+        "11-4"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W3NX-EXTENSION-ORDER",
+        "TRI-W3NX-W1X-TERMINATION"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W4",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        378,
+        378
+      ],
+      "source_footer_folios": [
+        "000366",
+        "000366"
+      ],
+      "source_printed_pages": [
+        "11-5",
+        "11-5"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W4-EXTENSION-DEPENDENT-ALTERNATION",
+        "TRI-W4-FAILURE-RETRACE",
+        "TRI-W4-FAILURE-RETRACE-MAX618"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W5_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        378,
+        378
+      ],
+      "source_footer_folios": [
+        "000366",
+        "000366"
+      ],
+      "source_printed_pages": [
+        "11-5",
+        "11-5"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W5X-LENGTH-MAX",
+        "TRI-W5X-LENGTH-MIN",
+        "TRI-W5X-NO-FULL-RETRACE"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W5_NON_EXTENDED",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        378,
+        378
+      ],
+      "source_footer_folios": [
+        "000366",
+        "000366"
+      ],
+      "source_printed_pages": [
+        "11-5",
+        "11-5"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W5NX-CORRECTIVE-RETRACE"
+      ],
+      "engine_rule_count": 1,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "IMPULSE_TRENDING_W5_FAILURE",
+      "source_family": "Trending Impulses",
+      "source_physical_pdf_pages": [
+        378,
+        379
+      ],
+      "source_footer_folios": [
+        "000366",
+        "000367"
+      ],
+      "source_printed_pages": [
+        "11-5",
+        "11-6"
+      ],
+      "source_obligation_summary": "Wave-1/2/3/4/5 extension-specific price, time, subdivision and failure relationships; position constraints apply.",
+      "engine_rule_ids": [
+        "TRI-W5FAIL-PARENT-ELIGIBILITY",
+        "TRI-W5FAIL-W1-W5-RELATION",
+        "TRI-W5FAIL-W4-COMPLEXITY"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W1_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        381,
+        381
+      ],
+      "source_footer_folios": [
+        "000369",
+        "000369"
+      ],
+      "source_printed_pages": [
+        "11-8",
+        "11-8"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-ESSENTIAL-IMPULSE-CONSTRUCTION",
+        "TERM-W1-EXTENSION-CONTEXT",
+        "TERM-W1X-2-4-TRENDLINE-CLEAN",
+        "TERM-W1X-W2-MAX618",
+        "TERM-W1X-W3-MIN382",
+        "TERM-W1X-W3-QUALITATIVE-MAX",
+        "TERM-W1X-W5-MAX99-W3"
+      ],
+      "engine_rule_count": 7,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W1_NON_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        381,
+        381
+      ],
+      "source_footer_folios": [
+        "000369",
+        "000369"
+      ],
+      "source_printed_pages": [
+        "11-8",
+        "11-8"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W1NX-LARGER-3-5-PRIOR-IMPULSE-APPROACH",
+        "TERM-W1NX-PARENT-ROLE",
+        "TERM-W1NX-W2-MAX99"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W2",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        381,
+        381
+      ],
+      "source_footer_folios": [
+        "000369",
+        "000369"
+      ],
+      "source_printed_pages": [
+        "11-8",
+        "11-8"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W2-EXTENSION-CONTEXT"
+      ],
+      "engine_rule_count": 1,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W3_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        382,
+        382
+      ],
+      "source_footer_folios": [
+        "000370",
+        "000370"
+      ],
+      "source_printed_pages": [
+        "11-9",
+        "11-9"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W3X-QUALITATIVE-MAX",
+        "TERM-W3X-W2-GT618",
+        "TERM-W3X-W4-MAX382",
+        "TERM-W3X-W5-MAX618"
+      ],
+      "engine_rule_count": 4,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W3_NON_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        382,
+        382
+      ],
+      "source_footer_folios": [
+        "000370",
+        "000370"
+      ],
+      "source_printed_pages": [
+        "11-9",
+        "11-9"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W3NX-W1X-QUALITATIVE-MAX",
+        "TERM-W3NX-W4-OVERLAP-W1",
+        "TERM-W3NX-W5X-RELATIONS"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W4",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        382,
+        382
+      ],
+      "source_footer_folios": [
+        "000370",
+        "000370"
+      ],
+      "source_printed_pages": [
+        "11-9",
+        "11-9"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W4-MAX618-EXCEPT-W5X"
+      ],
+      "engine_rule_count": 1,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W5_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        382,
+        383
+      ],
+      "source_footer_folios": [
+        "000370",
+        "000371"
+      ],
+      "source_printed_pages": [
+        "11-9",
+        "11-10"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W5X-ALLOWED-POSITIONS",
+        "TERM-W5X-DRIFT",
+        "TERM-W5X-GE-W1PLUSW3",
+        "TERM-W5X-W3-MAX1618",
+        "TERM-W5X-W4-50-99",
+        "TERM-W5X-W4-MAX99"
+      ],
+      "engine_rule_count": 6,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TERMINAL_W5_NON_EXTENDED",
+      "source_family": "Terminal Impulses",
+      "source_physical_pdf_pages": [
+        383,
+        383
+      ],
+      "source_footer_folios": [
+        "000371",
+        "000371"
+      ],
+      "source_printed_pages": [
+        "11-10",
+        "11-10"
+      ],
+      "source_obligation_summary": "Terminal patterns share the impulse Series but every internal leg is corrective; W1/W3/W5 extension branches impose specific retracement, ratio, overlap and larger-pattern placement conditions.",
+      "engine_rule_ids": [
+        "TERM-W5NX-MAX618",
+        "TERM-W5NX-NOT-HIGHEST-COMPLEXITY",
+        "TERM-W5NX-TRENDLINE",
+        "TERM-W5NX-W4-LESS-THAN-W2"
+      ],
+      "engine_rule_count": 4,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_B_FAILURE",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        384,
+        385
+      ],
+      "source_footer_folios": [
+        "000372",
+        "000373"
+      ],
+      "source_printed_pages": [
+        "11-11",
+        "11-12"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-BFAIL-A-DOUBLE-ZIGZAG-OR-COMBINATION",
+        "FLAT-BFAIL-B-618-81",
+        "FLAT-BFAIL-B-LT81",
+        "FLAT-BFAIL-C-RETRACE-618",
+        "FLAT-BFAIL-C-RETRACE-B",
+        "FLAT-BFAIL-POSITION",
+        "FLAT-C-IMPULSIVE"
+      ],
+      "engine_rule_count": 9,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_C_FAILURE",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        385,
+        388
+      ],
+      "source_footer_folios": [
+        "000373",
+        "000376"
+      ],
+      "source_printed_pages": [
+        "11-12",
+        "11-15"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-CFAIL-ALLOWED-POSITION",
+        "FLAT-CFAIL-B-MORE-SUBDIVIDED-A",
+        "FLAT-CFAIL-B-NOT-BEYOND-A",
+        "FLAT-CFAIL-C-NOT-RETRACE-B",
+        "FLAT-CFAIL-C-NOT-SHORTEST-TIME"
+      ],
+      "engine_rule_count": 8,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_COMMON",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        388,
+        389
+      ],
+      "source_footer_folios": [
+        "000376",
+        "000377"
+      ],
+      "source_printed_pages": [
+        "11-15",
+        "11-16"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-COMMON-ALLOWED-POSITION",
+        "FLAT-COMMON-B-100-MAX",
+        "FLAT-COMMON-B-81-100",
+        "FLAT-COMMON-B-MORE-TIME-SUBDIVISION",
+        "FLAT-COMMON-C-RETRACE-B",
+        "FLAT-COMMON-C-SLIGHTLY-BEYOND-A",
+        "FLAT-SUBTYPE-CLOSED-REGISTRY"
+      ],
+      "engine_rule_count": 10,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_DOUBLE_FAILURE",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        389,
+        390
+      ],
+      "source_footer_folios": [
+        "000377",
+        "000378"
+      ],
+      "source_printed_pages": [
+        "11-16",
+        "11-17"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-DOUBLEFAIL-A-COMPLEX",
+        "FLAT-DOUBLEFAIL-ALLOWED-POSITION",
+        "FLAT-DOUBLEFAIL-B-LT81",
+        "FLAT-DOUBLEFAIL-C-FAILS-B",
+        "FLAT-DOUBLEFAIL-C-VS-HORIZONTAL-TRIANGLE"
+      ],
+      "engine_rule_count": 8,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_ELONGATED",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        391,
+        394
+      ],
+      "source_footer_folios": [
+        "000379",
+        "000382"
+      ],
+      "source_printed_pages": [
+        "11-18",
+        "11-21"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-ELONG-A-B-SIMILARITY",
+        "FLAT-ELONG-ALLOWED-POSITION",
+        "FLAT-ELONG-C-GT1382-B",
+        "FLAT-ELONG-C-MORE-PRICE-TIME",
+        "FLAT-ELONG-TRIANGLE-CONTEXT"
+      ],
+      "engine_rule_count": 8,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_IRREGULAR",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        395,
+        396
+      ],
+      "source_footer_folios": [
+        "000383",
+        "000384"
+      ],
+      "source_printed_pages": [
+        "11-22",
+        "11-23"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-IRREG-B-101-1382-A",
+        "FLAT-IRREG-B-MAX1382-A",
+        "FLAT-IRREG-B-MORE-SUBDIVIDED",
+        "FLAT-IRREG-C-GE101-B",
+        "FLAT-IRREGULAR-ALLOWED-POSITION"
+      ],
+      "engine_rule_count": 8,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_IRREGULAR_FAILURE",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        397,
+        397
+      ],
+      "source_footer_folios": [
+        "000385",
+        "000385"
+      ],
+      "source_printed_pages": [
+        "11-24",
+        "11-24"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-IRREGFAIL-A-C-RELATION",
+        "FLAT-IRREGFAIL-ALLOWED-POSITION",
+        "FLAT-IRREGFAIL-B-GT1382-A",
+        "FLAT-IRREGFAIL-C-NOT-RETRACE-B"
+      ],
+      "engine_rule_count": 7,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "FLAT_RUNNING",
+      "source_family": "Flat subtypes",
+      "source_physical_pdf_pages": [
+        398,
+        398
+      ],
+      "source_footer_folios": [
+        "000386",
+        "000386"
+      ],
+      "source_printed_pages": [
+        "11-25",
+        "11-25"
+      ],
+      "source_obligation_summary": "B-Failure, C-Failure, Common, Double Failure, Elongated, Irregular, Irregular Failure and Running subtype price, time, structure, subdivision and position requirements.",
+      "engine_rule_ids": [
+        "FLAT-A-CORRECTIVE",
+        "FLAT-B-CORRECTIVE",
+        "FLAT-C-IMPULSIVE",
+        "FLAT-RUNNING-A-C-EQUALITY",
+        "FLAT-RUNNING-ALLOWED-POSITION",
+        "FLAT-RUNNING-B-LARGEST",
+        "FLAT-RUNNING-POST-FASTER",
+        "FLAT-RUNNING-POST-LONGEST"
+      ],
+      "engine_rule_count": 8,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "ZIGZAG_WAVE_A",
+      "source_family": "Zigzags",
+      "source_physical_pdf_pages": [
+        399,
+        399
+      ],
+      "source_footer_folios": [
+        "000387",
+        "000387"
+      ],
+      "source_printed_pages": [
+        "11-26",
+        "11-26"
+      ],
+      "source_obligation_summary": "A must be Impulsive; B corrective and position/degree sensitive; C:A relation depends on whether Zigzag is part of a Triangle of one or two higher Degrees.",
+      "engine_rule_ids": [
+        "ZZ-A-IMPULSIVE",
+        "ZZ-B-81-MISSING-WAVE-REVIEW",
+        "ZZ-B-MAX618-A"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "ZIGZAG_WAVE_B",
+      "source_family": "Zigzags",
+      "source_physical_pdf_pages": [
+        400,
+        400
+      ],
+      "source_footer_folios": [
+        "000388",
+        "000388"
+      ],
+      "source_printed_pages": [
+        "11-27",
+        "11-27"
+      ],
+      "source_obligation_summary": "A must be Impulsive; B corrective and position/degree sensitive; C:A relation depends on whether Zigzag is part of a Triangle of one or two higher Degrees.",
+      "engine_rule_ids": [
+        "ZZ-B-CORRECTIVE",
+        "ZZ-B-NOT-RUNNING-OUTSIDE-TRIANGLE",
+        "ZZ-B-PATTERN-EXCLUSIONS"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "ZIGZAG_WAVE_C",
+      "source_family": "Zigzags",
+      "source_physical_pdf_pages": [
+        400,
+        400
+      ],
+      "source_footer_folios": [
+        "000388",
+        "000388"
+      ],
+      "source_printed_pages": [
+        "11-27",
+        "11-27"
+      ],
+      "source_obligation_summary": "A must be Impulsive; B corrective and position/degree sensitive; C:A relation depends on whether Zigzag is part of a Triangle of one or two higher Degrees.",
+      "engine_rule_ids": [
+        "ZZ-C-A-1618-MAX",
+        "ZZ-C-A-618-1618-OR-TRIANGLE-EXCEPTION",
+        "ZZ-C-IMPULSIVE"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "TRIANGLE_GENERAL",
+      "source_family": "Triangle global invariants",
+      "source_physical_pdf_pages": [
+        401,
+        401
+      ],
+      "source_footer_folios": [
+        "000389",
+        "000389"
+      ],
+      "source_printed_pages": [
+        "11-28",
+        "11-28"
+      ],
+      "source_obligation_summary": "D cannot be largest; no three same-Degree Triangle legs equal within source-stated ±5%; expanding-triangle retracement count; only E of Contracting Triangle may itself be a Triangle.",
+      "engine_rule_ids": [
+        "TRI-A-NOT-TRIANGLE",
+        "TRI-B-NOT-TRIANGLE",
+        "TRI-C-NOT-TRIANGLE",
+        "TRI-D-NOT-LARGEST",
+        "TRI-D-NOT-TRIANGLE",
+        "TRI-E-CAN-BE-SMALLER-TRIANGLE",
+        "TRI-EXPANDING-4-OF-5-RETRACE",
+        "TRI-NO-THREE-EQUAL-5PCT",
+        "TRIANGLE-FAMILY-UNSPECIFIED",
+        "TRIANGLE-MODE-CLOSED-REGISTRY",
+        "TRIANGLE-SUBTYPE-CLOSED-REGISTRY"
+      ],
+      "engine_rule_count": 11,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_GENERAL",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        402,
+        404
+      ],
+      "source_footer_folios": [
+        "000390",
+        "000392"
+      ],
+      "source_printed_pages": [
+        "11-29",
+        "11-31"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CL-APEX-20-40PCT-AFTER-E",
+        "TRI-CL-E-BEFORE-APEX",
+        "TRI-CL-POSITION-4-OR-B",
+        "TRI-CL-THRUST-BOUNDED-GUIDANCE",
+        "TRIANGLE-MODE-CLOSED-REGISTRY",
+        "TRIANGLE-SUBTYPE-CLOSED-REGISTRY"
+      ],
+      "engine_rule_count": 6,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_HORIZONTAL_WA",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        404,
+        404
+      ],
+      "source_footer_folios": [
+        "000392",
+        "000392"
+      ],
+      "source_printed_pages": [
+        "11-31",
+        "11-31"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLH-A-GE-HALF-B",
+        "TRI-CLH-A-NOT-SMALLEST"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_HORIZONTAL_WB",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        405,
+        405
+      ],
+      "source_footer_folios": [
+        "000393",
+        "000393"
+      ],
+      "source_printed_pages": [
+        "11-32",
+        "11-32"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLH-B-382-2618-A",
+        "TRI-CLH-B-LESS-THAN-A-CASCADE"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_HORIZONTAL_WC",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        405,
+        405
+      ],
+      "source_footer_folios": [
+        "000393",
+        "000393"
+      ],
+      "source_printed_pages": [
+        "11-32",
+        "11-32"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLH-C-LAST-CAN-EXCEED-B",
+        "TRI-CLH-C-MAX1618-B"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_HORIZONTAL_WD",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        405,
+        405
+      ],
+      "source_footer_folios": [
+        "000393",
+        "000393"
+      ],
+      "source_printed_pages": [
+        "11-32",
+        "11-32"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLH-D-COMPLEXITY-CEILING",
+        "TRI-CLH-D-LT-C"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_HORIZONTAL_WE",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        405,
+        405
+      ],
+      "source_footer_folios": [
+        "000393",
+        "000393"
+      ],
+      "source_printed_pages": [
+        "11-32",
+        "11-32"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLH-E-LT-D",
+        "TRI-CLH-E-NOT-LONGEST-TIME"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_IRREGULAR_WA",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        406,
+        406
+      ],
+      "source_footer_folios": [
+        "000394",
+        "000394"
+      ],
+      "source_printed_pages": [
+        "11-33",
+        "11-33"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLI-A-STRUCTURE-EXCLUSIONS",
+        "TRI-CLI-A-TIME-LT-B-GUIDANCE"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_IRREGULAR_WB",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        406,
+        406
+      ],
+      "source_footer_folios": [
+        "000394",
+        "000394"
+      ],
+      "source_printed_pages": [
+        "11-33",
+        "11-33"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLI-B-GT-A-MAX2618",
+        "TRI-CLI-B-MAX2618-A",
+        "TRI-CLI-B-MAX618-PREV-IMPULSE",
+        "TRI-CLI-B-PROBABLE-MAX1618"
+      ],
+      "engine_rule_count": 4,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_IRREGULAR_WC",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        406,
+        406
+      ],
+      "source_footer_folios": [
+        "000394",
+        "000394"
+      ],
+      "source_printed_pages": [
+        "11-33",
+        "11-33"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLI-C-IN-A-PRICE-ZONE-GUIDANCE",
+        "TRI-CLI-C-LT-PREV-GE382"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_IRREGULAR_WD",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        406,
+        407
+      ],
+      "source_footer_folios": [
+        "000394",
+        "000395"
+      ],
+      "source_printed_pages": [
+        "11-33",
+        "11-34"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLI-D-ALTERNATES-C",
+        "TRI-CLI-D-LT-PREV-GE382"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_IRREGULAR_WE",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        407,
+        407
+      ],
+      "source_footer_folios": [
+        "000395",
+        "000395"
+      ],
+      "source_printed_pages": [
+        "11-34",
+        "11-34"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLI-E-IN-D-PRICE-ZONE",
+        "TRI-CLI-E-LT-D",
+        "TRI-CLI-E-OPPOSITE-TICK"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_RUNNING_WA",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        407,
+        408
+      ],
+      "source_footer_folios": [
+        "000395",
+        "000396"
+      ],
+      "source_printed_pages": [
+        "11-34",
+        "11-35"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLR-A-GE382-B",
+        "TRI-CLR-A-MAX618-PREV-IMPULSE",
+        "TRI-CLR-A-STRUCTURE-EXCLUSIONS"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_RUNNING_WB",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        408,
+        408
+      ],
+      "source_footer_folios": [
+        "000396",
+        "000396"
+      ],
+      "source_printed_pages": [
+        "11-35",
+        "11-35"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLR-B-GT-A-MAX2618",
+        "TRI-CLR-B-LARGEST",
+        "TRI-CLR-B-MAX2618-A"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_RUNNING_WC",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        408,
+        408
+      ],
+      "source_footer_folios": [
+        "000396",
+        "000396"
+      ],
+      "source_printed_pages": [
+        "11-35",
+        "11-35"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLR-C-COMPLEXITY-CEILING",
+        "TRI-CLR-C-LT-B",
+        "TRI-CLR-C-NOT-FULL-RETRACE-B"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_RUNNING_WD",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        408,
+        409
+      ],
+      "source_footer_folios": [
+        "000396",
+        "000397"
+      ],
+      "source_printed_pages": [
+        "11-35",
+        "11-36"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLR-D-GT-C-BEYOND-B",
+        "TRI-CLR-D-STRUCTURE-EXCLUSION"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_LIMITING_RUNNING_WE",
+      "source_family": "Contracting limiting Triangles",
+      "source_physical_pdf_pages": [
+        409,
+        409
+      ],
+      "source_footer_folios": [
+        "000397",
+        "000397"
+      ],
+      "source_printed_pages": [
+        "11-36",
+        "11-36"
+      ],
+      "source_obligation_summary": "Limiting apex placement, 20–40% apex time window, widest-leg thrust, and Horizontal/Irregular/Running subtypes with wave-specific conditions.",
+      "engine_rule_ids": [
+        "TRI-CLR-E-LT-D",
+        "TRI-CLR-E-MAX618-RETRACE-D",
+        "TRI-CLR-THRUST-1618-2618-GUIDANCE"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_NON_LIMITING_GENERAL",
+      "source_family": "Contracting non-limiting Triangles",
+      "source_physical_pdf_pages": [
+        410,
+        411
+      ],
+      "source_footer_folios": [
+        "000398",
+        "000399"
+      ],
+      "source_printed_pages": [
+        "11-37",
+        "11-38"
+      ],
+      "source_obligation_summary": "Parent occurrence and non-limiting structure/position; distinguishes apex convergence and corrective-phase termination from limiting triangle behavior.",
+      "engine_rule_ids": [
+        "TRI-CNL-CONTRACTION-INTO-APEX",
+        "TRI-CNL-ENDS-LARGER-CORRECTION"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_NON_LIMITING_WA",
+      "source_family": "Contracting non-limiting Triangles",
+      "source_physical_pdf_pages": [
+        411,
+        411
+      ],
+      "source_footer_folios": [
+        "000399",
+        "000399"
+      ],
+      "source_printed_pages": [
+        "11-38",
+        "11-38"
+      ],
+      "source_obligation_summary": "Parent occurrence and non-limiting structure/position; distinguishes apex convergence and corrective-phase termination from limiting triangle behavior.",
+      "engine_rule_ids": [
+        "TRI-CNL-A-MOST-VIOLENT-GUIDANCE",
+        "TRI-CNL-B-SLOWER-COMPLEXER-GUIDANCE"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_NON_LIMITING_WE",
+      "source_family": "Contracting non-limiting Triangles",
+      "source_physical_pdf_pages": [
+        411,
+        411
+      ],
+      "source_footer_folios": [
+        "000399",
+        "000399"
+      ],
+      "source_printed_pages": [
+        "11-38",
+        "11-38"
+      ],
+      "source_obligation_summary": "Parent occurrence and non-limiting structure/position; distinguishes apex convergence and corrective-phase termination from limiting triangle behavior.",
+      "engine_rule_ids": [
+        "TRI-CNL-E-NONLIMITING-TRIANGLE-GUIDANCE"
+      ],
+      "engine_rule_count": 1,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "CONTRACTING_NON_LIMITING_OCCURRENCES",
+      "source_family": "Contracting non-limiting Triangles",
+      "source_physical_pdf_pages": [
+        412,
+        412
+      ],
+      "source_footer_folios": [
+        "000400",
+        "000400"
+      ],
+      "source_printed_pages": [
+        "11-39",
+        "11-39"
+      ],
+      "source_obligation_summary": "Parent occurrence and non-limiting structure/position; distinguishes apex convergence and corrective-phase termination from limiting triangle behavior.",
+      "engine_rule_ids": [
+        "TRI-CNL-OCCURRENCE",
+        "TRI-CNL-OCCURRENCE-REGISTRY",
+        "TRI-CNL-X-WAVE-ONLY-MIDDLE-EXCEPTION"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_GENERAL",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        419,
+        420
+      ],
+      "source_footer_folios": [
+        "000407",
+        "000408"
+      ],
+      "source_printed_pages": [
+        "11-46",
+        "11-47"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-EXP-A-OR-B-SMALLEST",
+        "TRI-EXP-E-NOT-FULLY-RETRACED",
+        "TRI-EXP-NOT-B-ZIGZAG",
+        "TRI-EXP-NOT-BEFORE-POWERFUL-PATTERN",
+        "TRI-EXP-NOT-TERMINAL-RUNNING-CORRECTION",
+        "TRIANGLE-MODE-CLOSED-REGISTRY"
+      ],
+      "engine_rule_count": 6,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_LIMITING_GENERAL",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        420,
+        421
+      ],
+      "source_footer_folios": [
+        "000408",
+        "000409"
+      ],
+      "source_printed_pages": [
+        "11-47",
+        "11-48"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-EL-A-E-1618-GUIDANCE",
+        "TRI-EL-A-OR-B-SHORTEST",
+        "TRI-EL-APEX-BACKWARD-20PCT",
+        "TRI-EL-B-ONLY-IN-FLAT",
+        "TRI-EL-POSITION-4-OR-B"
+      ],
+      "engine_rule_count": 5,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_LIMITING_HORIZONTAL",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        421,
+        421
+      ],
+      "source_footer_folios": [
+        "000409",
+        "000409"
+      ],
+      "source_printed_pages": [
+        "11-48",
+        "11-48"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-ELH-A-SMALLEST",
+        "TRI-ELH-ALL-LATER-LEGS-LARGER",
+        "TRI-ELH-E-VIOLENT-COMPLEX-SLOW-GUIDANCE"
+      ],
+      "engine_rule_count": 3,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_LIMITING_IRREGULAR",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        421,
+        421
+      ],
+      "source_footer_folios": [
+        "000409",
+        "000409"
+      ],
+      "source_printed_pages": [
+        "11-48",
+        "11-48"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-ELI-A-E-1618-GUIDANCE",
+        "TRI-ELI-B-FAILS-TO-EXCEED-A"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_LIMITING_RUNNING",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        421,
+        422
+      ],
+      "source_footer_folios": [
+        "000409",
+        "000410"
+      ],
+      "source_printed_pages": [
+        "11-48",
+        "11-49"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-ELR-A-E-2618-GUIDANCE",
+        "TRI-ELR-D-FAILS-TO-EXCEED-C"
+      ],
+      "engine_rule_count": 2,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    },
+    {
+      "section_id": "EXPANDING_NON_LIMITING",
+      "source_family": "Expanding Triangles",
+      "source_physical_pdf_pages": [
+        422,
+        422
+      ],
+      "source_footer_folios": [
+        "000410",
+        "000410"
+      ],
+      "source_printed_pages": [
+        "11-49",
+        "11-49"
+      ],
+      "source_obligation_summary": "Expanding global shape, retracement/Fibonacci observations, Limiting/Non-Limiting backward apex timing and subtype conditions.",
+      "engine_rule_ids": [
+        "TRI-ENL-A-E-2618-GUIDANCE",
+        "TRI-ENL-APEX-WITHIN-20PCT-BEFORE-A",
+        "TRI-ENLH-A-SMALLEST",
+        "TRI-ENLH-ALL-LATER-LEGS-LARGER",
+        "TRI-ENLH-E-VIOLENT-COMPLEX-SLOW-GUIDANCE",
+        "TRI-ENLI-B-FAILS-TO-EXCEED-A",
+        "TRI-ENLR-D-FAILS-TO-EXCEED-C"
+      ],
+      "engine_rule_count": 7,
+      "test_module": "tests/test_neowave_ch11_source_family_rules.py",
+      "test_coverage": "FAMILY_VARIATION_DISPATCH_AND_SELECTED_RULE_SPECIFIC_BOUNDARIES; NOT_EVERY_SOURCE_CLAUSE_INDEPENDENTLY_ATTESTED",
+      "implementation_status": "FAMILY_BRANCH_IMPLEMENTED_WITH_EXPLICIT_UNTESTABLE_STATES",
+      "source_attestation_status": "SECTION_LEVEL_PARAPHRASE_CROSSWALK; NOT_VERBATIM_RULE_ATTESTATION",
+      "known_gaps": "One engine-wide full-chapter locator is emitted for every rule; no rule-specific fixture or CH11 evidence contract exists. Inspect report for branch-specific predicate gaps."
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "APL-CORRECTIVE-POSITION-EXCLUSIONS",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "APL-IMPULSE-POSITION-EXCLUSIONS",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "CH11-CANDIDATE-RECORD-WELL-FORMED",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "CH11-FAMILY-CLOSED-REGISTRY",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "CH11-FAMILY-SOURCE-COVERAGE",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-A-CORRECTIVE",
+      "branch_sections": [
+        "FLAT_B_FAILURE",
+        "FLAT_COMMON",
+        "FLAT_C_FAILURE",
+        "FLAT_DOUBLE_FAILURE",
+        "FLAT_ELONGATED",
+        "FLAT_IRREGULAR",
+        "FLAT_IRREGULAR_FAILURE",
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-B-CORRECTIVE",
+      "branch_sections": [
+        "FLAT_B_FAILURE",
+        "FLAT_COMMON",
+        "FLAT_C_FAILURE",
+        "FLAT_DOUBLE_FAILURE",
+        "FLAT_ELONGATED",
+        "FLAT_IRREGULAR",
+        "FLAT_IRREGULAR_FAILURE",
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-A-DOUBLE-ZIGZAG-OR-COMBINATION",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-B-618-81",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-B-LT81",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-C-RETRACE-618",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-C-RETRACE-B",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-BFAIL-POSITION",
+      "branch_sections": [
+        "FLAT_B_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-C-IMPULSIVE",
+      "branch_sections": [
+        "FLAT_B_FAILURE",
+        "FLAT_COMMON",
+        "FLAT_C_FAILURE",
+        "FLAT_DOUBLE_FAILURE",
+        "FLAT_ELONGATED",
+        "FLAT_IRREGULAR",
+        "FLAT_IRREGULAR_FAILURE",
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-CFAIL-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_C_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-CFAIL-B-MORE-SUBDIVIDED-A",
+      "branch_sections": [
+        "FLAT_C_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-CFAIL-B-NOT-BEYOND-A",
+      "branch_sections": [
+        "FLAT_C_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-CFAIL-C-NOT-RETRACE-B",
+      "branch_sections": [
+        "FLAT_C_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-CFAIL-C-NOT-SHORTEST-TIME",
+      "branch_sections": [
+        "FLAT_C_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-B-100-MAX",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-B-81-100",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-B-MORE-TIME-SUBDIVISION",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-C-RETRACE-B",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-COMMON-C-SLIGHTLY-BEYOND-A",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-DOUBLEFAIL-A-COMPLEX",
+      "branch_sections": [
+        "FLAT_DOUBLE_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-DOUBLEFAIL-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_DOUBLE_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-DOUBLEFAIL-B-LT81",
+      "branch_sections": [
+        "FLAT_DOUBLE_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-DOUBLEFAIL-C-FAILS-B",
+      "branch_sections": [
+        "FLAT_DOUBLE_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-DOUBLEFAIL-C-VS-HORIZONTAL-TRIANGLE",
+      "branch_sections": [
+        "FLAT_DOUBLE_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-ELONG-A-B-SIMILARITY",
+      "branch_sections": [
+        "FLAT_ELONGATED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-ELONG-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_ELONGATED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-ELONG-C-GT1382-B",
+      "branch_sections": [
+        "FLAT_ELONGATED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-ELONG-C-MORE-PRICE-TIME",
+      "branch_sections": [
+        "FLAT_ELONGATED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-ELONG-TRIANGLE-CONTEXT",
+      "branch_sections": [
+        "FLAT_ELONGATED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREG-B-101-1382-A",
+      "branch_sections": [
+        "FLAT_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREG-B-MAX1382-A",
+      "branch_sections": [
+        "FLAT_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREG-B-MORE-SUBDIVIDED",
+      "branch_sections": [
+        "FLAT_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREG-C-GE101-B",
+      "branch_sections": [
+        "FLAT_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREGFAIL-A-C-RELATION",
+      "branch_sections": [
+        "FLAT_IRREGULAR_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREGFAIL-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_IRREGULAR_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREGFAIL-B-GT1382-A",
+      "branch_sections": [
+        "FLAT_IRREGULAR_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREGFAIL-C-NOT-RETRACE-B",
+      "branch_sections": [
+        "FLAT_IRREGULAR_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-IRREGULAR-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-RUNNING-A-C-EQUALITY",
+      "branch_sections": [
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-RUNNING-ALLOWED-POSITION",
+      "branch_sections": [
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-RUNNING-B-LARGEST",
+      "branch_sections": [
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-RUNNING-POST-FASTER",
+      "branch_sections": [
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-RUNNING-POST-LONGEST",
+      "branch_sections": [
+        "FLAT_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "FLAT-SUBTYPE-CLOSED-REGISTRY",
+      "branch_sections": [
+        "FLAT_COMMON"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-ESSENTIAL-IMPULSE-CONSTRUCTION",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1-EXTENSION-CONTEXT",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1NX-LARGER-3-5-PRIOR-IMPULSE-APPROACH",
+      "branch_sections": [
+        "TERMINAL_W1_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1NX-PARENT-ROLE",
+      "branch_sections": [
+        "TERMINAL_W1_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1NX-W2-MAX99",
+      "branch_sections": [
+        "TERMINAL_W1_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1X-2-4-TRENDLINE-CLEAN",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1X-W2-MAX618",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1X-W3-MIN382",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1X-W3-QUALITATIVE-MAX",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W1X-W5-MAX99-W3",
+      "branch_sections": [
+        "TERMINAL_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W2-EXTENSION-CONTEXT",
+      "branch_sections": [
+        "TERMINAL_W2"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3NX-W1X-QUALITATIVE-MAX",
+      "branch_sections": [
+        "TERMINAL_W3_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3NX-W4-OVERLAP-W1",
+      "branch_sections": [
+        "TERMINAL_W3_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3NX-W5X-RELATIONS",
+      "branch_sections": [
+        "TERMINAL_W3_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3X-QUALITATIVE-MAX",
+      "branch_sections": [
+        "TERMINAL_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3X-W2-GT618",
+      "branch_sections": [
+        "TERMINAL_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3X-W4-MAX382",
+      "branch_sections": [
+        "TERMINAL_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W3X-W5-MAX618",
+      "branch_sections": [
+        "TERMINAL_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W4-MAX618-EXCEPT-W5X",
+      "branch_sections": [
+        "TERMINAL_W4"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5NX-MAX618",
+      "branch_sections": [
+        "TERMINAL_W5_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5NX-NOT-HIGHEST-COMPLEXITY",
+      "branch_sections": [
+        "TERMINAL_W5_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5NX-TRENDLINE",
+      "branch_sections": [
+        "TERMINAL_W5_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5NX-W4-LESS-THAN-W2",
+      "branch_sections": [
+        "TERMINAL_W5_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-ALLOWED-POSITIONS",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-DRIFT",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-GE-W1PLUSW3",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-W3-MAX1618",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-W4-50-99",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TERM-W5X-W4-MAX99",
+      "branch_sections": [
+        "TERMINAL_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-A-NOT-TRIANGLE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-B-NOT-TRIANGLE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-C-NOT-TRIANGLE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CL-APEX-20-40PCT-AFTER-E",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CL-E-BEFORE-APEX",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CL-POSITION-4-OR-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CL-THRUST-BOUNDED-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-A-GE-HALF-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-A-NOT-SMALLEST",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-B-382-2618-A",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-B-LESS-THAN-A-CASCADE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-C-LAST-CAN-EXCEED-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WC"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-C-MAX1618-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WC"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-D-COMPLEXITY-CEILING",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WD"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-D-LT-C",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WD"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-E-LT-D",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLH-E-NOT-LONGEST-TIME",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_HORIZONTAL_WE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-A-STRUCTURE-EXCLUSIONS",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-A-TIME-LT-B-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WA"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-B-GT-A-MAX2618",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-B-MAX2618-A",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-B-MAX618-PREV-IMPULSE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-B-PROBABLE-MAX1618",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WB"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-C-IN-A-PRICE-ZONE-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WC"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-C-LT-PREV-GE382",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WC"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-D-ALTERNATES-C",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WD"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-D-LT-PREV-GE382",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WD"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-E-IN-D-PRICE-ZONE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-E-LT-D",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLI-E-OPPOSITE-TICK",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_IRREGULAR_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-A-GE382-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-A-MAX618-PREV-IMPULSE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-A-STRUCTURE-EXCLUSIONS",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WA"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-B-GT-A-MAX2618",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-B-LARGEST",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-B-MAX2618-A",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WB"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-C-COMPLEXITY-CEILING",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WC"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-C-LT-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WC"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-C-NOT-FULL-RETRACE-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WC"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-D-GT-C-BEYOND-B",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WD"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-D-STRUCTURE-EXCLUSION",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WD"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-E-LT-D",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-E-MAX618-RETRACE-D",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CLR-THRUST-1618-2618-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_RUNNING_WE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-A-MOST-VIOLENT-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_WA"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-B-SLOWER-COMPLEXER-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_WA"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-CONTRACTION-INTO-APEX",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "OBSERVATIONAL_GUIDANCE"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-E-NONLIMITING-TRIANGLE-GUIDANCE",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_WE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-ENDS-LARGER-CORRECTION",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-OCCURRENCE",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_OCCURRENCES"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-OCCURRENCE-REGISTRY",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_OCCURRENCES"
+      ],
+      "observed_modalities": [
+        "OBSERVATIONAL_GUIDANCE"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-CNL-X-WAVE-ONLY-MIDDLE-EXCEPTION",
+      "branch_sections": [
+        "CONTRACTING_NON_LIMITING_OCCURRENCES"
+      ],
+      "observed_modalities": [
+        "OBSERVATIONAL_GUIDANCE"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-D-NOT-LARGEST",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-D-NOT-TRIANGLE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-E-CAN-BE-SMALLER-TRIANGLE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "OBSERVATIONAL_GUIDANCE"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EL-A-E-1618-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EL-A-OR-B-SHORTEST",
+      "branch_sections": [
+        "EXPANDING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EL-APEX-BACKWARD-20PCT",
+      "branch_sections": [
+        "EXPANDING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EL-B-ONLY-IN-FLAT",
+      "branch_sections": [
+        "EXPANDING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EL-POSITION-4-OR-B",
+      "branch_sections": [
+        "EXPANDING_LIMITING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELH-A-SMALLEST",
+      "branch_sections": [
+        "EXPANDING_LIMITING_HORIZONTAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELH-ALL-LATER-LEGS-LARGER",
+      "branch_sections": [
+        "EXPANDING_LIMITING_HORIZONTAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELH-E-VIOLENT-COMPLEX-SLOW-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_LIMITING_HORIZONTAL"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELI-A-E-1618-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_LIMITING_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELI-B-FAILS-TO-EXCEED-A",
+      "branch_sections": [
+        "EXPANDING_LIMITING_IRREGULAR"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELR-A-E-2618-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_LIMITING_RUNNING"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ELR-D-FAILS-TO-EXCEED-C",
+      "branch_sections": [
+        "EXPANDING_LIMITING_RUNNING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENL-A-E-2618-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENL-APEX-WITHIN-20PCT-BEFORE-A",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENLH-A-SMALLEST",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENLH-ALL-LATER-LEGS-LARGER",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENLH-E-VIOLENT-COMPLEX-SLOW-GUIDANCE",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENLI-B-FAILS-TO-EXCEED-A",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-ENLR-D-FAILS-TO-EXCEED-C",
+      "branch_sections": [
+        "EXPANDING_NON_LIMITING"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXP-A-OR-B-SMALLEST",
+      "branch_sections": [
+        "EXPANDING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXP-E-NOT-FULLY-RETRACED",
+      "branch_sections": [
+        "EXPANDING_GENERAL"
+      ],
+      "observed_modalities": [
+        "CONDITIONAL_MANDATORY",
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXP-NOT-B-ZIGZAG",
+      "branch_sections": [
+        "EXPANDING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXP-NOT-BEFORE-POWERFUL-PATTERN",
+      "branch_sections": [
+        "EXPANDING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXP-NOT-TERMINAL-RUNNING-CORRECTION",
+      "branch_sections": [
+        "EXPANDING_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXPANDING-4-OF-5-RETRACE",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-EXTENSION-CLASSIFICATION",
+      "branch_sections": [
+        "GENERAL_PROGRESS_LABEL_APPLICATION"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-NO-THREE-EQUAL-5PCT",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1NX-W2-MAX99",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1NX-W3-GT-W1",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-IF-ABOVE-POLY-W1-IS-POLY",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-W1-MOST-SUBDIVIDED-ABOVE-POLY",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-W2-COMPLEXER-SLOWER",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-W2-NOT-RUNNING",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-W2-RETRACE-QUALITATIVE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W1X-W5-SHORTEST",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W1_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W2-A-GT618-FAILURE-REASSESSMENT",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W2"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W2-CONTEXTUAL-RETRACE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W2"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W2-NOT-RUNNING",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W2"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W2-SUBDIVISION-MATCH",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W2"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W3NX-EXTENSION-ORDER",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W3_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W3NX-W1X-TERMINATION",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W3_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W3X-IMMEDIATE-W2-POWER-GE1",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W3X-NESTED-W2-DECREASING",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W3X-PARENT-02-LINE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W3_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W4-EXTENSION-DEPENDENT-ALTERNATION",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W4"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W4-FAILURE-RETRACE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W4"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W4-FAILURE-RETRACE-MAX618",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W4"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5FAIL-PARENT-ELIGIBILITY",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_FAILURE"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5FAIL-W1-W5-RELATION",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5FAIL-W4-COMPLEXITY",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_FAILURE"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5NX-CORRECTIVE-RETRACE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_NON_EXTENDED"
+      ],
+      "observed_modalities": [
+        "PROBABILISTIC_EXPECTATION"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5X-LENGTH-MAX",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5X-LENGTH-MIN",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRI-W5X-NO-FULL-RETRACE",
+      "branch_sections": [
+        "IMPULSE_TRENDING_W5_EXTENDED"
+      ],
+      "observed_modalities": [
+        "CONDITIONAL_MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRIANGLE-FAMILY-UNSPECIFIED",
+      "branch_sections": [
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRIANGLE-MODE-CLOSED-REGISTRY",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL",
+        "EXPANDING_GENERAL",
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "TRIANGLE-SUBTYPE-CLOSED-REGISTRY",
+      "branch_sections": [
+        "CONTRACTING_LIMITING_GENERAL",
+        "TRIANGLE_GENERAL"
+      ],
+      "observed_modalities": [
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-A-IMPULSIVE",
+      "branch_sections": [
+        "ZIGZAG_WAVE_A"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-B-81-MISSING-WAVE-REVIEW",
+      "branch_sections": [
+        "ZIGZAG_WAVE_A"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-B-CORRECTIVE",
+      "branch_sections": [
+        "ZIGZAG_WAVE_B"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-B-MAX618-A",
+      "branch_sections": [
+        "ZIGZAG_WAVE_A"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-B-NOT-RUNNING-OUTSIDE-TRIANGLE",
+      "branch_sections": [
+        "ZIGZAG_WAVE_B"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-B-PATTERN-EXCLUSIONS",
+      "branch_sections": [
+        "ZIGZAG_WAVE_B"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-C-A-1618-MAX",
+      "branch_sections": [
+        "ZIGZAG_WAVE_C"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-C-A-618-1618-OR-TRIANGLE-EXCEPTION",
+      "branch_sections": [
+        "ZIGZAG_WAVE_C"
+      ],
+      "observed_modalities": [
+        "MANDATORY",
+        "MANDATORY_UNRESOLVED_OPERAND"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    },
+    {
+      "rule_id": "ZZ-C-IMPULSIVE",
+      "branch_sections": [
+        "ZIGZAG_WAVE_C"
+      ],
+      "observed_modalities": [
+        "MANDATORY"
+      ],
+      "source_authority": "MASTER_BIBLE_CH11",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+    }
+  ],
+  "evidence_contract": {
+    "parent_position": "DERIVED_ONLY_FROM_EXACT_SOURCE_WAVE_ID_MATCH_IN_ORDERED_PARENT_WAVE_IDS_AND_ROLES; CALLER_POSITION_ALIASES_IGNORED",
+    "geometry": "PRICE_LENGTHS_AND_DIRECTIONAL_TERMINI_DERIVED_FROM_ENDPOINTS; SIGNED_CROSSING_TESTS_USE_DIRECTIONAL_ENDPOINTS",
+    "time": "REAL_OFFSET_AWARE_TIMESTAMPS_ONLY; BAR_COUNTS_AND_NAIVE_TIMESTAMPS_ARE_NOT_SUBSTITUTES",
+    "degree": "TRIANGLE_AND_ZIGZAG_EXCEPTIONS_REQUIRE_SAME_DEGREE_OR_EXPLICIT_DEGREE_DISTANCE; MISSING_DEGREE_IS_UNTESTABLE",
+    "structure": "PATTERN_NATURE_DERIVED_ONLY_FROM_EXPLICIT_SEGMENT_NATURE_OR_REGISTERED_PATTERN_LABELS",
+    "malformed": "CANDIDATE_INPUTS_PRESERVED_WITH_INDEX_AND_HASH; EMPTY_OR_UNKNOWN_FAMILY_UNTESTABLE",
+    "trust": "NOT_PRODUCTION_AUTHENTICATED; DIAGNOSTIC_ONLY; NO_SOURCE_PROVIDER_OR_INDEPENDENT_ADJUDICATOR_SIGNATURES"
+  },
+  "source_modality_semantics": {
+    "MANDATORY": "MEASURABLE_SOURCE_RULE; PASS_OR_FAIL_ONLY_WHEN_REQUIRED_OPERANDS_EXIST",
+    "MANDATORY_UNRESOLVED_OPERAND": "MANDATORY_SOURCE_LANGUAGE_WITH_MISSING_OR_UNRESOLVED_OPERAND; UNTESTABLE",
+    "CONDITIONAL_MANDATORY": "CONDITIONALLY_REQUIRED; PENDING_BEFORE_TRIGGER; TRIGGER_AND_POST_TRIGGER_EVIDENCE_REQUIRED",
+    "PROBABILISTIC_EXPECTATION": "GUIDANCE_ONLY; NEVER_A_HARD_FAILURE_OR_AGGREGATE_GATE",
+    "OBSERVATIONAL_GUIDANCE": "OBSERVATION_ONLY; NEVER_A_HARD_FAILURE_OR_AGGREGATE_GATE"
+  },
+  "explicit_unresolved_items": [
+    "TRI-NO-THREE-EQUAL-5PCT: SOURCE_SAYS_GIVE_OR_TAKE_5_PERCENT_BUT_DOES_NOT_DEFINE_DENOMINATOR_OR_NORMALIZATION; REMAINS_UNTESTABLE",
+    "QUALITATIVE_PHRASES_SUCH_AS_NOT_MUCH_MORE_THAN_SLIGHTLY_MORE_ALMOST_ALWAYS_AND_BY_FAR_DO_NOT_RECEIVE_INVENTED_NUMERIC_CUTOFFS",
+    "TERMINAL_ESSENTIAL_IMPULSE_CONSTRUCTION_REQUIRES_A_VERIFIED_CH3_CH7_CONJUNCTION_RECEIPT_NOT_PRESENT_IN_THIS_ENGINE_INPUT",
+    "TERMINAL_2_4_TRENDLINE_CLEANNESS_REQUIRES_SIGNED_LINE_GEOMETRY_AND_LISTED_FALSE_BREAK_EXCEPTION_EVIDENCE",
+    "W3_IMMEDIATE_EXTENSION_POWER_LEVEL_REQUIRES_CH3_CH7_POWER_AND_SUBDIVISION_EVIDENCE",
+    "PARENT_OR_SUCCESSOR_CONTEXT_AND_DEGREE_EXCEPTIONS_REMAIN_UNTESTABLE_WHEN_EXACT_LINEAGE_EVIDENCE_IS_MISSING",
+    "CH11_SOURCE_AUDIT_MATRIX_IS_A_SECTION_LEVEL_PARAPHRASE_CROSSWALK_NOT_VERBATIM_RULE_BY_RULE_HUMAN_ATTESTATION",
+    "PRODUCTION_TRUST_ROOTS_AND_EXTERNAL_SOURCE_AUTHENTICATION_ARE_NOT_ACTIVE"
+  ],
+  "coverage": {
+    "status": "PARTIAL_SOURCE_RULE_IMPLEMENTATION",
+    "family_variation_dispatch_implemented": true,
+    "branch_crosswalk_count": 56,
+    "all_branches_have_rule_mapping": true,
+    "source_rule_coverage_complete": false,
+    "all_clauses_independently_attested": false,
+    "aggregate_pass_authorized": false,
+    "source_parity_claim_authorized": false
+  },
+  "authorization": {
+    "mode": "DIAGNOSTIC_ONLY",
+    "non_gating": true,
+    "ch9_recursive_consumption": "DIAGNOSTIC_ONLY_NOT_CERTIFICATION_EVIDENCE",
+    "certification_evidence_eligible": false,
+    "recursive_certification_evidence": false,
+    "final_lock_permitted": false,
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false,
+    "certification_authority": "NONE",
+    "structural_mutation_allowed": false
+  }
+}

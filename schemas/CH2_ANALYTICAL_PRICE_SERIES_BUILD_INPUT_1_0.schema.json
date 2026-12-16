@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH2_ANALYTICAL_PRICE_SERIES_BUILD_INPUT_1_0",
+  "type": "object",
+  "required": [
+    "schema",
+    "source_manifest",
+    "timeframe_policies",
+    "instrument_provenance"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH2_ANALYTICAL_PRICE_SERIES_BUILD_INPUT_1_0"
+    },
+    "source_manifest": {
+      "$ref": "urn:neowave:schemas:CH2_SOURCE_MANIFEST_1_0"
+    },
+    "timeframe_policies": {
+      "type": "object",
+      "required": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ],
+      "properties": {
+        "15M": {
+          "$ref": "#/$defs/timeframe_policy"
+        },
+        "1H": {
+          "$ref": "#/$defs/timeframe_policy"
+        },
+        "3H": {
+          "$ref": "#/$defs/timeframe_policy"
+        },
+        "1D": {
+          "$ref": "#/$defs/timeframe_policy"
+        },
+        "1W": {
+          "$ref": "#/$defs/timeframe_policy"
+        },
+        "1M": {
+          "$ref": "#/$defs/timeframe_policy"
+        }
+      },
+      "additionalProperties": false
+    },
+    "instrument_provenance": {
+      "$ref": "urn:neowave:schemas:NEOWAVE_INSTRUMENT_PROVENANCE_1_0"
+    }
+  },
+  "$defs": {
+    "timeframe_policy": {
+      "type": "object",
+      "required": [
+        "time_unit",
+        "source_timeframe",
+        "method",
+        "timestamp_semantics",
+        "timestamp_column",
+        "open_column",
+        "high_column",
+        "low_column",
+        "close_column"
+      ],
+      "properties": {
+        "time_unit": {
+          "type": "string",
+          "enum": [
+            "15M",
+            "1H",
+            "3H",
+            "1D",
+            "1W",
+            "1M"
+          ]
+        },
+        "source_timeframe": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "enum": [
+            "UNIT_RANGE_MIDPOINT",
+            "TWO_POINT_EQUAL_SUBPERIOD_MEAN",
+            "TWO_POINT_OBSERVED_HIGH_LOW",
+            "INDEX_OPENING_ADJUSTED_RANGE_MIDPOINT",
+            "OBSERVED_PRICE_PER_UNIT"
+          ]
+        },
+        "timestamp_semantics": {
+          "enum": [
+            "BAR_END",
+            "OBSERVATION_TIME"
+          ]
+        },
+        "timestamp_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "open_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "high_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "low_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "close_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "volume_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "partial_bar_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bar_start_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bar_end_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit_id_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "session_id_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "country_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subperiod_index_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subperiod_start_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subperiod_end_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "high_observed_at_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "low_observed_at_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_price_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_at_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "session_open_local": {
+          "type": "string",
+          "minLength": 1
+        },
+        "session_close_local": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contract_id_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contract_expiry_column": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sample_cadence_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit_duration_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "opening_window_minutes": {
+          "type": "integer",
+          "enum": [
+            10,
+            15
+          ]
+        },
+        "source_bar_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "derived_timestamp_policy": {
+          "enum": [
+            "UNIT_END",
+            "UNIT_MIDPOINT",
+            "SESSION_END",
+            "RETAINED_INTERVAL_MIDPOINT",
+            "SOURCE_OBSERVATION",
+            "SOURCE_OBSERVED_EXTREME_TIMES"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

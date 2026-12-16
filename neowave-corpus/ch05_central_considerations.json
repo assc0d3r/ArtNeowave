@@ -1,0 +1,164 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 5,
+  "title": "Central Considerations",
+  "page_range": "5-1..5-67",
+  "elements": {
+    "essential_impulse_construction_rules": {
+      "rule_1": "Five adjacent segments (monowave or larger) meeting Structure Series of Trending or Terminal pattern",
+      "rule_2": "Three of five must thrust in same direction",
+      "rule_3": "Second segment never retraces 100% of first",
+      "rule_4": "Third segment longer than second",
+      "rule_5": "Fourth segment never retraces 100% of third",
+      "rule_6": "Fifth segment ≥ 38.2% of fourth (else Failure)",
+      "rule_7": "Third must not be shortest of 1, 3, 5",
+      "page": "5-2"
+    },
+    "extension_rule": {
+      "principle": "Longest wave must be ≥ 161.8% of next longest wave",
+      "exceptions": [
+        "When first wave extends: second may be slightly shorter than 161.8% of third, third not beyond 61.8% of first end",
+        "When third extends but <161.8% of first, and fifth < third: rare Terminal Impulse variant"
+      ],
+      "page": "5-4"
+    },
+    "conditional_rules": {
+      "alternation": "Waves 2 & 4 (or A & B) differ in price, time, severity, intricacy, or construction",
+      "equality": "Unextended thrust waves (1,3,5) tend toward equality or 61.8%",
+      "overlap": {
+        "trending": "No part of wave 4 in wave 2 range",
+        "terminal": "Wave 4 must overlap wave 2 range"
+      }
+    },
+    "channeling": {
+      "types": [
+        "0-2 trendline",
+        "2-4 trendline"
+      ],
+      "rule": "No part of waves 1 or 3 may break 0-2 trendline; no part of wave 3 or 5 may break 2-4 trendline (excepting Terminal)",
+      "page": "5-8..5-10"
+    },
+    "fibonacci_relationships": {
+      "first_wave_extension": "Most common: 3/1 = 61.8%, 5/3 = 38.2%; or reverse",
+      "third_wave_extension": "Wave 1 & 5 relate by 61.8% or equality",
+      "fifth_wave_extension": "Wave 3/1 ≈ 161.8%; 5th ≈ 161.8% of 1-3 added to end of 4",
+      "page": "5-11..5-12"
+    },
+    "corrective_construction": {
+      "flats_3_3_5": {
+        "requirements": [
+          "Wave-b retraces ≥ 61.8% of wave-a",
+          "Wave-c ≥ 38.2% of wave-a"
+        ],
+        "variations": {
+          "B-failure": "wave-b 61.8-81% of a; c < b",
+          "Double Failure": "weak b (61.8-80%) + c < b",
+          "Common": "b 81-100%, c retraces all of b",
+          "Elongated": "c > 138.2% of b",
+          "Irregular": "b > 100%, c > 100% of a",
+          "Irregular Fail": "b > 138.2%, c < b",
+          "Running": "c fails to retrace even to a's start"
+        }
+      },
+      "zigzags_5_3_5": {
+        "requirements": [
+          "Wave-a retraces < 61.8% of previous Impulse",
+          "Wave-b retraces ≥ 1% of wave-a",
+          "Wave-c moves beyond end of wave-a",
+          "Wave-b < 61.8% of wave-a (else wave-b is a smaller degree A)"
+        ],
+        "variations": {
+          "Truncated": "c < 61.8% of a (rare)",
+          "Normal": "c between 61.8% and 161.8% of a",
+          "Elongated": "c > 161.8% of a"
+        }
+      },
+      "triangles_3_3_3_3_3": {
+        "requirements": [
+          "Five segments a,b,c,d,e",
+          "Each segment is a Corrective phase",
+          "Oscillate with slight expanding/contracting bias",
+          "Wave-b between 38.2% and 261.8% of wave-a",
+          "Of b,c,d,e at least three retrace ≥ 50% of prior",
+          "Only 4 of 6 turning points touch channel",
+          "Wave-e is smallest wave"
+        ],
+        "types": {
+          "contracting": [
+            "Horizontal",
+            "Irregular",
+            "Running"
+          ],
+          "expanding": [
+            "Horizontal",
+            "Irregular",
+            "Running"
+          ],
+          "limiting_vs_non": "b-wave/4th-wave position vs x-wave/final phase"
+        }
+      }
+    },
+    "conditional_rules_corrections": {
+      "alternation_price": "Wave-b alternation in Zigzags is the primary usage",
+      "time_rule": "No three adjacent waves of same Degree can be simultaneously equal in time",
+      "channeling": "0-B trendline from start of a to end of b; parallel through wave-a end; if c breaks, pattern is part of larger formation",
+      "fibonacci": {
+        "flats": "Least likely to have Fib relationships; c near a",
+        "zigzags": "c = 61.8%, 100%, or 161.8% of a",
+        "triangles": "a,c,e relate by 61.8%/38.2%; b,d by 61.8%; d,e usually 61.8%"
+      }
+    }
+  },
+  "figures_referenced": [
+    "5-1",
+    "5-2",
+    "5-3a",
+    "5-3b",
+    "5-4",
+    "5-5a",
+    "5-5b",
+    "5-6",
+    "5-19",
+    "5-20",
+    "5-21",
+    "5-22a",
+    "5-22b",
+    "5-23",
+    "5-24",
+    "5-25a",
+    "5-25b",
+    "5-26",
+    "5-27",
+    "5-29",
+    "5-30",
+    "5-31",
+    "5-32",
+    "5-33",
+    "5-34a",
+    "5-34b",
+    "5-35",
+    "5-36",
+    "5-37",
+    "5-38",
+    "5-39",
+    "5-40",
+    "5-41"
+  ],
+  "verification_items": [
+    "ch05-essential-rules-1-7",
+    "ch05-extension-exception-1",
+    "ch05-extension-exception-2",
+    "ch05-triangle-retracement-50",
+    "ch05-triangle-thrust-75-125",
+    "ch05-equal-three-waves-time-rule"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    184,
+    250
+  ],
+  "verification_source": "PRIMARY_PDF_PENDING_RULE_ATTESTATION"
+}

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neowave.local/schemas/CH8_FULLSTACK_EVIDENCE_INPUT_1_0.schema.json",
+  "title": "NEOWAVE Chapter 8 Full-Stack Candidate Evidence Input 1.0",
+  "description": "Candidate-specific CH8 envelope. A content-bound record embeds exact CH3-CH5 identity, full CH6 upstream evidence and receipt, CH7 input/result, the source structure tree and a recomputable binding. An unbound alternative is retained explicitly and cannot be promoted by candidate name or array index.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "upstream_candidate_evidence_envelope",
+    "upstream_candidate_evidence_envelope_sha256",
+    "binding"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH8_FULLSTACK_EVIDENCE_INPUT_1_0"
+    },
+    "candidate_identity": {
+      "type": "object"
+    },
+    "candidate_identity_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "chapter5_immutable_identity_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "upstream_candidate_evidence_envelope": {
+      "type": "object"
+    },
+    "upstream_candidate_evidence_envelope_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "ch6_receipt": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "ch7_input_record": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "ch7_candidate_result": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "binding": {
+      "type": "object",
+      "required": [
+        "schema",
+        "status",
+        "missing",
+        "errors"
+      ],
+      "properties": {
+        "schema": {
+          "const": "CH8_FULLSTACK_EVIDENCE_INPUT_1_0"
+        },
+        "status": {
+          "enum": [
+            "CONTENT_BOUND",
+            "UNBOUND",
+            "UNTESTABLE",
+            "FAILED_VALIDATION"
+          ]
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "binding": {
+            "properties": {
+              "status": {
+                "const": "CONTENT_BOUND"
+              }
+            }
+          }
+        },
+        "required": [
+          "binding"
+        ]
+      },
+      "then": {
+        "required": [
+          "candidate_identity",
+          "candidate_identity_sha256",
+          "chapter5_immutable_identity_sha256",
+          "ch6_receipt",
+          "ch7_input_record",
+          "ch7_candidate_result"
+        ],
+        "properties": {
+          "candidate_identity": {
+            "required": [
+              "schema",
+              "candidate_id",
+              "timeframe",
+              "ch3",
+              "ch4",
+              "ch5"
+            ]
+          },
+          "ch6_receipt": {
+            "type": "object",
+            "required": [
+              "schema",
+              "candidate_id",
+              "ch3_ch4_ch5_candidate_identity_sha256",
+              "receipt_sha256"
+            ]
+          },
+          "ch7_input_record": {
+            "type": "object"
+          },
+          "ch7_candidate_result": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "binding": {
+            "properties": {
+              "status": {
+                "const": "UNBOUND"
+              }
+            }
+          }
+        },
+        "required": [
+          "binding"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "candidate_identity",
+            "candidate_identity_sha256"
+          ]
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

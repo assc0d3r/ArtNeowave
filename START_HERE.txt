@@ -1,0 +1,9 @@
+NEOWAVE V4.17 M3 — MINIMAL ANALYSIS PACKAGE 3.3.134
+
+1. Read README_INSTALL.md.
+2. Read engine/milestone3/NEOWAVE_SKILL_V4_17_M3_CH3_CH12_SDE_DNA_GOSPEL.md for the analysis method.
+3. Verify integrity: python dna_lock.py --verify
+4. Windows: run start_local.bat.
+5. Supply all six governed timeframes and external signed receipts/trust root; separately provide the signed NSE calendar and MDA-04–12 reconciliation evidence.
+
+No test suites, test fixtures, test-result reports, historical QA receipts or benchmark results are included.

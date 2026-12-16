@@ -1,0 +1,1313 @@
+{
+  "schema": "CH12_CLOSED_RULE_REGISTRY_1_0",
+  "registry_id": "NEOWAVE_MASTER_BIBLE_V2_CHAPTER_12_CLOSED_RULE_REGISTRY",
+  "registry_version": "1.0",
+  "chapter": 12,
+  "source": {
+    "title": "Mastering Elliott Wave",
+    "source_id": "MASTER_BIBLE_NEELY_1990_V2",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+    "page_count": 513,
+    "coordinate_system": "PHYSICAL_PDF_PAGE_1_BASED; PRINTED_CHAPTER_PAGE_AS_SEPARATE_FIELD",
+    "source_attestation_basis": "PRIOR_CH12_FULL_PAGE_VISUAL_AUDIT_RECORDED_IN_SOURCE_IMPLEMENTATION_AUDIT",
+    "source_pdf_reacquisition_status": "CURRENT_SESSION_LIBRARY_PDF_DIGEST_MISMATCH; DO_NOT_REATTEST_OR_RELOCATE_FROM_ALTERNATE_PDF"
+  },
+  "authority": {
+    "registry_is_closed": true,
+    "unknown_rule_id": "BLOCK",
+    "duplicate_rule_id": "BLOCK",
+    "caller_source_reference_authority": false,
+    "caller_not_applicable_authority": false,
+    "source_locator_validation": "EXACT_REGISTRY_OBJECT_AND_LOCATOR_HASH",
+    "final_lock_grant": false,
+    "certification_authority": "NONE",
+    "structural_mutation_allowed": false,
+    "applicability_authority": "ENGINE_RECOMPUTED_CLOSED_PREDICATE_ONLY",
+    "unknown_applicability_predicate": "BLOCK",
+    "result_alphabet": "PER_RULE_CLOSED_ENUM"
+  },
+  "sections": {
+    "channeling": {
+      "source_locator_id": "CH12-CHANNELING",
+      "implementation_status": "PARTIAL_SOURCE_RULE_COVERAGE",
+      "completeness_effect": "INCOMPLETE_UNTIL_ALL_SOURCE_FAMILIES_IMPLEMENTED"
+    },
+    "completion": {
+      "source_locator_id": "CH12-WAVE-COMPLETION",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "completeness_effect": "MANDATORY_INCOMPLETE"
+    },
+    "advanced_fibonacci": {
+      "source_locator_id": "CH12-AFR-COMBINED",
+      "implementation_status": "PARTIAL_SOURCE_RULE_COVERAGE",
+      "completeness_effect": "INCOMPLETE_UNTIL_INTERNAL_AND_EXTERNAL_RULES_COMPLETE"
+    },
+    "complex_correction": {
+      "source_locator_id": "CH12-CCF-UNRESOLVED",
+      "implementation_status": "PARTIAL_UNLOCATED_SOURCE_RULE",
+      "completeness_effect": "MANDATORY_INCOMPLETE_UNTIL_LOCATOR_ATTESTED"
+    },
+    "missing_waves": {
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC_ONLY",
+      "completeness_effect": "EVIDENCE_INPUT_ONLY_NOT_CERTIFYING"
+    },
+    "emulation": {
+      "source_locator_id": "CH12-EMULATION",
+      "implementation_status": "PARTIAL_HEURISTIC_IMPLEMENTATION",
+      "completeness_effect": "INCOMPLETE_UNTIL_ALL_SOURCE_CASES_PREDICATE_COMPLETE"
+    },
+    "reverse_logic": {
+      "source_locator_id": "CH12-REVERSE-LOGIC",
+      "implementation_status": "PARTIAL_MINIMAL_IMPLEMENTATION",
+      "completeness_effect": "INCOMPLETE_UNTIL_PRICE_TIME_COLLAPSE_TRIGGERS_IMPLEMENTED"
+    },
+    "localized_progress_labels": {
+      "source_locator_id": "CH12-LPLC",
+      "implementation_status": "PARTIAL_TRIGGER_REEVALUATION",
+      "completeness_effect": "INCOMPLETE_UNTIL_ESSENTIAL_RULE_REEVALUATION_AUTHENTICATED"
+    }
+  },
+  "source_locators": {
+    "CH12-AFR-COMBINED": {
+      "locator_id": "CH12-AFR-COMBINED",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Advanced Fibonacci — internal and external relationships",
+      "printed_pages": "12-41..12-60",
+      "physical_pdf_pages": [
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "64f0856dc607228542e2e0a3cd96ef59fbbf9461e3e61d16982d35ea84dd5b3b"
+    },
+    "CH12-AFR-EXTERNAL": {
+      "locator_id": "CH12-AFR-EXTERNAL",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Advanced Fibonacci — external relationships",
+      "printed_pages": "12-54..12-60",
+      "physical_pdf_pages": [
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "5f011f99ad781e7764715049fc8bc09af2970d735d8bdd268586d9313e123dd7"
+    },
+    "CH12-AFR-INTERNAL": {
+      "locator_id": "CH12-AFR-INTERNAL",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Advanced Fibonacci — internal relationships",
+      "printed_pages": "12-41..12-53",
+      "physical_pdf_pages": [
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "ff5c8c96c663d195e215474684e7035e75835f968f768d72da25b1e25dfe426d"
+    },
+    "CH12-CCF-UNRESOLVED": {
+      "locator_id": "CH12-CCF-UNRESOLVED",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Complex Correction / Waterfall rule (source pinpoint unresolved)",
+      "printed_pages": null,
+      "physical_pdf_pages": [],
+      "status": "UNRESOLVED",
+      "attestation": "NO_DIRECT_RULE_LEVEL_SOURCE_LOCATOR_ATTESTED",
+      "locator_scope": "NO_AUTHENTICATED_PAGE_LOCATOR",
+      "locator_sha256": "067dbd7152070165351f2d1d47c983377b3495eb0de3eede1b341f827c530ccd"
+    },
+    "CH12-CHANNELING": {
+      "locator_id": "CH12-CHANNELING",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Channeling — unique applications",
+      "printed_pages": "12-3..12-40",
+      "physical_pdf_pages": [
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "d55271504f06c3c2c3348a08456d882a003b0b203b95b54a52348ef89f615fb1"
+    },
+    "CH12-EMULATION": {
+      "locator_id": "CH12-EMULATION",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Emulation",
+      "printed_pages": "12-67..12-73",
+      "physical_pdf_pages": [
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "f97929af9e91ce89ff4c0546273ee70605e33eb149b920b04ca55169a3756261"
+    },
+    "CH12-LPLC": {
+      "locator_id": "CH12-LPLC",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Localized Progress Label Changes",
+      "printed_pages": "12-76",
+      "physical_pdf_pages": [
+        498
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_PAGE",
+      "locator_sha256": "5162f7129f4b8ad0a3d3871b684e9df13835ef96dc06a6d427c123a89d131783"
+    },
+    "CH12-MISSING-WAVES": {
+      "locator_id": "CH12-MISSING-WAVES",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Missing Waves",
+      "printed_pages": "12-61..12-66",
+      "physical_pdf_pages": [
+        483,
+        484,
+        485,
+        486,
+        487,
+        488
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "90783aec4dff88e76c366042d22d9899f2f28ec8c6f02642053a8fdaa3cb38e6"
+    },
+    "CH12-REVERSE-LOGIC": {
+      "locator_id": "CH12-REVERSE-LOGIC",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Expansion of Possibilities / Reverse Logic",
+      "printed_pages": "12-74..12-75",
+      "physical_pdf_pages": [
+        496,
+        497
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_SPAN_ONLY_RULE_LEVEL_SUBPAGES_NOT_ATTESTED",
+      "locator_sha256": "5239daecbe40784d51a7165fabb6a70cce2d4e92a1797319de94e4ae484a9247"
+    },
+    "CH12-WAVE-COMPLETION": {
+      "locator_id": "CH12-WAVE-COMPLETION",
+      "chapter": 12,
+      "source_title": "Mastering Elliott Wave",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+      "name": "Identifying Completion of Waves",
+      "printed_pages": "12-40",
+      "physical_pdf_pages": [
+        462
+      ],
+      "status": "VERIFIED_SECTION_SPAN",
+      "attestation": "PRIOR_FULL_PAGE_VISUAL_AUDIT_OF_PINNED_SOURCE",
+      "locator_scope": "SECTION_PAGE",
+      "locator_sha256": "62314532d43a57510250abbbe0b18b3065f2781caab98ba6898ad1861fac18f8"
+    }
+  },
+  "rules": {
+    "AFR-E-EXT3-NO-RELIABLE-RELATION": {
+      "rule_id": "AFR-E-EXT3-NO-RELIABLE-RELATION",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-EXTERNAL",
+      "applicability_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "NOT_APPLICABLE"
+      ],
+      "not_applicable_permitted": true,
+      "implementation_status": "IMPLEMENTED_NON_APPLICABLE_SOURCE_RESTRICTION",
+      "description": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT1-W3": {
+      "rule_id": "AFR-I-EXT1-W3",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT1-W5": {
+      "rule_id": "AFR-I-EXT1-W5",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_FIRST_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT3-W1-NOT-618-W3": {
+      "rule_id": "AFR-I-EXT3-W1-NOT-618-W3",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT3-W5-W1": {
+      "rule_id": "AFR-I-EXT3-W5-W1",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_THIRD_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT5-NET-0_3": {
+      "rule_id": "AFR-I-EXT5-NET-0_3",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-EXT5-W3-W1": {
+      "rule_id": "AFR-I-EXT5-W3-W1",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS"
+    },
+    "AFR-I-FLAT-C-A": {
+      "rule_id": "AFR-I-FLAT-C-A",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "FLAT_FAMILY",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE",
+        "ELONGATED_FLAT",
+        "FAIL"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FLAT_FAMILY",
+      "applicability_predicate_id": "FLAT_FAMILY"
+    },
+    "AFR-I-TRI-C-B": {
+      "rule_id": "AFR-I-TRI-C-B",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "TRIANGLE_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "TRIANGLE_FAMILY",
+      "applicability_predicate_id": "TRIANGLE_FAMILY"
+    },
+    "AFR-I-TRI-D-B": {
+      "rule_id": "AFR-I-TRI-D-B",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "TRIANGLE_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "TRIANGLE_FAMILY",
+      "applicability_predicate_id": "TRIANGLE_FAMILY"
+    },
+    "AFR-I-TRI-E-D": {
+      "rule_id": "AFR-I-TRI-E-D",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "TRIANGLE_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "TRIANGLE_FAMILY",
+      "applicability_predicate_id": "TRIANGLE_FAMILY"
+    },
+    "AFR-I-ZIGZAG-C-A": {
+      "rule_id": "AFR-I-ZIGZAG-C-A",
+      "section": "advanced_fibonacci",
+      "source_locator_id": "CH12-AFR-INTERNAL",
+      "applicability_id": "ZIGZAG_FAMILY",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "WARNING",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "ZIGZAG_FAMILY",
+      "applicability_predicate_id": "ZIGZAG_FAMILY"
+    },
+    "CCF-WATERFALL-FAMILY": {
+      "rule_id": "CCF-WATERFALL-FAMILY",
+      "section": "complex_correction",
+      "source_locator_id": "CH12-CCF-UNRESOLVED",
+      "applicability_id": "CLOSED_COMPLEX_CORRECTIVE_FAMILY_REGISTRY",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "HARD",
+        "MAJOR",
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "NOT_APPLICABLE"
+      ],
+      "not_applicable_permitted": true,
+      "implementation_status": "PARTIAL_UNLOCATED_SOURCE_RULE",
+      "description": "CLOSED_COMPLEX_CORRECTIVE_FAMILY_REGISTRY",
+      "applicability_predicate_id": "CLOSED_COMPLEX_CORRECTIVE_FAMILY_REGISTRY"
+    },
+    "CH12-WAVE-COMPLETION-IDENTIFICATION": {
+      "rule_id": "CH12-WAVE-COMPLETION-IDENTIFICATION",
+      "section": "completion",
+      "source_locator_id": "CH12-WAVE-COMPLETION",
+      "applicability_id": "ALWAYS_REQUIRED_UNTIL_EVALUATOR_IMPLEMENTED",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "description": "Mandatory source-defined completion-of-waves evaluation on printed page 12-40; evaluator absent.",
+      "applicability_predicate_id": "ALWAYS_REQUIRED_UNTIL_EVALUATOR_IMPLEMENTED"
+    },
+    "CHN-COMPLEX-CORRECTION-CONTAINMENT": {
+      "rule_id": "CHN-COMPLEX-CORRECTION-CONTAINMENT",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "COMPLEX_CORRECTIVE_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "COMPLEX_CORRECTIVE_FAMILY",
+      "applicability_predicate_id": "COMPLEX_CORRECTIVE_FAMILY"
+    },
+    "CHN-DOUBLE-EXTENSION": {
+      "rule_id": "CHN-DOUBLE-EXTENSION",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "DOUBLE_EXTENSION_CLASS",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "DOUBLE_EXTENSION_CLASS",
+      "applicability_predicate_id": "DOUBLE_EXTENSION_CLASS"
+    },
+    "CHN-EXT1-CONTRACTION": {
+      "rule_id": "CHN-EXT1-CONTRACTION",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "FIRST_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FIRST_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "FIRST_WAVE_EXTENSION_CLASS"
+    },
+    "CHN-EXT3-PARALLEL": {
+      "rule_id": "CHN-EXT3-PARALLEL",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "THIRD_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "THIRD_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "THIRD_WAVE_EXTENSION_CLASS"
+    },
+    "CHN-EXT5-MEGAPHONE": {
+      "rule_id": "CHN-EXT5-MEGAPHONE",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "FIFTH_WAVE_EXTENSION_CLASS",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FIFTH_WAVE_EXTENSION_CLASS",
+      "applicability_predicate_id": "FIFTH_WAVE_EXTENSION_CLASS"
+    },
+    "CHN-FLAT-PARALLEL-HORIZONTAL": {
+      "rule_id": "CHN-FLAT-PARALLEL-HORIZONTAL",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "FLAT_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE",
+        "WARNING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FLAT_FAMILY",
+      "applicability_predicate_id": "FLAT_FAMILY"
+    },
+    "CHN-REAL-2_4-BREAK-TIME": {
+      "rule_id": "CHN-REAL-2_4-BREAK-TIME",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "HAS_ENDPOINTS_2_3_4_5",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE",
+        "PENDING",
+        "NOT_OBSERVED"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "HAS_ENDPOINTS_2_3_4_5",
+      "applicability_predicate_id": "HAS_ENDPOINTS_2_3_4_5"
+    },
+    "CHN-RUNNING-DOUBLE-THREE": {
+      "rule_id": "CHN-RUNNING-DOUBLE-THREE",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "RUNNING_DOUBLE_THREE_TRIGGER_FIELDS_PRESENT",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "RUNNING_DOUBLE_THREE_TRIGGER_FIELDS_PRESENT",
+      "applicability_predicate_id": "RUNNING_DOUBLE_THREE_TRIGGER_FIELDS_PRESENT"
+    },
+    "CHN-TRIANGLE-BD-BASELINE": {
+      "rule_id": "CHN-TRIANGLE-BD-BASELINE",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "TRIANGLE_FAMILY_AND_B_D_E_ENDPOINTS",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "UNTESTABLE",
+        "PASS",
+        "PENDING"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "TRIANGLE_FAMILY_AND_B_D_E_ENDPOINTS",
+      "applicability_predicate_id": "TRIANGLE_FAMILY_AND_B_D_E_ENDPOINTS"
+    },
+    "CHN-TRIANGULAR-FALSE-BREAKS": {
+      "rule_id": "CHN-TRIANGULAR-FALSE-BREAKS",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "FALSE_BREAK_COUNT_POSITIVE",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "SUPPORT",
+        "STRONG_SUPPORT"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FALSE_BREAK_COUNT_POSITIVE",
+      "applicability_predicate_id": "FALSE_BREAK_COUNT_POSITIVE"
+    },
+    "CHN-W2-0_2-INTEGRITY": {
+      "rule_id": "CHN-W2-0_2-INTEGRITY",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "HAS_ENDPOINTS_0_1_2_3",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "Impulse channeling 0-2 line integrity when endpoint 0,1,2,3 evidence is present.",
+      "applicability_predicate_id": "HAS_ENDPOINTS_0_1_2_3"
+    },
+    "CHN-W5-STAY-ON-IMPULSE-SIDE-2_4": {
+      "rule_id": "CHN-W5-STAY-ON-IMPULSE-SIDE-2_4",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "HAS_ENDPOINTS_2_3_4_5",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "HAS_ENDPOINTS_2_3_4_5",
+      "applicability_predicate_id": "HAS_ENDPOINTS_2_3_4_5"
+    },
+    "CHN-WAVEB-FALSE-BREAK-C-LIMIT": {
+      "rule_id": "CHN-WAVEB-FALSE-BREAK-C-LIMIT",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "E_EXCEEDS_C_ENDPOINT_TRUE",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "FAIL"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "E_EXCEEDS_C_ENDPOINT_TRUE",
+      "applicability_predicate_id": "E_EXCEEDS_C_ENDPOINT_TRUE"
+    },
+    "CHN-ZIGZAG-C-CHANNEL": {
+      "rule_id": "CHN-ZIGZAG-C-CHANNEL",
+      "section": "channeling",
+      "source_locator_id": "CH12-CHANNELING",
+      "applicability_id": "ZIGZAG_FAMILY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "SUPPORT_COMPLEX",
+        "PASS",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "ZIGZAG_FAMILY",
+      "applicability_predicate_id": "ZIGZAG_FAMILY"
+    },
+    "EMU-DOUBLE_FAILURE_VS_TRIANGLE": {
+      "rule_id": "EMU-DOUBLE_FAILURE_VS_TRIANGLE",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "DOUBLE_FAILURE_VS_TRIANGLE_TRIGGER",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "DOUBLE_FAILURE_SUPPORTED",
+        "UNRESOLVED"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "DOUBLE_FAILURE_VS_TRIANGLE_TRIGGER",
+      "applicability_predicate_id": "DOUBLE_FAILURE_VS_TRIANGLE_TRIGGER"
+    },
+    "EMU-DOUBLE_FLAT_EMULATES_IMPULSE": {
+      "rule_id": "EMU-DOUBLE_FLAT_EMULATES_IMPULSE",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "DOUBLE_FLAT_IMPULSE_EMULATION_TRIGGER",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "CORRECTIVE_EMULATION_SUPPORTED",
+        "POSSIBLE",
+        "WEAK"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "DOUBLE_FLAT_IMPULSE_EMULATION_TRIGGER",
+      "applicability_predicate_id": "DOUBLE_FLAT_IMPULSE_EMULATION_TRIGGER"
+    },
+    "EMU-DOUBLE_TRIPLE_ZIGZAG_EMULATES_IMPULSE": {
+      "rule_id": "EMU-DOUBLE_TRIPLE_ZIGZAG_EMULATES_IMPULSE",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "DOUBLE_TRIPLE_ZIGZAG_IMPULSE_EMULATION_TRIGGER",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "CORRECTIVE_EMULATION_SUPPORTED",
+        "POSSIBLE",
+        "WEAK"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "DOUBLE_TRIPLE_ZIGZAG_IMPULSE_EMULATION_TRIGGER",
+      "applicability_predicate_id": "DOUBLE_TRIPLE_ZIGZAG_IMPULSE_EMULATION_TRIGGER"
+    },
+    "EMU-EXT1_MISSING_W4_EMULATES_ZIGZAG": {
+      "rule_id": "EMU-EXT1_MISSING_W4_EMULATES_ZIGZAG",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "FIRST_WAVE_EXTENSION_MISSING_WAVE_TRIGGER",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "SUPPORTED",
+        "POSSIBLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FIRST_WAVE_EXTENSION_MISSING_WAVE_TRIGGER",
+      "applicability_predicate_id": "FIRST_WAVE_EXTENSION_MISSING_WAVE_TRIGGER"
+    },
+    "EMU-EXT5_MISSING_W2_EMULATES_ZIGZAG": {
+      "rule_id": "EMU-EXT5_MISSING_W2_EMULATES_ZIGZAG",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "FIFTH_WAVE_EXTENSION_MISSING_WAVE_TRIGGER",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "SUPPORTED",
+        "POSSIBLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "FIFTH_WAVE_EXTENSION_MISSING_WAVE_TRIGGER",
+      "applicability_predicate_id": "FIFTH_WAVE_EXTENSION_MISSING_WAVE_TRIGGER"
+    },
+    "EMU-SCOPE-EVIDENCE": {
+      "rule_id": "EMU-SCOPE-EVIDENCE",
+      "section": "emulation",
+      "source_locator_id": "CH12-EMULATION",
+      "applicability_id": "SOURCE_DEFINED_EMULATION_TRIGGER_ABSENT_OR_INCOMPLETE",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR",
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "UNTESTABLE",
+        "NOT_APPLICABLE"
+      ],
+      "not_applicable_permitted": true,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "SOURCE_DEFINED_EMULATION_TRIGGER_ABSENT_OR_INCOMPLETE",
+      "applicability_predicate_id": "SOURCE_DEFINED_EMULATION_TRIGGER_ABSENT_OR_INCOMPLETE"
+    },
+    "MW-EVIDENCE-CONTRACT": {
+      "rule_id": "MW-EVIDENCE-CONTRACT",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "ALWAYS_REQUIRED",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "ALWAYS_REQUIRED",
+      "applicability_predicate_id": "ALWAYS_REQUIRED"
+    },
+    "MW-IMPULSE-EXTENSION-LOCATION": {
+      "rule_id": "MW-IMPULSE-EXTENSION-LOCATION",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "IMPULSE_FIRST_OR_FIFTH_EXTENSION",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "SUPPORT"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "IMPULSE_FIRST_OR_FIFTH_EXTENSION",
+      "applicability_predicate_id": "IMPULSE_FIRST_OR_FIFTH_EXTENSION"
+    },
+    "MW-MINIMUM-POINTS": {
+      "rule_id": "MW-MINIMUM-POINTS",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "AUTHENTICATED_PATTERN_AND_MEASURED_POINT_COUNT",
+      "severity": "MAJOR",
+      "allowed_severities": [
+        "MAJOR"
+      ],
+      "allowed_results": [
+        "UNTESTABLE",
+        "FAIL",
+        "WARNING",
+        "REJECT"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "AUTHENTICATED_PATTERN_AND_MEASURED_POINT_COUNT",
+      "applicability_predicate_id": "AUTHENTICATED_PATTERN_AND_MEASURED_POINT_COUNT"
+    },
+    "MW-SCALE": {
+      "rule_id": "MW-SCALE",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION",
+      "applicability_predicate_id": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION"
+    },
+    "MW-STANDARD-CORRECTION": {
+      "rule_id": "MW-STANDARD-CORRECTION",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION",
+      "severity": "HARD",
+      "allowed_severities": [
+        "HARD"
+      ],
+      "allowed_results": [
+        "PASS",
+        "FAIL",
+        "UNTESTABLE",
+        "NOT_APPLICABLE"
+      ],
+      "not_applicable_permitted": true,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION",
+      "applicability_predicate_id": "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION"
+    },
+    "MW-SUSCEPTIBILITY": {
+      "rule_id": "MW-SUSCEPTIBILITY",
+      "section": "missing_waves",
+      "source_locator_id": "CH12-MISSING-WAVES",
+      "applicability_id": "AUTHENTICATED_PATTERN_IDENTITY",
+      "severity": "SUPPORTING",
+      "allowed_severities": [
+        "SUPPORTING"
+      ],
+      "allowed_results": [
+        "PASS",
+        "UNTESTABLE"
+      ],
+      "not_applicable_permitted": false,
+      "implementation_status": "IMPLEMENTED_DIAGNOSTIC",
+      "description": "AUTHENTICATED_PATTERN_IDENTITY",
+      "applicability_predicate_id": "AUTHENTICATED_PATTERN_IDENTITY"
+    }
+  },
+  "special_obligations": {
+    "reverse_logic": {
+      "obligation_id": "CH12-REVERSE-LOGIC-INTERPRETATION-COUNT",
+      "source_locator_id": "CH12-REVERSE-LOGIC",
+      "implementation_status": "PARTIAL_MINIMAL_IMPLEMENTATION",
+      "applicability": "ALWAYS_REQUIRED",
+      "required_fields": [
+        "ordered_interpretation_ids",
+        "price_time_collapse_triggers",
+        "candidate_elimination_evidence"
+      ]
+    },
+    "localized_progress_labels": {
+      "obligation_id": "CH12-LPLC-ESSENTIAL-RULE-REEVALUATION",
+      "source_locator_id": "CH12-LPLC",
+      "implementation_status": "PARTIAL_TRIGGER_REEVALUATION",
+      "applicability": "ONLY_WHEN_LABEL_CHANGE_TRIGGERED",
+      "required_fields": [
+        "unchanged_base_structure_proof",
+        "all_previously_certified_essential_rule_replay",
+        "source_recognized_trigger_evidence"
+      ]
+    }
+  },
+  "applicability_predicates": {
+    "ALWAYS_REQUIRED": {
+      "kind": "ALWAYS",
+      "description": "The evidence-contract row is required for every candidate."
+    },
+    "ALWAYS_REQUIRED_UNTIL_EVALUATOR_IMPLEMENTED": {
+      "kind": "ALWAYS",
+      "description": "The source completion obligation remains mandatory while its dedicated evaluator is absent."
+    },
+    "AUTHENTICATED_PATTERN_AND_MEASURED_POINT_COUNT": {
+      "kind": "MW_MEASUREMENT",
+      "description": "Requires verified sealed Missing Waves measurement; unverified inputs may only yield UNTESTABLE."
+    },
+    "AUTHENTICATED_PATTERN_IDENTITY": {
+      "kind": "MW_IDENTITY",
+      "description": "A PASS requires the verified CH9-bound pattern identity."
+    },
+    "CLOSED_COMPLEX_CORRECTIVE_FAMILY_REGISTRY": {
+      "kind": "NONEMPTY_FAMILY",
+      "description": "Requires a non-empty normalized candidate family; N/A is separately recomputed from the closed family partition."
+    },
+    "COMPLEX_CORRECTIVE_FAMILY": {
+      "kind": "FAMILY_IN",
+      "families": [
+        "DOUBLE_ZIGZAG",
+        "TRIPLE_ZIGZAG",
+        "DOUBLE_COMBINATION",
+        "TRIPLE_COMBINATION",
+        "DOUBLE_COMBINATION_ZIGZAG_START",
+        "TRIPLE_COMBINATION_ZIGZAG_START"
+      ],
+      "description": "Only recognized complex corrective families."
+    },
+    "DOUBLE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "DOUBLE",
+        "DOUBLE_EXTENSION"
+      ],
+      "description": "Double-extension class on an Impulse candidate."
+    },
+    "DOUBLE_FAILURE_VS_TRIANGLE_TRIGGER": {
+      "kind": "EMULATION_BRANCH",
+      "branch": "DOUBLE_FAILURE_VS_TRIANGLE",
+      "families": [
+        "DOUBLE_FAILURE"
+      ],
+      "alleged_patterns": [
+        "TRIANGLE"
+      ],
+      "description": "Double Failure candidate or explicit Triangle emulation hypothesis."
+    },
+    "DOUBLE_FLAT_IMPULSE_EMULATION_TRIGGER": {
+      "kind": "EMULATION_BRANCH",
+      "branch": "DOUBLE_FLAT_EMULATES_IMPULSE",
+      "families": [
+        "DOUBLE_FLAT",
+        "DOUBLE_COMBINATION_FLAT_START"
+      ],
+      "alleged_patterns": [
+        "IMPULSE",
+        "3RD_WAVE_EXTENSION"
+      ],
+      "description": "Double Flat / flat-start or alleged Impulse emulation."
+    },
+    "DOUBLE_TRIPLE_ZIGZAG_IMPULSE_EMULATION_TRIGGER": {
+      "kind": "EMULATION_BRANCH",
+      "branch": "DOUBLE_TRIPLE_ZIGZAG_EMULATES_IMPULSE",
+      "families": [
+        "DOUBLE_ZIGZAG",
+        "TRIPLE_ZIGZAG",
+        "DOUBLE_COMBINATION_ZIGZAG_START",
+        "TRIPLE_COMBINATION_ZIGZAG_START"
+      ],
+      "alleged_patterns": [
+        "IMPULSE"
+      ],
+      "description": "Double/Triple Zigzag or zigzag-start or alleged Impulse emulation."
+    },
+    "E_EXCEEDS_C_ENDPOINT_TRUE": {
+      "kind": "TRIANGULAR_BOOLEAN_TRUE",
+      "field": "e_exceeds_c_endpoint",
+      "description": "Requires the exact candidate triangular-activity trigger to be true."
+    },
+    "FALSE_BREAK_COUNT_POSITIVE": {
+      "kind": "TRIANGULAR_POSITIVE_INTEGER",
+      "field": "false_break_count",
+      "description": "Requires an integer false-break count greater than zero; bools and fractional numbers are invalid."
+    },
+    "FIFTH_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "5TH"
+      ],
+      "description": "Fifth-wave extension class on an Impulse candidate."
+    },
+    "FIFTH_WAVE_EXTENSION_MISSING_WAVE_TRIGGER": {
+      "kind": "EXTENSION_IN",
+      "extensions": [
+        "5TH"
+      ],
+      "description": "Fifth-wave extension emulation branch."
+    },
+    "FIRST_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "1ST"
+      ],
+      "description": "First-wave extension class on an Impulse candidate."
+    },
+    "FIRST_WAVE_EXTENSION_MISSING_WAVE_TRIGGER": {
+      "kind": "EXTENSION_IN",
+      "extensions": [
+        "1ST"
+      ],
+      "description": "First-wave extension emulation branch."
+    },
+    "FLAT_FAMILY": {
+      "kind": "FAMILY_IN",
+      "families": [
+        "FLAT"
+      ],
+      "description": "Flat pattern family."
+    },
+    "HAS_ENDPOINTS_0_1_2_3": {
+      "kind": "ENDPOINTS_WITH_FAMILY",
+      "family": "IMPULSE",
+      "endpoints": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "description": "Impulse candidate with measured endpoints 0,1,2,3."
+    },
+    "HAS_ENDPOINTS_2_3_4_5": {
+      "kind": "ENDPOINTS_WITH_FAMILY",
+      "family": "IMPULSE",
+      "endpoints": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "description": "Impulse candidate with measured endpoints 2,3,4,5."
+    },
+    "IMPULSE_FIFTH_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "5TH"
+      ],
+      "description": "Impulse fifth-wave extension class."
+    },
+    "IMPULSE_FIRST_OR_FIFTH_EXTENSION": {
+      "kind": "MW_EXTENSION",
+      "extensions": [
+        "1ST",
+        "5TH"
+      ],
+      "description": "Extension location must derive from authenticated Missing Waves evidence."
+    },
+    "IMPULSE_FIRST_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "1ST"
+      ],
+      "description": "Impulse first-wave extension class."
+    },
+    "IMPULSE_THIRD_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "3RD"
+      ],
+      "description": "Impulse third-wave extension class."
+    },
+    "RUNNING_DOUBLE_THREE_TRIGGER_FIELDS_PRESENT": {
+      "kind": "RUNNING_DOUBLE_THREE",
+      "description": "Requires candidate-bound Running Double Three trigger inputs."
+    },
+    "SEALED_CH7_SCALE_AND_CH4_CLASSIFICATION": {
+      "kind": "MW_SEALED_CLASSIFICATION",
+      "description": "PASS/FAIL/N/A requires a verified sealed CH7 scale and CH4 pattern classification; missing trust evidence may only yield UNTESTABLE."
+    },
+    "SOURCE_DEFINED_EMULATION_TRIGGER_ABSENT_OR_INCOMPLETE": {
+      "kind": "EMULATION_SCOPE",
+      "description": "Applicability must match the exact family/alleged-pattern/extension context; N/A trigger absence is separately recomputed."
+    },
+    "THIRD_WAVE_EXTENSION_CLASS": {
+      "kind": "EXTENSION_AND_FAMILY",
+      "family": "IMPULSE",
+      "extensions": [
+        "3RD"
+      ],
+      "description": "Third-wave extension class on an Impulse candidate."
+    },
+    "TRIANGLE_FAMILY": {
+      "kind": "FAMILY_IN",
+      "families": [
+        "TRIANGLE"
+      ],
+      "description": "Triangle corrective family."
+    },
+    "TRIANGLE_FAMILY_AND_B_D_E_ENDPOINTS": {
+      "kind": "ENDPOINTS_WITH_FAMILY",
+      "family": "TRIANGLE",
+      "endpoints": [
+        "b",
+        "d",
+        "e"
+      ],
+      "description": "Triangle with B,D,E endpoints."
+    },
+    "ZIGZAG_FAMILY": {
+      "kind": "FAMILY_IN",
+      "families": [
+        "ZIGZAG"
+      ],
+      "description": "Zigzag corrective family."
+    }
+  }
+}

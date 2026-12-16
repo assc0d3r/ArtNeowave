@@ -1,0 +1,26 @@
+{
+  "schema": "NEOWAVE_SDE_REFERENCE_MANIFEST_V2",
+  "status": "PENDING_APPROVAL",
+  "independent_of_sde": false,
+  "reviewers_blinded_to_sde_output": false,
+  "approval_reference": null,
+  "annotation_sha256": null,
+  "reference_protocol": "PENDING: document the independent pivot adjudication procedure, source hierarchy, reviewer blinding, disagreement resolution, degree assignment rules, and treatment of ambiguous OHLC bars.",
+  "instrument": "NSE:NIFTY 50",
+  "source_dataset_sha256": null,
+  "source_frame_sha256_by_timeframe": {
+    "15M": null,
+    "1H": null,
+    "3H": null,
+    "1D": null,
+    "1W": null,
+    "1M": null
+  },
+  "coverage_timeframes": ["15M", "1H", "3H", "1D", "1W", "1M"],
+  "coverage_degree_levels": ["L1", "L2", "L3", "L4"],
+  "reviewer_ids": [],
+  "adjudication_date": null,
+  "reference_row_count": null,
+  "price_tolerance_abs": 0.01,
+  "notes": "DRAFT ONLY. Do not set APPROVED, independence, blinding, or approval_reference until an authorized reviewer has independently adjudicated all six timeframe × four degree scopes without seeing SDE output."
+}

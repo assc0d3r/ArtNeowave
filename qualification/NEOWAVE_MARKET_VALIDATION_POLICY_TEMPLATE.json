@@ -1,0 +1,25 @@
+{
+  "schema": "NEOWAVE_MARKET_VALIDATION_POLICY_V1",
+  "policy_reference": "REQUIRES_AUTHORIZED_POLICY_ID",
+  "minimum_folds": null,
+  "minimum_scored_branches": null,
+  "minimum_priced_branches": null,
+  "max_median_abs_target_point_error_pct": null,
+  "max_p90_abs_target_point_error_pct": null,
+  "minimum_target_zone_accuracy_rate": null,
+  "target_zone_tolerance_pct": null,
+  "approval": {
+    "status": "PENDING_APPROVAL",
+    "approved_by": null,
+    "approved_at": null,
+    "approval_reference": null
+  },
+  "notes": [
+    "This is a schema template, not an approved acceptance standard.",
+    "Do not fill thresholds to make an existing model pass; define them prospectively before evaluation.",
+    "Choose fold spacing and independence/dependence controls before looking at results.",
+    "If profitability is claimed, include transaction costs, slippage, fill model and execution assumptions.",
+    "Register the exact canonical JSON policy SHA-256 in NEOWAVE_CERTIFICATION_POLICY_REGISTRY.json only after authorized review.",
+    "Until the registry is APPROVED and the exact hash matches, market-performance certification must remain BLOCKED."
+  ]
+}

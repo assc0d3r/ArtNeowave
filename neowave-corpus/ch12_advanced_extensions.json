@@ -1,0 +1,98 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 12,
+  "title": "Advanced Neely Extensions",
+  "page_range": "12-1..12-76",
+  "elements": {
+    "channeling_unique_applications": {
+      "wave_2_detection": "0-2 trendline usage; break of 0-2 with price in wave-2 zone confirms wave-2 incomplete",
+      "wave_4": "2-4 trendline; market must break within time ≤ wave-5 formation",
+      "wave_b": "0-B trendline; b-wave Triangles create false breaks",
+      "triangular_activity": "Repeated false breaks of trendline indicate Triangle",
+      "terminal_activity": "Oscillation around trendline, then sudden break"
+    },
+    "fibonacci_advanced": {
+      "internal": "Comparative price length ratios",
+      "external": "Non-overlapping but touching price ranges; ratios applied to a length and added to a pivot",
+      "impulse_relationships": {
+        "1st_wave_extension": "Wave-3 >61.8% of wave-1; wave-5 usually 38.2% of wave-1-3",
+        "3rd_wave_extension": "Wave-1 and wave-5 tend toward equality",
+        "5th_wave_extension": "Wave-3/1 by 161.8%; wave-5 extends by 161.8% of 0-3 or 261.8% maximum"
+      },
+      "correction_relationships": {
+        "flats": "Wave-a and c relate by 61.8% typically",
+        "zigzags": "Wave-c typically 61.8%, 100%, or 161.8% of a",
+        "triangles": "Multiple relationships; wave-b 61.8% of a is not a Triangle"
+      }
+    },
+    "missing_waves": {
+      "where_when": "Polywave scale (not multiwave+); more common in Non-Standard complex corrective polywaves; Standard Corrections cannot have missing waves",
+      "minimum_data_points": {
+        "Impulse": 8,
+        "Zigzag": 5,
+        "Flat": 5,
+        "Triangle": 8,
+        "Double Flats/Zigzags": 10,
+        "Doubles ending with Triangles": 13,
+        "Triple Flats/Zigzags": 15,
+        "Triples ending with Triangles": 18
+      }
+    },
+    "emulation": {
+      "definition": "One pattern mimicking the behavior of a pattern from opposite Class",
+      "cases": {
+        "1_double_failure_mimics_triangle": "Temporary mislead during formation",
+        "2_double_flat_missing_x_mimics_impulse": "Wave-2 retraces >61.8% of wave-1 OR no alternation",
+        "3_double_zigzag_missing_x_mimics_impulse": "Similar tests as Double Flat",
+        "4_triple_zigzag_mimics_double_zigzag": "Low impact misclassification",
+        "5_triple_zigzag_no_missing_mimics_impulse": "Channeling too clean; waves too similar",
+        "6_complex_correction_mimics_impulse": "Channeling failure indicates Complex"
+      }
+    },
+    "expansion_of_possibilities": {
+      "principle": "Reverse Logic — ambiguity itself is information",
+      "when_multiple_interpretations": "Keep as candidates; wait for collapse trigger",
+      "collapse_trigger": "Specific price/time action that eliminates alternatives"
+    },
+    "localized_progress_label_changes": {
+      "principle": "Localized changes allowed when base Structure is preserved",
+      "rules": [
+        "Structure (3 or 5) must not change",
+        "All previously certified Essential Rules still hold",
+        "Change prompted by specific Neely-recognised trigger"
+      ]
+    }
+  },
+  "verification_items": [
+    "ch12-missing-wave-minimums",
+    "ch12-emulation-cases",
+    "ch12-localized-label-change-rules"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0cbd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    423,
+    498
+  ],
+  "verification_source": "PINNED_PRIMARY_PDF_SECTION_LOCATORS_FROM_PRIOR_FULL_PAGE_VISUAL_AUDIT;RULE_LEVEL_PAGE_SUBLOCATORS_PENDING;SOURCE_REACQUISITION_REQUIRED_TO_RECONFIRM",
+  "closed_rule_registry": {
+    "path": "neowave-corpus/ch12_closed_rule_registry_1_0.json",
+    "version": "1.0",
+    "sha256": "8f503bbba2ecba4d5ed73e81c30f9fb6ee0cf6044220a1128d77c9c4f23dfb93",
+    "rules": 40,
+    "sections": 8,
+    "locators": 10,
+    "applicability_predicates": 30,
+    "rule_ids_closed": true,
+    "unknown_or_duplicate_rule_ids": "BLOCK",
+    "caller_supplied_source_reference_authority": false,
+    "caller_supplied_not_applicable_authority": false,
+    "section_locator_only_rule_level_pages_not_attested": true,
+    "completion_evaluator": "NOT_IMPLEMENTED_MANDATORY_INCOMPLETE",
+    "complex_correction_locator": "UNRESOLVED",
+    "final_lock_permitted": false,
+    "certification_authority": "NONE"
+  }
+}

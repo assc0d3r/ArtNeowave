@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neowave.local/schemas/CH9_RULE_LEVEL_REPORT_1_0.schema.json",
+  "title": "NEOWAVE Chapter 9 Rule-Level Report",
+  "type": "object",
+  "required": [
+    "schema",
+    "report_status",
+    "evidence_attached",
+    "candidates",
+    "authority",
+    "no_synthetic_rule_rows"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH9_RULE_LEVEL_REPORT_1_0"
+    },
+    "report_status": {
+      "enum": [
+        "ATTACHED",
+        "NOT_ATTACHED"
+      ]
+    },
+    "evidence_attached": {
+      "type": "boolean"
+    },
+    "engine": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "diagnostic_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_contract_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "authorization_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_pdf_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_crosswalk_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expected_rule_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "reported_rule_row_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "missing_rule_row_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "duplicate_rule_row_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "rule_status_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "rule_class_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "input_index",
+          "rules",
+          "rule_row_completeness"
+        ],
+        "properties": {
+          "candidate_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "input_index": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "input_record_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "composite_candidate_identity_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "diagnostic_status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_contract_status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_contract_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "timeframe": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "immutable_cutoff": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "expected_rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "expected_rule_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "reported_rule_row_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "missing_rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "duplicate_rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "malformed_rule_rows": {
+            "type": "array"
+          },
+          "rules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "rule_row_completeness": {
+            "enum": [
+              "COMPLETE",
+              "INCOMPLETE_OR_NOT_ASSESSABLE"
+            ]
+          },
+          "unexpected_rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "final_lock_permitted",
+        "final_lock_grant_authority",
+        "final_lock_veto_authority",
+        "certification_authority",
+        "structural_mutation_allowed"
+      ],
+      "properties": {
+        "final_lock_permitted": {
+          "const": false
+        },
+        "final_lock_grant_authority": {
+          "const": false
+        },
+        "final_lock_veto_authority": {
+          "const": false
+        },
+        "certification_authority": {
+          "const": "NONE"
+        },
+        "structural_mutation_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": true
+    },
+    "no_synthetic_rule_rows": {
+      "const": true
+    },
+    "report_snapshot_policy": {
+      "type": "string"
+    },
+    "unexpected_rule_row_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "malformed_rule_row_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "malformed_candidate_count": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": true
+}

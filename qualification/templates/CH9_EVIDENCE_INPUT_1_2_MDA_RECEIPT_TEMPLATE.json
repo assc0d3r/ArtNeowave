@@ -1,0 +1,41 @@
+{
+  "schema": "CH6_INDEPENDENT_REPLAY_FIXTURE_V1",
+  "candidate": {
+    "candidate_id": null,
+    "timeframe": null,
+    "ch3_ch4_ch5_candidate_identity_sha256": null,
+    "chapter5_immutable_identity_sha256": null
+  },
+  "market_data_receipt": {
+    "key_id": null,
+    "payload": {
+      "ohlc_file": "ohlc.json",
+      "ohlc_file_sha256": null,
+      "ohlc_bars_sha256": null,
+      "mda_ledger_sha256": null,
+      "instrument": null,
+      "exchange": null,
+      "timeframe": null,
+      "cutoff": null,
+      "license_or_entitlement_id": null,
+      "retrieval_timestamp": null,
+      "source_endpoint_or_file_id": null
+    },
+    "signature_base64": null
+  },
+  "reference_label_receipt": {
+    "key_id": null,
+    "payload": {
+      "candidate_sha256": null,
+      "ch6_receipt_sha256": null,
+      "ohlc_file_sha256": null,
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "expected_rules": [],
+      "independent_of_evaluator": true,
+      "adjudication_status": "EXTERNAL_INDEPENDENT",
+      "adjudication_methodology": null
+    },
+    "signature_base64": null
+  },
+  "contract_schema": "CH9_EVIDENCE_INPUT_1_2"
+}

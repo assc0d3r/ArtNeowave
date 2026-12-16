@@ -1,0 +1,622 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 7,
+  "title": "Conclusions",
+  "page_range": "7-1..7-26",
+  "elements": {
+    "compaction_procedures": {
+      "principle": "Reduce completed Structure Series to base Structure",
+      "mapping": {
+        "5-3-5-3-5_trending_impulse": ":5",
+        "5-3-5_zigzag": ":3",
+        "3-3-5_flat": ":3",
+        "3-3-3-3-3_triangle": ":3",
+        "3-3-3-3-3_terminal_impulse": ":5",
+        "x_wave_immediately_before_compaction": ":3"
+      },
+      "figure": "Figures 7-1, 7-2",
+      "post_compaction": "Return to Chapter 3 and reassess the compacted base as a monowave; detect missing waves and reassess adjacent groups before resuming Chapter 4.",
+      "map_source": {
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "physical_pdf_page": 262,
+        "figure_pages": {
+          "physical_pdf_page": 263,
+          "figures": [
+            "7-1",
+            "7-2"
+          ],
+          "chapter_relative_page": "7-3",
+          "document_footer_folio": "000251"
+        },
+        "map_precedence": "X_WAVE_RULE_F_OVERRIDES_NAMED_SERIES_RULES_A_TO_E",
+        "entries": [
+          {
+            "item": "A",
+            "family": "Trending Impulse",
+            "structure_sequence": [
+              "5",
+              "3",
+              "5",
+              "3",
+              "5"
+            ],
+            "base_structure": ":5",
+            "rule_id": "CH7-COMP-MAP-A"
+          },
+          {
+            "item": "B",
+            "family": "Zigzag",
+            "structure_sequence": [
+              "5",
+              "3",
+              "5"
+            ],
+            "base_structure": ":3",
+            "rule_id": "CH7-COMP-MAP-B"
+          },
+          {
+            "item": "C",
+            "family": "Flat",
+            "structure_sequence": [
+              "3",
+              "3",
+              "5"
+            ],
+            "base_structure": ":3",
+            "rule_id": "CH7-COMP-MAP-C"
+          },
+          {
+            "item": "D",
+            "family": "Triangle",
+            "structure_sequence": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "base_structure": ":3",
+            "rule_id": "CH7-COMP-MAP-D"
+          },
+          {
+            "item": "E",
+            "family": "Terminal Impulse",
+            "structure_sequence": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "base_structure": ":5",
+            "rule_id": "CH7-COMP-MAP-E"
+          },
+          {
+            "item": "F",
+            "family": "Any pattern containing X-waves immediately before compaction",
+            "structure_sequence": null,
+            "base_structure": ":3",
+            "rule_id": "CH7-COMP-MAP-F",
+            "precedence": "OVERRIDES_A_TO_E"
+          }
+        ],
+        "execution_contract": "MAP_ONLY_AFTER_IDENTITY_BOUND_CH3_CH4_CH5_AND_APPLICABLE_CH6_PASS; DERIVE_FROM_ORDERED_CH4_STRUCTURE_LABELS; CLAIMED_BASE_MUST_MATCH; NO_STRUCTURAL_MUTATION",
+        "chapter_relative_page": "7-2",
+        "document_footer_folio": "000250"
+      }
+    },
+    "regrouping": "After compaction, use base Structure with Chapter 4 series matching to form larger patterns",
+    "integration": "Transfer shorter-term compacted structure to longer-term charts",
+    "progress_labels_revisited": "Progress labels serve only up to compaction; then base Structure (3 or 5) is primary",
+    "complexity_rule": {
+      "source": "Master Bible Chapter 7, chapter-relative pages 7-6 through 7-17; physical PDF pages 266-277; footer folios 000254-000265",
+      "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+      "level_0": "A single monowave with no verified subdivision is Level 0.",
+      "level_1": "A completed, rule-conforming simple polywave of 3 or 5 monowaves is automatically Level 1.",
+      "level_2": "A Multiwave is Level 2 when at least one same-degree Impulsive :5 segment contains a verified Level-1 Impulsive polywave.",
+      "recursive_formula": "For a completed pattern, derived complexity = automatic Level 1 + maximum complexity among its verified same-degree Impulsive segments. The maximum is used; child levels are never summed.",
+      "complex_multiwave": "Nested complexity does not accumulate additively; only the most complex applicable same-degree Impulsive segment contributes.",
+      "corrective_segments": "Verified subdivisions of corrective or connector segments remain in the evidence audit but do not increase the parent complexity value.",
+      "level_3_plus": "A Macrowave is Level 3 or higher. The minimum source-defined construction includes distinct verified Multiwave and Polywave structures; the same recursive maximum rule applies.",
+      "notation": "The number of underline marks equals the derived complexity level.",
+      "derivation_boundary": "A numeric level is emitted only from a recursively verified child-structure tree bound to sealed CH3 wave/pivot evidence, exact CH3-CH4-CH5 composite identities, CH5 construction evidence, and an exact applicable CH6 PASS receipt for each node. Caller-provided numeric complexity fields are ignored.",
+      "same_degree_guidance": "The source states that patterns at the same or an adjacent Complexity Level may generally be considered the same Degree. This is compatibility guidance only; complexity does not by itself assign or certify a Degree.",
+      "source_locator": {
+        "chapter_relative_pages": "7-6..7-17",
+        "physical_pdf_pages": [
+          266,
+          277
+        ],
+        "document_footer_folios": [
+          "000254",
+          "000265"
+        ],
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585"
+      }
+    },
+    "more_on_degree": {
+      "titles": [
+        "Sub-Micro*",
+        "Micro*",
+        "Sub-Minuette",
+        "Minuette",
+        "Minute",
+        "Minor",
+        "Intermediate",
+        "Primary",
+        "Cycle",
+        "Supercycle",
+        "Grand Supercycle"
+      ],
+      "note": "* additions by author",
+      "symbols": {
+        "Grand Supercycle": {
+          "abbreviation": "GSC",
+          "impulsive": "BOX(i)–BOX(v)",
+          "corrective": "BOX(a)–BOX(c)"
+        },
+        "Supercycle": {
+          "abbreviation": "SC",
+          "impulsive": "[1]–[5]",
+          "corrective": "[A]–[C]"
+        },
+        "Cycle": {
+          "abbreviation": "C",
+          "impulsive": "[I]–[V]",
+          "corrective": "[a]–[c]"
+        },
+        "Primary": {
+          "abbreviation": "P",
+          "impulsive": "CIRCLE(1)–CIRCLE(5)",
+          "corrective": "CIRCLE(A)–CIRCLE(C)"
+        },
+        "Intermediate": {
+          "abbreviation": "In",
+          "impulsive": "CIRCLE(i)–CIRCLE(v)",
+          "corrective": "CIRCLE(a)–CIRCLE(c)"
+        },
+        "Minor": {
+          "abbreviation": "Mnr.",
+          "impulsive": "(1)–(5)",
+          "corrective": "(A)–(C)"
+        },
+        "Minute": {
+          "abbreviation": "Mnt.",
+          "impulsive": "(i)–(v)",
+          "corrective": "(a)–(c)"
+        },
+        "Minuette": {
+          "abbreviation": "Mnut",
+          "impulsive": "1–5",
+          "corrective": "A–C"
+        },
+        "Sub-Minuette": {
+          "abbreviation": "SM",
+          "impulsive": "i–v",
+          "corrective": "a–c"
+        },
+        "Micro": {
+          "abbreviation": "Mc",
+          "impulsive": ".1–.5",
+          "corrective": ".A–.C"
+        },
+        "Sub-Micro": {
+          "abbreviation": "SMc",
+          "impulsive": ".i–.v",
+          "corrective": ".a–.c"
+        }
+      },
+      "figure": "Figure 7-8",
+      "source": {
+        "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+        "chapter_relative_page": "7-22",
+        "physical_pdf_page": 282,
+        "document_footer_folio": "000270",
+        "content": "Figure 7-8 symbol table",
+        "visual_review": "FULL_PAGE_IMAGE_READ"
+      },
+      "degree_title_policy": {
+        "assignment": "A specific move's Degree Title is selected by the analyst as the chart/frame-of-reference; not inferable from timeframe or complexity alone.",
+        "initial_suggestion": "Sub-Minuette may be assigned to monowaves on the smallest chart as an initial frame; this is a suggestion, not a mandate.",
+        "meaning": "Degree Symbol simultaneously represents Progress Label position and Degree Title; title relatively describes price/time parameters and intricacy relative to one larger and one smaller Degree.",
+        "subdivision": "As the time element expands, a previously titled pattern may represent increased complexity; subdivided segments receive lower Degree Titles and corresponding Symbols."
+      },
+      "same_degree_review": {
+        "source_pages": {
+          "chapter_relative": [
+            "7-22",
+            "7-23"
+          ],
+          "physical_pdf": [
+            282,
+            283
+          ],
+          "document_footer_folios": [
+            "000270",
+            "000271"
+          ],
+          "chapter4_similarity_cross_reference": {
+            "chapter_relative": "4-3..4-4",
+            "physical_pdf": [
+              174,
+              175
+            ],
+            "document_footer_folios": [
+              "000162",
+              "000163"
+            ],
+            "mapping_status": "CONFIRMED_CORRECT"
+          },
+          "footer_folios": [
+            "000270",
+            "000271"
+          ],
+          "coordinate_basis": "BODY_PAGE; PHYSICAL_1_BASED; FOOTER_6_DIGIT"
+        },
+        "combinability": "Two or more patterns must be the same Degree to be combinable.",
+        "assembled_pattern": "When an Elliott pattern is assembled, each segment is automatically implied to be the same Degree, but not necessarily the same Complexity.",
+        "price_time": "Every adjacent pair must have some similarity in price OR time under Chapter 4 Similarity and Balance; ideally both are represented. If neither is within the relational range, the pair is almost surely not the same Degree, not mathematically impossible.",
+        "complexity": "Same or adjacent recursively verified Complexity Levels; rare source exception may apply between center portion of a Triple Combination Correction and one or both surrounding X-waves.",
+        "similarity_threshold": "Per Chapter 4: smaller/larger price span >= 1/3 OR shorter/longer elapsed time >= 1/3 for each adjacent pair.",
+        "compaction_increment": "Each compacted pattern is one Degree Title rung above the highest Degree Title used before compaction; applies on every compaction.",
+        "degree_assignment_from_complexity": false,
+        "compaction_increment_source": {
+          "chapter_relative": "7-23",
+          "physical_pdf": 283,
+          "document_footer_folio": "000271",
+          "chapter_relative_page": "7-23",
+          "footer_folio": "000271",
+          "status": "VERIFIED"
+        }
+      },
+      "titles_smallest_to_largest": [
+        "Sub-Micro*",
+        "Micro*",
+        "Sub-Minuette",
+        "Minuette",
+        "Minute",
+        "Minor",
+        "Intermediate",
+        "Primary",
+        "Cycle",
+        "Supercycle",
+        "Grand Supercycle"
+      ],
+      "titles_largest_to_smallest": [
+        "Grand Supercycle",
+        "Supercycle",
+        "Cycle",
+        "Primary",
+        "Intermediate",
+        "Minor",
+        "Minute",
+        "Minuette",
+        "Sub-Minuette",
+        "Micro*",
+        "Sub-Micro*"
+      ],
+      "title_hierarchy_figure_source_order_smallest_to_largest": [
+        "Sub-Micro*",
+        "Micro*",
+        "Sub-Minuette",
+        "Minuette",
+        "Minute",
+        "Minor",
+        "Intermediate",
+        "Primary",
+        "Cycle",
+        "Supercycle",
+        "Grand Supercycle"
+      ],
+      "symbol_figure_source_order_largest_to_smallest": [
+        "Grand Supercycle",
+        "Supercycle",
+        "Cycle",
+        "Primary",
+        "Intermediate",
+        "Minor",
+        "Minute",
+        "Minuette",
+        "Sub-Minuette",
+        "Micro*",
+        "Sub-Micro*"
+      ],
+      "symbol_registry_semantics": {
+        "title_rank_direction": "SMALLEST_TO_LARGEST; RANK_0_SUB_MICRO; RANK_10_GRAND_SUPERCYCLE",
+        "figure_7_8_display_order": "LARGEST_TO_SMALLEST; REVERSED_FROM_TITLE_PYRAMID_ORDER",
+        "wrappers": "BOX_AND_CIRCLE_ARE_SEMANTIC_ENCASEMENT_DESCRIPTORS; SQUARE_BRACKETS_AND_PARENTHESES_ARE_LITERAL",
+        "not_a_degree_inference": "SYMBOL_REGISTRY_VALIDATES_AN_ANALYST_SELECTED_TITLE_AND_PROGRESS_POSITION; IT_DOES_NOT_INFER_DEGREE_FROM_TIMEFRAME_OR_COMPLEXITY"
+      },
+      "source_pages": {
+        "more_on_degree_and_titling": {
+          "chapter_relative_pages": "7-18..7-19",
+          "physical_pdf_pages": [
+            278,
+            279
+          ],
+          "document_footer_folios": [
+            "000266",
+            "000267"
+          ]
+        },
+        "degree_title_hierarchy": {
+          "chapter_relative_page": "7-20",
+          "physical_pdf_page": 280,
+          "document_footer_folio": "000268",
+          "visual_review": "FULL_PAGE_IMAGE_READ"
+        },
+        "degree_symbolizing_explanation": {
+          "chapter_relative_page": "7-21",
+          "physical_pdf_page": 281,
+          "document_footer_folio": "000269",
+          "visual_review": "FULL_PAGE_IMAGE_READ"
+        },
+        "figure_7_8_symbol_table": {
+          "chapter_relative_page": "7-22",
+          "physical_pdf_page": 282,
+          "document_footer_folio": "000270",
+          "visual_review": "FULL_PAGE_IMAGE_READ"
+        },
+        "same_degree_review": {
+          "chapter_relative_pages": "7-22..7-23",
+          "physical_pdf_pages": [
+            282,
+            283
+          ],
+          "document_footer_folios": [
+            "000270",
+            "000271"
+          ],
+          "visual_review": "FULL_PAGE_IMAGE_READ"
+        },
+        "compaction_degree_increment": {
+          "chapter_relative_page": "7-23",
+          "physical_pdf_page": 283,
+          "document_footer_folio": "000271",
+          "visual_review": "FULL_PAGE_IMAGE_READ"
+        }
+      }
+    },
+    "flow_chart": "Neely Method of Elliott Wave Analysis — flowchart introduction on chapter-relative page 7-25 / physical PDF page 285 / footer 000273; diagram on chapter-relative page 7-26 / physical PDF page 286 / footer 000274"
+  },
+  "verification_items": [
+    "ch07-compaction-mapping",
+    "ch07-degree-symbol-table",
+    "ch07-complexity-underline-convention"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "PINNED_PRIMARY_PDF",
+  "physical_pdf_pages": [
+    261,
+    286
+  ],
+  "verification_source": "PRIMARY_PDF_SOURCE_MAP_REVIEWED; IMPLEMENTATION_AND_TEST_STATUS_TRACKED_SEPARATELY",
+  "chapter7_runtime_contract": {
+    "authority": "STRUCTURAL_EVIDENCE_ONLY_NON_GATING",
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false,
+    "candidate_identity_binding": "EXACT_CH3_CH4_CH5_COMPOSITE_SHA256_AND_CH5_IMMUTABLE_IDENTITY_SHA256",
+    "applicable_ch6_evidence": "REQUIRED_CONTENT_BOUND_RECEIPT_FROM_EXACT_CH6_CANDIDATE_ROW_AND_INPUT_INDEX",
+    "candidate_id_only_binding": false,
+    "ambiguity": "PRESERVE_UNBOUND_NO_SELECTION_NO_DEDUPE",
+    "provider_authentication": "NOT_PERFORMED",
+    "degree_title_symbol_registry": {
+      "source": "TITLE_HIERARCHY_CHAPTER_RELATIVE_7_20_PHYSICAL_280; SYMBOLIZING_EXPLANATION_7_21_PHYSICAL_281; FIGURE_7_8_SYMBOL_TABLE_7_22_PHYSICAL_282; SAME_DEGREE_REVIEW_7_22_TO_7_23_PHYSICAL_282_TO_283; COMPACTION_INCREMENT_7_23_PHYSICAL_283",
+      "titles": "ALL_11_SOURCE_TITLES_ORDERED_SMALLEST_TO_LARGEST; SUB_MICRO_AND_MICRO_MARKED_AUTHOR_ADDITIONS",
+      "symbols": "EXACT_IMPULSIVE_AND_CORRECTIVE_FIGURE_7_8_TOKEN_FAMILIES; MINOR_VS_MINUTE_AND_CYCLE_VS_SUPERCYCLE_DISTINCT; CIRCLE_AND_BOX_GLYPHS_USE_EXPLICIT_DESCRIPTORS",
+      "assignment": "ANALYST_SELECTED_FRAME_OF_REFERENCE; SUB_MINUETTE_FOR_SMALLEST_CHART_MONOWAVES_IS_A_SUGGESTION_ONLY; NO_TIMEFRAME_OR_COMPLEXITY_INFERENCE",
+      "same_degree": "ASSEMBLED_PATTERN_SEGMENTS_IMPLIED_SAME_DEGREE_NOT_SAME_COMPLEXITY; EXACT_SOURCE_BOUND_TITLE; EVERY_ADJACENT_PAIR_PRICE_OR_TIME_SIMILARITY_GE_1_3; SAME_OR_ADJACENT_RECURSIVE_COMPLEXITY; TRIPLE_CENTER_VS_ONE_OR_BOTH_SURROUNDING_X_WAVES_RARE_EXCEPTION",
+      "compaction": "EACH_COMPACTION_DEGREE_TITLE_ONE_RUNG_ABOVE_HIGHEST_PRE_COMPACTION_TITLE; NO_HIGHER_TITLE_FABRICATED_ABOVE_GRAND_SUPERCYCLE",
+      "authority": "CH7_NON_GATING_NON_CERTIFYING",
+      "schema": "NEOWAVE_CH7_DEGREE_TITLE_SYMBOL_REGISTRY_V3",
+      "title_hierarchy_order": "SMALLEST_TO_LARGEST",
+      "symbol_figure_order": "LARGEST_TO_SMALLEST",
+      "title_count": 11,
+      "symbol_sequence_count": 22,
+      "same_degree_position_contract": "5_SEGMENT_IMPULSIVE_EXACT_1_TO_5; 3_SEGMENT_CORRECTIVE_EXACT_A_TO_C; OTHER_ARITY_AND_PROGRESS_TYPE_COMBINATIONS_UNTESTABLE_UNLESS_ENUMERATED_BY_FIGURE_7_8",
+      "similarity_contract": "EVERY_ADJACENT_PAIR_PRICE_SMALLER_OVER_LARGER_GE_1_3_OR_TIME_SHORTER_OVER_LONGER_GE_1_3",
+      "complexity_contract": "SAME_OR_ADJACENT_RECURSIVELY_VERIFIED_COMPLEXITY; COMPLEXITY_NEVER_ASSIGNES_TITLE",
+      "evidence_contract": "CONTENT_BOUND_ANALYST_ASSIGNMENT_REF; EXACT_CH3_LEDGER_HASH; EXACT_CH4_ORDERED_WAVE_IDS_AND_LABELS; RECOMPUTED_CH3_ENDPOINTS; RECURSIVE_COMPLEXITY_AUDIT"
+    }
+  },
+  "source_to_test_matrix": "neowave-corpus/ch07_degree_title_symbol_source_to_test.csv",
+  "compaction_map_implementation": {
+    "engine": "CH7-CONCLUSIONS-1.3-SOURCE-EXACT-COMPACTION-MAP-IDENTITY-BOUND-NON-GATING",
+    "map_engine": "CH7-COMPACTION-MAP-1.0-SOURCE-EXACT-A-TO-F",
+    "source_item_count": 6,
+    "ordered_ch4_labels_recomputed_identity_required": true,
+    "applicable_ch6_pass_receipt_required": true,
+    "x_wave_rule_f_precedence": "OVERRIDES_A_TO_E",
+    "claimed_base_must_equal_map": true,
+    "mutation": false,
+    "canonical_selection": "NONE",
+    "final_lock_grant_authority": false,
+    "final_lock_veto_authority": false
+  },
+  "source_page_map": {
+    "schema": "NEOWAVE_CH7_SOURCE_PAGE_MAP_V1",
+    "source_pdf_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "physical_pdf_pages": [
+      261,
+      286
+    ],
+    "chapter_relative_pages": "7-1..7-26",
+    "document_footer_folios": [
+      "000249",
+      "000274"
+    ],
+    "coordinate_definitions": {
+      "physical_pdf_page": "1-based page index in the exact pinned PDF.",
+      "chapter_relative_page": "For Chapter 7, the chapter body label is the one-based physical PDF page minus 260. Other chapters use their independently verified body-start coordinates; this is not a universal offset.",
+      "document_footer_folio": "Visible six-digit footer folio. In the Chapter 7 physical range, document_footer_folio = physical_pdf_page minus 12; other ranges are verified separately."
+    },
+    "sections": [
+      {
+        "section": "chapter_opening",
+        "chapter_relative_pages": "7-1",
+        "physical_pdf_pages": [
+          261
+        ],
+        "document_footer_folios": [
+          "000249"
+        ]
+      },
+      {
+        "section": "compaction_map_A_to_F",
+        "chapter_relative_pages": "7-2",
+        "physical_pdf_pages": [
+          262
+        ],
+        "document_footer_folios": [
+          "000250"
+        ]
+      },
+      {
+        "section": "compaction_illustrations_Figures_7_1_and_7_2",
+        "chapter_relative_pages": "7-3",
+        "physical_pdf_pages": [
+          263
+        ],
+        "document_footer_folios": [
+          "000251"
+        ]
+      },
+      {
+        "section": "post_compaction_reassessment_and_regrouping",
+        "chapter_relative_pages": "7-4",
+        "physical_pdf_pages": [
+          264
+        ],
+        "document_footer_folios": [
+          "000252"
+        ]
+      },
+      {
+        "section": "integration_and_progress_labels_revisited",
+        "chapter_relative_pages": "7-5",
+        "physical_pdf_pages": [
+          265
+        ],
+        "document_footer_folios": [
+          "000253"
+        ]
+      },
+      {
+        "section": "complexity_rule_and_figures",
+        "chapter_relative_pages": "7-6..7-17",
+        "physical_pdf_pages": [
+          266,
+          277
+        ],
+        "document_footer_folios": [
+          "000254",
+          "000265"
+        ]
+      },
+      {
+        "section": "more_on_degree_and_degree_titling",
+        "chapter_relative_pages": "7-18..7-19",
+        "physical_pdf_pages": [
+          278,
+          279
+        ],
+        "document_footer_folios": [
+          "000266",
+          "000267"
+        ]
+      },
+      {
+        "section": "degree_title_hierarchy_figure",
+        "chapter_relative_pages": "7-20",
+        "physical_pdf_pages": [
+          280
+        ],
+        "document_footer_folios": [
+          "000268"
+        ]
+      },
+      {
+        "section": "degree_symbolizing_explanation",
+        "chapter_relative_pages": "7-21",
+        "physical_pdf_pages": [
+          281
+        ],
+        "document_footer_folios": [
+          "000269"
+        ]
+      },
+      {
+        "section": "Figure_7_8_degree_symbol_table_and_review_start",
+        "chapter_relative_pages": "7-22",
+        "physical_pdf_pages": [
+          282
+        ],
+        "document_footer_folios": [
+          "000270"
+        ]
+      },
+      {
+        "section": "same_degree_review_and_compaction_degree_increment",
+        "chapter_relative_pages": "7-22..7-23",
+        "physical_pdf_pages": [
+          282,
+          283
+        ],
+        "document_footer_folios": [
+          "000270",
+          "000271"
+        ]
+      },
+      {
+        "section": "what_is_a_wave_revisited",
+        "chapter_relative_pages": "7-24",
+        "physical_pdf_pages": [
+          284
+        ],
+        "document_footer_folios": [
+          "000272"
+        ]
+      },
+      {
+        "section": "flowchart_introduction",
+        "chapter_relative_pages": "7-25",
+        "physical_pdf_pages": [
+          285
+        ],
+        "document_footer_folios": [
+          "000273"
+        ]
+      },
+      {
+        "section": "flowchart_diagram",
+        "chapter_relative_pages": "7-26",
+        "physical_pdf_pages": [
+          286
+        ],
+        "document_footer_folios": [
+          "000274"
+        ]
+      }
+    ],
+    "interior_cross_reference_discrepancies": [
+      {
+        "origin": "Chapter 5, physical PDF page 242, visible footer 000230",
+        "quoted_locator": "More on Degree on page 7-11 of Chapter 7",
+        "verified_body_locator": "Chapter-relative 7-18; physical PDF page 278; footer 000266",
+        "status": "SOURCE_CROSS_REFERENCE_MISMATCH_RECORDED_NOT_SILENTLY_REPAIRED",
+        "note": "Keep the original cited locator as evidence of the source mismatch; use the verified Chapter 7 body locator for implementation."
+      }
+    ],
+    "toc_locator_policy": "Interior cross-references and contents/index references are preserved as cited; they do not override direct chapter-body page mapping."
+  },
+  "source_page_inventory": "neowave-corpus/ch07_source_page_inventory_3_3_92.csv",
+  "page_review_scope": {
+    "pages_rendered": 26,
+    "full_page_image_read_pages": 15,
+    "contact_sheet_spot_check_pages": 11,
+    "full_diagram_semantic_attestation": "NOT_CLAIMED",
+    "human_verified_corpus": false
+  }
+}

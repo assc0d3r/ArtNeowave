@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neowave:schemas:CH2_RAW_OHLC_DATASET_1_0",
+  "type": "object",
+  "required": [
+    "schema",
+    "source_id",
+    "source_timeframe",
+    "target_timeframe",
+    "instrument",
+    "source_reference",
+    "source_manifest",
+    "input_row_count",
+    "rows",
+    "raw_dataset_sha256",
+    "provider_authenticated",
+    "authority",
+    "instrument_provenance",
+    "instrument_provenance_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "CH2_RAW_OHLC_DATASET_1_0"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_timeframe": {
+      "type": "string"
+    },
+    "target_timeframe": {
+      "enum": [
+        "15M",
+        "1H",
+        "3H",
+        "1D",
+        "1W",
+        "1M"
+      ]
+    },
+    "instrument": {
+      "type": "object"
+    },
+    "source_reference": {
+      "type": "string"
+    },
+    "source_manifest": {
+      "$ref": "urn:neowave:schemas:CH2_SOURCE_MANIFEST_1_0"
+    },
+    "input_row_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_timeframe",
+          "source_index",
+          "source_frame_index",
+          "source_row_id",
+          "timestamp_utc",
+          "bar_end_utc",
+          "open",
+          "high",
+          "low",
+          "close",
+          "country",
+          "unit_id",
+          "is_partial",
+          "original_row",
+          "disposition",
+          "row_sha256"
+        ],
+        "properties": {
+          "source_timeframe": {
+            "type": "string"
+          },
+          "source_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source_frame_index": {},
+          "source_row_id": {
+            "type": "string"
+          },
+          "timestamp_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "bar_start_utc": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "bar_end_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "open": {
+            "type": "number"
+          },
+          "high": {
+            "type": "number"
+          },
+          "low": {
+            "type": "number"
+          },
+          "close": {
+            "type": "number"
+          },
+          "volume": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "country": {
+            "type": "string"
+          },
+          "session_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unit_id": {
+            "type": "string"
+          },
+          "is_partial": {
+            "type": "boolean"
+          },
+          "original_row": {
+            "type": "object"
+          },
+          "subperiod_index": {
+            "type": "integer"
+          },
+          "subperiod_start_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "subperiod_end_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "high_observed_at_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "low_observed_at_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "observed_price": {
+            "type": "number"
+          },
+          "observed_at_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "disposition": {
+            "enum": [
+              "ELIGIBLE",
+              "EXCLUDED_AFTER_CUTOFF",
+              "EXCLUDED_PARTIAL_BAR"
+            ]
+          },
+          "row_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "contract_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contract_expiry": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "raw_dataset_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provider_authenticated": {
+      "const": false
+    },
+    "authority": {
+      "const": "CONTENT_BOUND_ONLY_NOT_PROVIDER_AUTHENTICATED"
+    },
+    "instrument_provenance": {
+      "$ref": "urn:neowave:schemas:NEOWAVE_INSTRUMENT_PROVENANCE_1_0"
+    },
+    "instrument_provenance_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false
+}

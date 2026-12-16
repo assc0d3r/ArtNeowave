@@ -1,0 +1,147 @@
+{
+  "source_url": "",
+  "extraction_status": "PRIMARY_PDF_TEXT_LAYER_REVIEWED; ALL_7_PAGES_VISUALLY_SCANNED; FIGURES_6_1_TO_6_3_VISUALLY_REVIEWED; SOURCE_TO_CODE_AND_NAMED_TEST_MATRIX_COMPLETE; NONNUMERIC_CLAUSES_RETAINED_CONTEXTUAL",
+  "chapter": 6,
+  "title": "Post-Constructive Rules of Logic",
+  "page_range": "6-1..6-7",
+  "elements": {
+    "impulse_confirmation": {
+      "stage_1": {
+        "requirement": "Post-impulse market action must break 2-4 trendline in time equal to or less than that consumed by wave-5",
+        "failure_interpretation": "Wave-5 is developing into a Terminal, wave-4 is not complete, or interpretation is wrong"
+      },
+      "stage_2": {
+        "requirement": "After a completed Impulse, measure the appropriate retracement condition for its extension type from the source-bound OHLC path.",
+        "first_wave_extension": "Must return to exact wave-4 termination; wave-2 zone is usually expected when wave-1 or wave-5 is the extension at the next larger Impulse degree; wave-3 position may not be able to return to wave-2 zone.",
+        "first_wave_beyond_wave2": "If price moves beyond wave-2 termination, the entire Impulse may have completed an even larger Impulse or Correction; retain both alternatives.",
+        "third_wave_extension": "Must return to wave-4 internal price zone, usually near wave-4 termination; no numeric near-termination tolerance is specified.",
+        "third_wave_whole_pattern_retracement": "A retracement strictly greater than 61.8% of the entire 0-to-5 pattern implies the third-extension Impulse also completed a higher-degree Impulse.",
+        "fifth_wave_extension": "Following correction must retrace at least 61.8% of wave-5, but not all of wave-5 if the trend is to remain.",
+        "fifth_wave_full_retracement_alternatives": [
+          "The fifth extension was part of a larger Impulse which was also a fifth extension",
+          "The fifth extension was the C-wave of a Flat or Zigzag"
+        ],
+        "fifth_wave_failure": "Wave-5 shorter than wave-4; following move should completely retrace the entire Impulse, with no new trend extreme before that retracement."
+      }
+    },
+    "correction_confirmation": {
+      "flats_and_zigzags": {
+        "wave_b_shorter": "Break 0-B trendline in time ≤ wave-c formation; then wave-c retraced in ≤ time of its formation",
+        "wave_b_longer": "Stage 1: c retraced in ≤ formation time; Stage 2: 0-B broken in ≤ c formation time"
+      },
+      "triangles": {
+        "contracting_stage_1": "Break B-D trendline in time ≤ wave-e formation",
+        "contracting_stage_2": {
+          "requirement": "Post-E thrust must exceed the highest or lowest price achieved during the Triangle and terminate in less than 50% of the Triangle duration measured from the end of wave-E.",
+          "non_limiting_exception": "Non-Limiting Triangles are exempt from the 50% timing rule only; the thrust price-extreme requirement remains."
+        },
+        "expanding": "Post-E behaviour confirms via non-confirmation: either E is not fully retraced, or a complete E retracement takes longer than E took to form.",
+        "neutral": {
+          "requirement": "Retain Neutral Triangle as a distinct candidate subtype. Chapter 6 contracting and expanding confirmation procedures must not be applied by substitution.",
+          "status": "UNTESTABLE_OR_PENDING_FOR_CH6_CONFIRMATION",
+          "fallback_to_contracting_or_expanding": false
+        }
+      },
+      "general": {
+        "stages": 2,
+        "one_stage_only": "A one-stage result is a warning and does not establish full confirmation.",
+        "complex_correction": "Confirm the exact Standard Correction terminating the Complex Correction; do not use a parent-level Boolean."
+      }
+    },
+    "running_correction_implication": {
+      "requirement": "Following move must be very explosive and achieve a price distance equal to or greater than 161.8% of the immediately preceding wave or wave group.",
+      "qualitative_component": "The source supplies no numerical velocity threshold for very explosive; retain as a separate qualitative review/UNTESTABLE condition until adjudicated."
+    },
+    "alternative_preservation": {
+      "policy": "Preserve every CH3/CH4/CH5 structural candidate branch in source input order. No de-duplication, ranking, canonical selection, or structural mutation at Chapter 6.",
+      "impulse_alternatives": [
+        "STANDARD_IMPULSE",
+        "TERMINAL_IMPULSE"
+      ],
+      "triangle_alternatives": [
+        "CONTRACTING_TRIANGLE",
+        "EXPANDING_TRIANGLE",
+        "NEUTRAL_TRIANGLE",
+        "UNRESOLVED_TRIANGLE_SUBTYPE"
+      ],
+      "correction_alternatives": [
+        "FLAT",
+        "ZIGZAG",
+        "COMPLEX_CORRECTION_TERMINAL_STANDARD_CHILD_ALTERNATIVES",
+        "B_SHORTER_THAN_A",
+        "B_LONGER_THAN_A",
+        "B_EQUALS_A_UNRESOLVED"
+      ],
+      "explicit_alternative_set_id_only": true,
+      "candidate_id_collision": "Retain both branch rows and block identity reconciliation; never rewrite or discard a colliding ID.",
+      "nested_terminal_standard_children": "Evaluate every exact CH4-listed terminal Standard child independently. Multiple children remain CONTEXTUAL/UNTESTABLE until source authority resolves the alternative; no passing child is selected.",
+      "canonical_selection": "NONE",
+      "structural_mutation_allowed": false
+    }
+  },
+  "ocr_gaps": [
+    "The source authority remains the pinned primary PDF text and rendered pages; page hashes are recorded for repeatability.",
+    "All seven Chapter 6 pages and Figures 6-1, 6-2, and 6-3 were visually inspected. Later QOW clarifications remain separately versioned and are not silently merged into the 1990 chapter.",
+    "Qualitative terms such as very explosive, very large B-wave, near wave-4 termination, and general pattern strength are not assigned unsourced numeric thresholds."
+  ],
+  "verification_items": [
+    "ch06-correction-alternative-branch-preservation",
+    "ch06-expanding-confirm-non-confirm",
+    "ch06-fullstack-exact-child-alternative-lineage",
+    "ch06-neutral-triangle-no-subtype-collapse",
+    "ch06-stage1-timing-rule",
+    "ch06-standard-vs-terminal-impulse-alternative-preservation",
+    "ch06-terminal-standard-alternative-preservation"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    253,
+    259
+  ],
+  "verification_source": "PINNED_PRIMARY_PDF_SHA256_MATCH; PHYSICAL_PAGES_253_259_PAGE_TEXT_AND_LAYOUT_REVIEWED; FIGURES_6_1_TO_6_3_VISUALLY_REVIEWED",
+  "source_interpretations": {
+    "policy": "Later QOW interpretations are separate from the literal 1990 Chapter 6 source and cannot silently rewrite it.",
+    "qow_924": "Terminal wave-3 line-break exception; see separate QOW authority registry.",
+    "qow_1544": "Terminal fifth-wave subdivision exception; see separate QOW authority registry."
+  },
+  "pdf_footer_pages": [
+    241,
+    247
+  ],
+  "page_inventory": "neowave-corpus/ch06_source_page_inventory_3_3_85.csv",
+  "source_to_test_matrix": "neowave-corpus/ch06_source_to_test_matrix_3_3_85.csv",
+  "source_parity_status": "CH6_SOURCE_CLAUSE_PARITY_COMPLETE_WITH_EXPLICIT_CONTEXTUAL_AND_EXTERNAL_EVIDENCE_HOLDS",
+  "source_review": {
+    "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+    "page_count": 7,
+    "page_text_reviewed_count": 7,
+    "page_visual_scan_count": 7,
+    "figure_ids": [
+      "Figure 6-1",
+      "Figure 6-2",
+      "Figure 6-3"
+    ],
+    "figure_visual_review": "VERIFIED_ALL_THREE_FIGURES; FIGURE_6_2_SPANS_PHYSICAL_PAGES_256_257",
+    "obligation_count": 44,
+    "automated_test_rows": 40,
+    "qualitative_or_contextual_rows": 4,
+    "human_reviewed_physical_pages": [
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+    ]
+  },
+  "engine_version": "CH6-PCL-2.0-EXHAUSTIVE-SOURCE-PARITY-CLOSURE",
+  "authority": {
+    "final_lock_permitted": false,
+    "certification_authority": "NONE",
+    "canonical_selection": "NONE",
+    "structural_mutation_allowed": false
+  }
+}

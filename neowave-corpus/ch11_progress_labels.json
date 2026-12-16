@@ -1,0 +1,91 @@
+{
+  "source_url": "",
+  "extraction_status": "OCR_DERIVED_FROM_SCAN",
+  "chapter": 11,
+  "title": "Advanced Progress Label Application",
+  "page_range": "11-1..11-51",
+  "elements": {
+    "impulse_patterns": {
+      "impulsions_only": "Never in waves 2, 4, b, d, e, or x",
+      "trending": {
+        "wave_1_extended": {
+          "wave_2_retracement": "≤ 38.2%",
+          "wave_5": "Shortest of three thrust waves",
+          "subdivided": "Wave-1 or wave-3 subdivided"
+        },
+        "wave_1_nonextended": {
+          "wave_2_retracement": "Up to 99% of wave-1",
+          "wave_3": "Longer than wave-1"
+        },
+        "wave_2": {
+          "if_wave_1_longest": "wave-2 ≤ ~38.2%",
+          "if_wave_1_not_longest": "wave-2 up to 99%",
+          "if_wave_1_polywave": "wave-2 must subdivide"
+        },
+        "wave_3_extended": {
+          "note": "Most likely to extend"
+        },
+        "wave_3_nonextended": {
+          "relationship": "Either wave-1 or wave-5 shorter than wave-3"
+        },
+        "wave_4": {
+          "if_5th_extends": "Wave-4 most complex, more time, retraces 50-61.8% of wave-3",
+          "if_1st_extends": "Wave-4 simpler than wave-2",
+          "if_5th_fails": "Wave-4 most complex, retraces >38.2% of wave-3"
+        },
+        "wave_5_extended": {
+          "length": "At least equal to (0-3) distance added to wave-4",
+          "maximum": "Not exceed 261.8% of (0-3) added to wave-3"
+        },
+        "wave_5_nonextended": "Retraced close to 100% or more by next Corrective",
+        "5th_failure": {
+          "conditions": [
+            "Impulse containing 5th Failure is itself 5th of larger Impulse",
+            "Impulse containing Failure is c-wave of larger Degree",
+            "Rare: larger 3rd wave experiences smaller 5th failure"
+          ]
+        }
+      },
+      "terminal": {
+        "wave_1_extended": "Most common setup; wave-2 ≤61.8%; wave-3 not much >61.8% of wave-1",
+        "wave_1_nonextended": "Wave-2 up to 99% of wave-1; Terminal likely c-wave of Correction",
+        "wave_3_extended": "Rare; wave-3 cannot be much longer than wave-1",
+        "wave_5_extended": "Only in 5th of larger Impulse where 5th extended; or c-wave of Correction"
+      }
+    },
+    "corrective_patterns": {
+      "flats": {
+        "B_failure": "Occurs in waves 2, 4, a, b, 5 of Terminal",
+        "C_failure": "b-wave larger; c-wave shorter than b",
+        "Common": "Typical Flat; a-wave corrects to 61.8%",
+        "Double_failure": "b-wave <81% of a; c-wave does not retrace all of b",
+        "Elongated": "c-wave 138.2%+ of b; occurs only in Triangles",
+        "Irregular": "b >138.2% of a",
+        "Irregular_failure": "b >138.2% of a; c retraces all of b",
+        "Running": "b largest; a and c tend to equality"
+      },
+      "zigzags": {
+        "wave_a": "Impulse structure; b retraces <61.8%",
+        "wave_b": "Corrective; must not be Running unless in Triangle",
+        "wave_c": "61.8-161.8% of a unless in Triangle of 1-2 higher Degrees"
+      },
+      "triangles": {
+        "limiting": "Book 5-24 for construction",
+        "non_limiting": "Book 11-27 for construction"
+      }
+    }
+  },
+  "verification_items": [
+    "ch11-impulse-progress-label-rules",
+    "ch11-wave2-rules-per-extension",
+    "ch11-corrective-patterns-flat-subtypes"
+  ],
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_locator_type": "USER_UPLOADED_PDF",
+  "physical_pdf_pages": [
+    372,
+    422
+  ],
+  "verification_source": "PRIMARY_PDF_PENDING_RULE_ATTESTATION"
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "CH3-STRUCTURE-LISTS-V2",
+  "authority": "MASTER_BIBLE_NEELY_1990_V2",
+  "source_sha256": "2324521ae6938a2a90489c44b03f1a33ad40f0c0bd1041d8fe1787437c5c4585",
+  "source_file": "mastering-elliott-wave-present-glenn-neely-pdf-free.pdf",
+  "status": "SOURCE_TRANSCRIBED_PENDING_INDIVIDUAL_RULE_ATTESTATION",
+  "probability_tiers": {
+    "P": "primary",
+    "L": "lower probability",
+    "R": "rare/extremely unlikely"
+  },
+  "rule_lists": {
+    "1": [
+      {
+        "label": ":5",
+        "tier": "P"
+      },
+      {
+        "label": ":c3",
+        "tier": "L"
+      },
+      {
+        "label": "x:c3",
+        "tier": "L"
+      },
+      {
+        "label": ":sL3",
+        "tier": "R"
+      },
+      {
+        "label": ":s5",
+        "tier": "R"
+      }
+    ],
+    "2": [
+      {
+        "label": ":5",
+        "tier": "P"
+      },
+      {
+        "label": ":sL3",
+        "tier": "L"
+      },
+      {
+        "label": ":c3",
+        "tier": "R"
+      },
+      {
+        "label": ":s5",
+        "tier": "R"
+      }
+    ],
+    "3": [
+      {
+        "label": ":F3",
+        "tier": "P"
+      },
+      {
+        "label": ":c3",
+        "tier": "P"
+      },
+      {
+        "label": ":s5",
+        "tier": "P"
+      },
+      {
+        "label": ":5",
+        "tier": "P"
+      },
+      {
+        "label": ":sL3",
+        "tier": "L"
+      },
+      {
+        "label": ":L5",
+        "tier": "R"
+      }
+    ],
+    "4": {
+      "a": [
+        {
+          "label": ":F3",
+          "tier": "P"
+        },
+        {
+          "label": ":c3",
+          "tier": "P"
+        },
+        {
+          "label": ":s5",
+          "tier": "P"
+        },
+        {
+          "label": ":sL3",
+          "tier": "R"
+        }
+      ],
+      "b": [
+        {
+          "label": ":F3",
+          "tier": "P"
+        },
+        {
+          "label": ":c3",
+          "tier": "P"
+        },
+        {
+          "label": ":s5",
+          "tier": "P"
+        },
+        {
+          "label": ":sL3",
+          "tier": "L"
+        },
+        {
+          "label": "x:c3",
+          "tier": "L"
+        },
+        {
+          "label": ":L5",
+          "tier": "R"
+        }
+      ],
+      "c": [
+        {
+          "label": ":c3",
+          "tier": "P"
+        },
+        {
+          "label": ":F3",
+          "tier": "L"
+        },
+        {
+          "label": "x:c3",
+          "tier": "L"
+        }
+      ],
+      "d": [
+        {
+          "label": ":F3",
+          "tier": "P"
+        },
+        {
+          "label": ":c3",
+          "tier": "L"
+        },
+        {
+          "label": "x:c3",
+          "tier": "L"
+        }
+      ],
+      "e": [
+        {
+          "label": ":F3",
+          "tier": "P"
+        },
+        {
+          "label": ":c3",
+          "tier": "P"
+        },
+        {
+          "label": ":sL3",
+          "tier": "L"
+        }
+      ]
+    },
+    "5": [
+      {
+        "label": ":F3",
+        "tier": "P"
+      },
+      {
+        "label": ":c3",
+        "tier": "P"
+      },
+      {
+        "label": ":5",
+        "tier": "P"
+      },
+      {
+        "label": ":L5",
+        "tier": "P"
+      },
+      {
+        "label": ":L3",
+        "tier": "L"
+      }
+    ]
+  },
+  "deterministic_source_statement": {
+    "rule": 1,
+    "condition": "d",
+    "label": ":5"
+  },
+  "tolerance": {
+    "fibonacci_leeway": "~4%",
+    "almost_or_close": "~10%"
+  },
+  "note": "Layer-8 remains candidate/classification evidence only; no certification authority."
+}
