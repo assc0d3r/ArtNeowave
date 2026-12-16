@@ -1,1 +1,0 @@
-"""NEOWAVE Framework package."""
